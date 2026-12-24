@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1a7d55" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141815" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="知識マップ">
+<title>知識マップ</title>
+<style>
+:root { color-scheme: light dark; --bg:#f4f6f4; --fg:#18201b; --sub:#4c5a51; --card:#fff; --line:#d5ddd8; --accent:#1a7d55; --bar:#d5efe1; }
+@media (prefers-color-scheme: dark) { :root { --bg:#141815; --fg:#e6ece8; --sub:#a9b6ad; --card:#1d231f; --line:#33403a; --accent:#45b487; --bar:#163a2c; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; line-height:1.6; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 1.5rem; margin: 0 0 4px; }
+p.lead { color: var(--sub); margin: 0 0 20px; }
+a.card { display:block; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin:12px 0; color:inherit; text-decoration:none; min-height:44px; }
+a.card:focus-visible, a.card:hover { border-color: var(--accent); outline: none; }
+.card h2 { font-size:1.15rem; margin:0; }
+.card .sub { color:var(--sub); font-size:.9rem; }
+.meter { height:8px; background:var(--bar); border-radius:4px; margin-top:10px; overflow:hidden; }
+.meter i { display:block; height:100%; background:var(--accent); width:0; }
+.stat { font-size:.9rem; margin-top:6px; color:var(--sub); }
+footer { color:var(--sub); font-size:.8rem; margin-top:32px; }
+details.bk { margin-top:28px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; }
+details.bk summary { cursor:pointer; font-weight:600; min-height:32px; }
+details.bk p { color:var(--sub); font-size:.9rem; margin:8px 0; }
+details.bk textarea { width:100%; min-height:110px; font:12px/1.4 ui-monospace, monospace; background:var(--bg); color:var(--fg); border:1px solid var(--line); border-radius:8px; padding:8px; }
+details.bk button { min-height:44px; padding:0 14px; margin:6px 8px 6px 0; border-radius:10px; border:1px solid var(--line); background:var(--bg); color:var(--fg); font-size:.95rem; }
+#bkMsg, #offMsg { min-height:1.4em; font-size:.9rem; color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>知識マップ</h1>
+<p class="lead">過去問から作った学習用の地図です。学習記録はこの端末の中にだけ保存されます。</p>
+<div id="list"></div>
+<details class="bk" id="offline" hidden>
+<summary>ホーム画面に追加して使う（iPhone など）</summary>
+<p>iPhone は Safari の共有ボタン（□に↑）から「ホーム画面に追加」、Android は Chrome のメニューから「ホーム画面に追加」すると、アプリのように全画面で開けます。一度開いたページと問題の画像は、電波がなくても表示できます。</p>
+<p>学習記録はその端末の中にだけ保存されます。iPhone では Safari で開いたときとホーム画面から開いたときで記録が別になるので、どちらか一方で使ってください。Safari だけで使うと、しばらく開かなかったときに記録が消えることがあります。ときどき下の「書き出す」で控えを取っておくと安心です。</p>
+<p>すべての問題の画像を先に保存しておくこともできます（全部で約30MB。Wi-Fiでの実行をおすすめします）。</p>
+<button type="button" id="offSave">問題の画像をすべて保存</button>
+<div id="offMsg" role="status"></div>
+</details>
+<details class="bk">
+<summary>学習記録の書き出し・読み込み</summary>
+<p>アプリを消すと学習記録も消えます。機種変更や再インストールの前に「書き出す」で文字列にし、メモアプリなどに保存してください。戻すときは、その文字列を下の欄に貼り付けて「読み込む」を押します。</p>
+<button type="button" id="bkOut">書き出す</button><button type="button" id="bkCopy">コピー</button><button type="button" id="bkIn">読み込む</button>
+<textarea id="bkText" aria-label="学習記録の文字列" spellcheck="false"></textarea>
+<div id="bkMsg" role="status"></div>
+</details>
+<footer>個人の学習用に作った非公式のページで、IPA・日本無線協会・書籍の出版社とは関係ありません。過去問の出典は各問題の画面に記載しています。テーマの要点と自己チェックは生成AIが作成したもので、専門家の校閲は受けていません。</footer>
+</main>
+<script>
+const MAPS = [{"title":"情報処理 知識マップ","subtitle":"基本情報技術者・応用情報技術者","key":"itmap-v1","href":"it/index.html","exams":264,"checks":{"b_radix":4,"b_complement":2,"b_float":3,"b_bitop":2,"b_logic":4,"b_circuit":4,"b_karnaugh":2,"b_prob":3,"b_stat":2,"b_queue":3,"b_array":2,"b_list":2,"b_stack":4,"b_tree":2,"b_avl":2,"b_graph":2,"b_hash":2,"b_pseudo":2,"b_trace":2,"b_proc":2,"b_recur":3,"b_search":3,"b_sort":2,"b_qsort":2,"b_numalg":4,"b_ml":2,"b_mleval":3,"b_llm":2,"b_dataprep":2,"b_mining":2,"m_process":2,"m_agile":5,"m_test":3,"m_coding":2,"m_oop":2,"m_reqdef":3,"m_uml":2,"m_review":2,"m_quality":3,"m_devops":2,"m_webapp":2,"m_arrow":2,"m_crash":2,"m_pmscope":3,"m_evm":3,"m_risk":2,"m_team":2,"m_effort":2,"m_itsm":3,"m_avail":3,"m_improve":2,"m_availmgmt":2,"m_facility":2,"m_audit":3,"m_auditproc":3,"m_auditstd":3,"m_secaudit":2,"s_crypto":2,"s_hash":3,"s_pki":2,"s_auth":2,"s_cryptatk":2,"s_certops":3,"s_vpn":3,"s_mailsec":3,"s_malware":2,"s_webatk":2,"s_websec":3,"s_passwd":3,"s_apt":2,"s_waf":2,"s_monitor":2,"s_pentest":3,"s_isms":3,"s_csirt":4,"s_access":2,"s_humansec":2,"s_vulnmgmt":2,"s_physical":2,"s_backup":2,"s_telework":2,"s_outsource":2,"g_core":3,"g_mkt":2,"g_mix":3,"g_kpi":3,"g_growth":2,"g_bmodel":2,"g_ebiz":2,"g_xtech":2,"g_erp":3,"g_aiiot":2,"g_mfg":2,"g_org":2,"g_hr":2,"g_leader":2,"g_csr":3,"g_acct":3,"g_ratio":2,"g_idea":3,"g_forecast":2,"g_analysis":2,"g_stock":2,"g_lp":2,"g_ip":3,"g_copy":3,"g_aicopy":2,"g_license":2,"g_privacy":2,"g_payment":2,"g_labor":2,"g_dx":2,"g_isstrat":3,"g_solution":2,"g_plan":2,"g_contract":3,"g_invest":2,"g_effect":2,"c_cpu":4,"c_cache":3,"c_memory":3,"c_para":3,"c_vm":4,"c_cg":2,"c_task":2,"c_sync":2,"c_oss":3,"c_ui":2,"c_media":3,"c_rel":5,"c_cloud":3,"c_edge":2,"c_web":2,"c_perf":2,"c_storage":2,"c_ctrl":2,"c_timer":2,"c_power":3,"t_er":3,"t_rdb":2,"t_norm":3,"t_sql":2,"t_sqlddl":4,"t_tx":4,"t_ralg":3,"t_index":2,"t_nosql":2,"t_osi":2,"t_lan":4,"t_ip":2,"t_wlan":2,"t_rate":3,"t_http":3,"t_tcp":2,"t_subnet":3,"t_app":2,"t_error":2},"imgs":["it/img/2023-FA-1.png","it/img/2023-FA-2.png","it/img/2023-FA-3.png","it/img/2023-FA-4.png","it/img/2023-FA-5.png","it/img/2023-FA-6.png","it/img/2023-FA-7.png","it/img/2023-FA-8.png","it/img/2023-FA-9.png","it/img/2023-FA-10.png","it/img/2023-FA-11.png","it/img/2023-FA-12.png","it/img/2023-FA-13.png","it/img/2023-FA-14.png","it/img/2023-FA-15.png","it/img/2023-FA-16.png","it/img/2023-FA-17.png","it/img/2023-FA-18.png","it/img/2023-FA-19.png","it/img/2023-FA-20.png","it/img/2023-FB-1.png","it/img/2023-FB-2.png","it/img/2023-FB-3.png","it/img/2023-FB-4.png","it/img/2023-FB-5.png","it/img/2023-FB-6.png","it/img/2024-FA-1.png","it/img/2024-FA-2.png","it/img/2024-FA-3.png","it/img/2024-FA-4.png","it/img/2024-FA-5.png","it/img/2024-FA-6.png","it/img/2024-FA-7.png","it/img/2024-FA-8.png","it/img/2024-FA-9.png","it/img/2024-FA-10.png","it/img/2024-FA-11.png","it/img/2024-FA-12.png","it/img/2024-FA-13.png","it/img/2024-FA-14.png","it/img/2024-FA-15.png","it/img/2024-FA-16.png","it/img/2024-FA-17.png","it/img/2024-FA-18.png","it/img/2024-FA-19.png","it/img/2024-FA-20.png","it/img/2024-FB-1.png","it/img/2024-FB-2.png","it/img/2024-FB-3.png","it/img/2024-FB-4.png","it/img/2024-FB-5.png","it/img/2024-FB-6.png","it/img/2025-FA-1.png","it/img/2025-FA-2.png","it/img/2025-FA-3.png","it/img/2025-FA-4.png","it/img/2025-FA-5.png","it/img/2025-FA-6.png","it/img/2025-FA-7.png","it/img/2025-FA-8.png","it/img/2025-FA-9.png","it/img/2025-FA-10.png","it/img/2025-FA-11.png","it/img/2025-FA-12.png","it/img/2025-FA-13.png","it/img/2025-FA-14.png","it/img/2025-FA-15.png","it/img/2025-FA-16.png","it/img/2025-FA-17.png","it/img/2025-FA-18.png","it/img/2025-FA-19.png","it/img/2025-FA-20.png","it/img/2025-FB-1.png","it/img/2025-FB-2.png","it/img/2025-FB-3.png","it/img/2025-FB-4.png","it/img/2025-FB-5.png","it/img/2025-FB-6.png","it/img/2026-FA-1.png","it/img/2026-FA-2.png","it/img/2026-FA-3.png","it/img/2026-FA-4.png","it/img/2026-FA-5.png","it/img/2026-FA-6.png","it/img/2026-FA-7.png","it/img/2026-FA-8.png","it/img/2026-FA-9.png","it/img/2026-FA-10.png","it/img/2026-FA-11.png","it/img/2026-FA-12.png","it/img/2026-FA-13.png","it/img/2026-FA-14.png","it/img/2026-FA-15.png","it/img/2026-FA-16.png","it/img/2026-FA-17.png","it/img/2026-FA-18.png","it/img/2026-FA-19.png","it/img/2026-FA-20.png","it/img/2026-FB-1.png","it/img/2026-FB-2.png","it/img/2026-FB-3.png","it/img/2026-FB-4.png","it/img/2026-FB-5.png","it/img/2026-FB-6.png","it/img/2025-AH-1.png","it/img/2025-AH-2.png","it/img/2025-AH-3.png","it/img/2025-AH-4.png","it/img/2025-AH-5.png","it/img/2025-AH-6.png","it/img/2025-AH-7.png","it/img/2025-AH-8.png","it/img/2025-AH-9.png","it/img/2025-AH-10.png","it/img/2025-AH-11.png","it/img/2025-AH-12.png","it/img/2025-AH-13.png","it/img/2025-AH-14.png","it/img/2025-AH-15.png","it/img/2025-AH-16.png","it/img/2025-AH-17.png","it/img/2025-AH-18.png","it/img/2025-AH-19.png","it/img/2025-AH-20.png","it/img/2025-AH-21.png","it/img/2025-AH-22.png","it/img/2025-AH-23.png","it/img/2025-AH-24.png","it/img/2025-AH-25.png","it/img/2025-AH-26.png","it/img/2025-AH-27.png","it/img/2025-AH-28.png","it/img/2025-AH-29.png","it/img/2025-AH-30.png","it/img/2025-AH-31.png","it/img/2025-AH-32.png","it/img/2025-AH-33.png","it/img/2025-AH-34.png","it/img/2025-AH-35.png","it/img/2025-AA-1.png","it/img/2025-AA-2.png","it/img/2025-AA-3.png","it/img/2025-AA-4.png","it/img/2025-AA-5.png","it/img/2025-AA-6.png","it/img/2025-AA-7.png","it/img/2025-AA-8.png","it/img/2025-AA-9.png","it/img/2025-AA-10.png","it/img/2025-AA-11.png","it/img/2025-AA-12.png","it/img/2025-AA-13.png","it/img/2025-AA-14.png","it/img/2025-AA-15.png","it/img/2025-AA-16.png","it/img/2025-AA-17.png","it/img/2025-AA-18.png","it/img/2025-AA-19.png","it/img/2025-AA-20.png","it/img/2025-AA-21.png","it/img/2025-AA-22.png","it/img/2025-AA-23.png","it/img/2025-AA-24.png","it/img/2025-AA-25.png","it/img/2025-AA-26.png","it/img/2025-AA-27.png","it/img/2025-AA-28.png","it/img/2025-AA-29.png","it/img/2025-AA-30.png","it/img/2025-AA-31.png","it/img/2025-AA-32.png","it/img/2025-AA-33.png","it/img/2025-AA-34.png","it/img/2025-AA-35.png","it/img/2025-AH-36.png","it/img/2025-AH-37.png","it/img/2025-AH-38.png","it/img/2025-AH-39.png","it/img/2025-AH-40.png","it/img/2025-AH-41.png","it/img/2025-AH-42.png","it/img/2025-AH-43.png","it/img/2025-AH-44.png","it/img/2025-AH-45.png","it/img/2025-AH-46.png","it/img/2025-AH-47.png","it/img/2025-AH-48.png","it/img/2025-AH-49.png","it/img/2025-AH-50.png","it/img/2025-AH-51.png","it/img/2025-AH-52.png","it/img/2025-AH-53.png","it/img/2025-AH-54.png","it/img/2025-AH-55.png","it/img/2025-AH-56.png","it/img/2025-AH-57.png","it/img/2025-AH-58.png","it/img/2025-AH-59.png","it/img/2025-AH-60.png","it/img/2025-AA-36.png","it/img/2025-AA-37.png","it/img/2025-AA-38.png","it/img/2025-AA-39.png","it/img/2025-AA-40.png","it/img/2025-AA-41.png","it/img/2025-AA-42.png","it/img/2025-AA-43.png","it/img/2025-AA-44.png","it/img/2025-AA-45.png","it/img/2025-AA-46.png","it/img/2025-AA-47.png","it/img/2025-AA-48.png","it/img/2025-AA-49.png","it/img/2025-AA-50.png","it/img/2025-AA-51.png","it/img/2025-AA-52.png","it/img/2025-AA-53.png","it/img/2025-AA-54.png","it/img/2025-AA-55.png","it/img/2025-AA-56.png","it/img/2025-AA-57.png","it/img/2025-AA-58.png","it/img/2025-AA-59.png","it/img/2025-AA-60.png","it/img/2025-AH-61.png","it/img/2025-AH-62.png","it/img/2025-AH-63.png","it/img/2025-AH-64.png","it/img/2025-AH-65.png","it/img/2025-AH-66.png","it/img/2025-AH-67.png","it/img/2025-AH-68.png","it/img/2025-AH-69.png","it/img/2025-AH-70.png","it/img/2025-AH-71.png","it/img/2025-AH-72.png","it/img/2025-AH-73.png","it/img/2025-AH-74.png","it/img/2025-AH-75.png","it/img/2025-AH-76.png","it/img/2025-AH-77.png","it/img/2025-AH-78.png","it/img/2025-AH-79.png","it/img/2025-AH-80.png","it/img/2025-AA-61.png","it/img/2025-AA-62.png","it/img/2025-AA-63.png","it/img/2025-AA-64.png","it/img/2025-AA-65.png","it/img/2025-AA-66.png","it/img/2025-AA-67.png","it/img/2025-AA-68.png","it/img/2025-AA-69.png","it/img/2025-AA-70.png","it/img/2025-AA-71.png","it/img/2025-AA-72.png","it/img/2025-AA-73.png","it/img/2025-AA-74.png","it/img/2025-AA-75.png","it/img/2025-AA-76.png","it/img/2025-AA-77.png","it/img/2025-AA-78.png","it/img/2025-AA-79.png","it/img/2025-AA-80.png"]},{"title":"一陸技 知識マップ","subtitle":"第一級陸上無線技術士","key":"rikugi1-map-v1","href":"rikugi1/index.html","exams":190,"checks":{"ho_open":3,"ho_apply":3,"ho_prelic":3,"ho_succession":2,"ho_reg":3,"ho_emclass":3,"ho_freqdef":3,"ho_power":3,"ho_stability":3,"ho_antenna":3,"ho_hvsafety":4,"ho_rfsafety":3,"ho_satpos":3,"ho_freqmeter":3,"ho_typeapproval":2,"ho_selfcert":3,"ho_opscope":3,"ho_chief":3,"ho_oplicense":3,"ho_secrecy":3,"ho_principle":2,"ho_testwave":3,"ho_emergency":3,"ho_proxyop":3,"ho_quality":3,"ho_sanction":3,"ho_periodic":3,"ho_nonconform":3,"ho_survey":3,"ka_am":3,"ka_fm":3,"ka_fm_sn":2,"ka_fm_det":3,"ka_pulse":3,"ka_sampling":3,"ka_fir":2,"ka_const":2,"ka_qam_mod":2,"ka_psk_det":2,"ka_ber":2,"ka_shannon":2,"ka_ofdm":2,"ka_ofdm_sync":2,"ka_isdbt":2,"ka_sfn":2,"ka_nf":2,"ka_intermod":2,"ka_synth":2,"ka_power":2,"ka_ups":2,"ka_link":2,"ka_sat":3,"ka_sat_ma":2,"ka_fading":3,"ka_radar":2,"ka_ils":2,"ka_airnav":2,"ka_counter":2,"ka_scope":2,"ka_dvm":2,"ka_atten":2,"ka_rxmeas":3,"ka_spur":2,"ka_smith":2,"ka_noisemeter":2,"kb_maxwell":3,"kb_tem":3,"kb_skinshield":3,"kb_rcs":3,"kb_lineimp":2,"kb_vswr":3,"kb_match":2,"kb_lines":3,"kb_waveguide":3,"kb_wgparts":3,"kb_dipole":2,"kb_efflen":3,"kb_gain":3,"kb_effarea":3,"kb_array":3,"kb_bandwidth":3,"kb_folded":2,"kb_lpda":2,"kb_helical":3,"kb_reflant":3,"kb_lens":2,"kb_horn":2,"kb_passive":2,"kb_radarant":2,"kb_fsl":3,"kb_tworay":3,"kb_fresnel":2,"kb_knife":2,"kb_refract":2,"kb_tropofade":3,"kb_mobile":3,"kb_rain":3,"kb_iono":3,"kb_fieldregion":3,"kb_gainmeas":3,"kb_impmeas":3,"ks_efield":3,"ks_electron":3,"ks_capacitor":3,"ks_dielectric":2,"ks_biot":3,"ks_magcircuit":3,"ks_induction":3,"ks_mutual":2,"ks_resnet":2,"ks_bridge":2,"ks_transient":3,"ks_impedance":3,"ks_acpower":3,"ks_resonance":3,"ks_inverse":2,"ks_twoport":2,"ks_diode":3,"ks_mosfet":2,"ks_thyristor":2,"ks_microwave":3,"ks_noise":2,"ks_bias":2,"ks_fetamp":2,"ks_poweramp":3,"ks_opamp":3,"ks_cr_osc":2,"ks_rectifier":2,"ks_logic":2,"ks_flipflop":2,"ks_adc":2,"ks_meters":3,"ks_shunt":3,"ks_vimethod":2,"ks_qmeter":3,"ks_lissajous":2},"imgs":["rikugi1/img/202601-HO-A1.png","rikugi1/img/202601-HO-A2.png","rikugi1/img/202601-HO-A3.png","rikugi1/img/202601-HO-A4.png","rikugi1/img/202601-HO-A5.png","rikugi1/img/202601-HO-A6.png","rikugi1/img/202601-HO-A7.png","rikugi1/img/202601-HO-A8.png","rikugi1/img/202601-HO-A9.png","rikugi1/img/202601-HO-A10.png","rikugi1/img/202601-HO-A11.png","rikugi1/img/202601-HO-A12.png","rikugi1/img/202601-HO-A13.png","rikugi1/img/202601-HO-A14.png","rikugi1/img/202601-HO-A15.png","rikugi1/img/202601-HO-B1.png","rikugi1/img/202601-HO-B2.png","rikugi1/img/202601-HO-B3.png","rikugi1/img/202601-HO-B4.png","rikugi1/img/202601-HO-B5.png","rikugi1/img/202607-HO-A1.png","rikugi1/img/202607-HO-A2.png","rikugi1/img/202607-HO-A3.png","rikugi1/img/202607-HO-A4.png","rikugi1/img/202607-HO-A5.png","rikugi1/img/202607-HO-A6.png","rikugi1/img/202607-HO-A7.png","rikugi1/img/202607-HO-A8.png","rikugi1/img/202607-HO-A9.png","rikugi1/img/202607-HO-A10.png","rikugi1/img/202607-HO-A11.png","rikugi1/img/202607-HO-A12.png","rikugi1/img/202607-HO-A13.png","rikugi1/img/202607-HO-A14.png","rikugi1/img/202607-HO-A15.png","rikugi1/img/202607-HO-B1.png","rikugi1/img/202607-HO-B2.png","rikugi1/img/202607-HO-B3.png","rikugi1/img/202607-HO-B4.png","rikugi1/img/202607-HO-B5.png","rikugi1/img/202601-KA-A1.png","rikugi1/img/202601-KA-A2.png","rikugi1/img/202601-KA-A3.png","rikugi1/img/202601-KA-A4.png","rikugi1/img/202601-KA-A5.png","rikugi1/img/202601-KA-A6.png","rikugi1/img/202601-KA-A7.png","rikugi1/img/202601-KA-A8.png","rikugi1/img/202601-KA-A9.png","rikugi1/img/202601-KA-A10.png","rikugi1/img/202601-KA-A11.png","rikugi1/img/202601-KA-A12.png","rikugi1/img/202601-KA-A13.png","rikugi1/img/202601-KA-A14.png","rikugi1/img/202601-KA-A15.png","rikugi1/img/202601-KA-A16.png","rikugi1/img/202601-KA-A17.png","rikugi1/img/202601-KA-A18.png","rikugi1/img/202601-KA-A19.png","rikugi1/img/202601-KA-A20.png","rikugi1/img/202601-KA-B1.png","rikugi1/img/202601-KA-B2.png","rikugi1/img/202601-KA-B3.png","rikugi1/img/202601-KA-B4.png","rikugi1/img/202601-KA-B5.png","rikugi1/img/202607-KA-A1.png","rikugi1/img/202607-KA-A2.png","rikugi1/img/202607-KA-A3.png","rikugi1/img/202607-KA-A4.png","rikugi1/img/202607-KA-A5.png","rikugi1/img/202607-KA-A6.png","rikugi1/img/202607-KA-A7.png","rikugi1/img/202607-KA-A8.png","rikugi1/img/202607-KA-A9.png","rikugi1/img/202607-KA-A10.png","rikugi1/img/202607-KA-A11.png","rikugi1/img/202607-KA-A12.png","rikugi1/img/202607-KA-A13.png","rikugi1/img/202607-KA-A14.png","rikugi1/img/202607-KA-A15.png","rikugi1/img/202607-KA-A16.png","rikugi1/img/202607-KA-A17.png","rikugi1/img/202607-KA-A18.png","rikugi1/img/202607-KA-A19.png","rikugi1/img/202607-KA-A20.png","rikugi1/img/202607-KA-B1.png","rikugi1/img/202607-KA-B2.png","rikugi1/img/202607-KA-B3.png","rikugi1/img/202607-KA-B4.png","rikugi1/img/202607-KA-B5.png","rikugi1/img/202601-KB-A1.png","rikugi1/img/202601-KB-A2.png","rikugi1/img/202601-KB-A3.png","rikugi1/img/202601-KB-A4.png","rikugi1/img/202601-KB-A5.png","rikugi1/img/202601-KB-A6.png","rikugi1/img/202601-KB-A7.png","rikugi1/img/202601-KB-A8.png","rikugi1/img/202601-KB-A9.png","rikugi1/img/202601-KB-A10.png","rikugi1/img/202601-KB-A11.png","rikugi1/img/202601-KB-A12.png","rikugi1/img/202601-KB-A13.png","rikugi1/img/202601-KB-A14.png","rikugi1/img/202601-KB-A15.png","rikugi1/img/202601-KB-A16.png","rikugi1/img/202601-KB-A17.png","rikugi1/img/202601-KB-A18.png","rikugi1/img/202601-KB-A19.png","rikugi1/img/202601-KB-A20.png","rikugi1/img/202601-KB-B1.png","rikugi1/img/202601-KB-B2.png","rikugi1/img/202601-KB-B3.png","rikugi1/img/202601-KB-B4.png","rikugi1/img/202601-KB-B5.png","rikugi1/img/202607-KB-A1.png","rikugi1/img/202607-KB-A2.png","rikugi1/img/202607-KB-A3.png","rikugi1/img/202607-KB-A4.png","rikugi1/img/202607-KB-A5.png","rikugi1/img/202607-KB-A6.png","rikugi1/img/202607-KB-A7.png","rikugi1/img/202607-KB-A8.png","rikugi1/img/202607-KB-A9.png","rikugi1/img/202607-KB-A10.png","rikugi1/img/202607-KB-A11.png","rikugi1/img/202607-KB-A12.png","rikugi1/img/202607-KB-A13.png","rikugi1/img/202607-KB-A14.png","rikugi1/img/202607-KB-A15.png","rikugi1/img/202607-KB-A16.png","rikugi1/img/202607-KB-A17.png","rikugi1/img/202607-KB-A18.png","rikugi1/img/202607-KB-A19.png","rikugi1/img/202607-KB-A20.png","rikugi1/img/202607-KB-B1.png","rikugi1/img/202607-KB-B2.png","rikugi1/img/202607-KB-B3.png","rikugi1/img/202607-KB-B4.png","rikugi1/img/202607-KB-B5.png","rikugi1/img/202601-KS-A1.png","rikugi1/img/202601-KS-A2.png","rikugi1/img/202601-KS-A3.png","rikugi1/img/202601-KS-A4.png","rikugi1/img/202601-KS-A5.png","rikugi1/img/202601-KS-A6.png","rikugi1/img/202601-KS-A7.png","rikugi1/img/202601-KS-A8.png","rikugi1/img/202601-KS-A9.png","rikugi1/img/202601-KS-A10.png","rikugi1/img/202601-KS-A11.png","rikugi1/img/202601-KS-A12.png","rikugi1/img/202601-KS-A13.png","rikugi1/img/202601-KS-A14.png","rikugi1/img/202601-KS-A15.png","rikugi1/img/202601-KS-A16.png","rikugi1/img/202601-KS-A17.png","rikugi1/img/202601-KS-A18.png","rikugi1/img/202601-KS-A19.png","rikugi1/img/202601-KS-A20.png","rikugi1/img/202601-KS-B1.png","rikugi1/img/202601-KS-B2.png","rikugi1/img/202601-KS-B3.png","rikugi1/img/202601-KS-B4.png","rikugi1/img/202601-KS-B5.png","rikugi1/img/202607-KS-A1.png","rikugi1/img/202607-KS-A2.png","rikugi1/img/202607-KS-A3.png","rikugi1/img/202607-KS-A4.png","rikugi1/img/202607-KS-A5.png","rikugi1/img/202607-KS-A6.png","rikugi1/img/202607-KS-A7.png","rikugi1/img/202607-KS-A8.png","rikugi1/img/202607-KS-A9.png","rikugi1/img/202607-KS-A10.png","rikugi1/img/202607-KS-A11.png","rikugi1/img/202607-KS-A12.png","rikugi1/img/202607-KS-A13.png","rikugi1/img/202607-KS-A14.png","rikugi1/img/202607-KS-A15.png","rikugi1/img/202607-KS-A16.png","rikugi1/img/202607-KS-A17.png","rikugi1/img/202607-KS-A18.png","rikugi1/img/202607-KS-A19.png","rikugi1/img/202607-KS-A20.png","rikugi1/img/202607-KS-B1.png","rikugi1/img/202607-KS-B2.png","rikugi1/img/202607-KS-B3.png","rikugi1/img/202607-KS-B4.png","rikugi1/img/202607-KS-B5.png"]},{"title":"TCP/IP 知識マップ","subtitle":"『マスタリングTCP/IP 入門編』の範囲","key":"tcpip-map-v1","href":"tcpip/index.html","exams":64,"checks":{"n_osi":2,"n_switching":2,"n_multiplex":2,"n_transtime":2,"n_error":2,"n_traffic":3,"n_cable":2,"n_ethernet":2,"n_switch":2,"n_vlan":2,"n_stp":3,"n_ppp":2,"n_wlan":2,"n_mobile":2,"n_ipv4addr":2,"n_subnet":2,"n_cidr":3,"n_multicast":2,"n_iphdr":2,"n_mtu":2,"n_ipv6":2,"n_arp":2,"n_icmp":2,"n_ndp":2,"n_dhcp":2,"n_nat":2,"n_dns":2,"n_tunnel":2,"n_port":2,"n_udp":2,"n_tcp":2,"n_tcpconn":2,"n_window":2,"n_retrans":2,"n_congestion":2,"n_routing":2,"n_rip":2,"n_ospf":2,"n_bgp":2,"n_sdn":2,"n_http":2,"n_web":2,"n_mail":2,"n_ftp":2,"n_mgmt":2,"n_voip":2,"n_qos":2,"n_iot":2,"n_crypto":2,"n_pki":2,"n_tls":2,"n_ipsec":2,"n_auth":2,"n_wlansec":2,"n_dnssec":2,"n_mailsec":2,"n_firewall":2,"n_ids":2,"n_dos":2,"n_malware":2,"n_attack":2},"imgs":["tcpip/img/2023-NW-1.png","tcpip/img/2023-NW-2.png","tcpip/img/2023-NW-3.png","tcpip/img/2023-NW-4.png","tcpip/img/2023-NW-5.png","tcpip/img/2023-NW-6.png","tcpip/img/2023-NW-7.png","tcpip/img/2023-NW-8.png","tcpip/img/2023-NW-9.png","tcpip/img/2023-NW-10.png","tcpip/img/2023-NW-11.png","tcpip/img/2023-NW-12.png","tcpip/img/2023-NW-13.png","tcpip/img/2023-NW-14.png","tcpip/img/2023-NW-15.png","tcpip/img/2023-NW-16.png","tcpip/img/2023-NW-17.png","tcpip/img/2023-NW-18.png","tcpip/img/2023-NW-19.png","tcpip/img/2023-NW-20.png","tcpip/img/2023-NW-21.png","tcpip/img/2023-NW-25.png","tcpip/img/2024-NW-1.png","tcpip/img/2024-NW-2.png","tcpip/img/2024-NW-3.png","tcpip/img/2024-NW-4.png","tcpip/img/2024-NW-5.png","tcpip/img/2024-NW-6.png","tcpip/img/2024-NW-7.png","tcpip/img/2024-NW-8.png","tcpip/img/2024-NW-9.png","tcpip/img/2024-NW-10.png","tcpip/img/2024-NW-11.png","tcpip/img/2024-NW-12.png","tcpip/img/2024-NW-13.png","tcpip/img/2024-NW-14.png","tcpip/img/2024-NW-15.png","tcpip/img/2024-NW-16.png","tcpip/img/2024-NW-17.png","tcpip/img/2024-NW-18.png","tcpip/img/2024-NW-19.png","tcpip/img/2024-NW-20.png","tcpip/img/2024-NW-21.png","tcpip/img/2025-NW-1.png","tcpip/img/2025-NW-2.png","tcpip/img/2025-NW-3.png","tcpip/img/2025-NW-4.png","tcpip/img/2025-NW-5.png","tcpip/img/2025-NW-6.png","tcpip/img/2025-NW-7.png","tcpip/img/2025-NW-8.png","tcpip/img/2025-NW-9.png","tcpip/img/2025-NW-10.png","tcpip/img/2025-NW-11.png","tcpip/img/2025-NW-12.png","tcpip/img/2025-NW-13.png","tcpip/img/2025-NW-14.png","tcpip/img/2025-NW-15.png","tcpip/img/2025-NW-16.png","tcpip/img/2025-NW-17.png","tcpip/img/2025-NW-18.png","tcpip/img/2025-NW-19.png","tcpip/img/2025-NW-20.png","tcpip/img/2025-NW-21.png"]}];
+const list = document.getElementById('list');
+for (const m of MAPS) {
+  let done = 0;
+  try {
+    const st = JSON.parse(localStorage.getItem(m.key) || '{}');
+    const ck = (st && st.ck) || {};
+    for (const [id, n] of Object.entries(m.checks)) {
+      const a = ck[id];
+      if (Array.isArray(a) && a.filter(Boolean).length >= n) done++;
+    }
+  } catch (e) {}
+  const total = Object.keys(m.checks).length;
+  const a = document.createElement('a');
+  a.className = 'card';
+  a.href = m.href;
+  const h = document.createElement('h2'); h.textContent = m.title; a.appendChild(h);
+  const s = document.createElement('div'); s.className = 'sub'; s.textContent = m.subtitle; a.appendChild(s);
+  const bar = document.createElement('div'); bar.className = 'meter';
+  const fill = document.createElement('i'); fill.style.width = (total ? done / total * 100 : 0) + '%'; bar.appendChild(fill); a.appendChild(bar);
+  const st = document.createElement('div'); st.className = 'stat';
+  st.textContent = `習得 ${done} / ${total} テーマ・過去問 ${m.exams}問`;
+  a.appendChild(st);
+  list.appendChild(a);
+}
+
+// オフライン用の保存（公開版のWebページで Service Worker が使えるときだけ出す）
+if ('serviceWorker' in navigator && 'caches' in window && location.hostname !== 'appassets.androidplatform.net' &&
+    (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  document.getElementById('offline').hidden = false;
+  const offMsg = document.getElementById('offMsg');
+  const offBtn = document.getElementById('offSave');
+  offBtn.addEventListener('click', async () => {
+    offBtn.disabled = true;
+    try {
+      await navigator.serviceWorker.ready;
+      const name = (await caches.keys()).find((k) => k.startsWith('studymaps-'));
+      if (!name) throw new Error('no cache');
+      const cache = await caches.open(name);
+      const urls = MAPS.flatMap((m) => m.imgs);
+      let done = 0, fail = 0;
+      const next = async () => {
+        while (urls.length) {
+          const u = urls.shift();
+          try { if (!(await cache.match(u))) await cache.add(u); } catch (e) { fail++; }
+          done++;
+          if (done % 10 === 0 || !urls.length) offMsg.textContent = `保存中… ${done} 枚`;
+        }
+      };
+      const total = urls.length;
+      await Promise.all([next(), next(), next(), next()]);
+      offMsg.textContent = fail ? `${total - fail} / ${total} 枚を保存しました。保存できなかった画像は、電波のあるところでもう一度押してください。` : `${total} 枚の画像をすべて保存しました。`;
+    } catch (e) {
+      offMsg.textContent = '保存できませんでした。ページを開き直してから、もう一度押してください。';
+    }
+    offBtn.disabled = false;
+  });
+}
+
+// 学習記録の書き出し・読み込み（各マップの localStorage[meta.key] をまとめた JSON）
+const bkText = document.getElementById('bkText');
+const bkMsg = document.getElementById('bkMsg');
+function say(t) { bkMsg.textContent = t; }
+document.getElementById('bkOut').addEventListener('click', () => {
+  const data = {};
+  for (const m of MAPS) {
+    const v = localStorage.getItem(m.key);
+    if (v) { try { data[m.key] = JSON.parse(v); } catch (e) {} }
+  }
+  bkText.value = JSON.stringify({ app: 'study-maps', v: 1, date: new Date().toISOString().slice(0, 10), data });
+  say(Object.keys(data).length ? '書き出しました。「コピー」で写せます。' : 'まだ学習記録がありません。');
+});
+document.getElementById('bkCopy').addEventListener('click', async () => {
+  if (!bkText.value) { say('先に「書き出す」を押してください。'); return; }
+  try { await navigator.clipboard.writeText(bkText.value); say('コピーしました。'); }
+  catch (e) { bkText.select(); try { document.execCommand('copy'); say('コピーしました。'); } catch (e2) { say('コピーできませんでした。欄の文字列を長押しで選んでコピーしてください。'); } }
+});
+document.getElementById('bkIn').addEventListener('click', () => {
+  let o;
+  try { o = JSON.parse(bkText.value.trim()); } catch (e) { say('読み込めませんでした。文字列が途中で切れていないか確かめてください。'); return; }
+  if (!o || o.app !== 'study-maps' || typeof o.data !== 'object') { say('この学習記録の形式ではありません。'); return; }
+  const keys = new Set(MAPS.map(m => m.key));
+  let n = 0;
+  for (const [k, v] of Object.entries(o.data)) {
+    if (!keys.has(k) || !v || typeof v !== 'object') continue;
+    const st = { ck: (v.ck && typeof v.ck === 'object') ? v.ck : {}, sv: (v.sv && typeof v.sv === 'object') ? v.sv : {} };
+    const old = localStorage.getItem(k);
+    if (old) localStorage.setItem(k + '-before-import', old);
+    localStorage.setItem(k, JSON.stringify(st));
+    n++;
+  }
+  say(n ? `${n}個のマップの学習記録を読み込みました。` : '読み込める記録がありませんでした。');
+  if (n) setTimeout(() => location.reload(), 900);
+});
+</script>
+<script>
+// 公開版のWebページでは Service Worker を登録し、ホーム画面に追加したときやオフラインでも開けるようにする
+// （Android アプリの中では登録しない）
+if ('serviceWorker' in navigator && location.hostname !== 'appassets.androidplatform.net' &&
+    (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function () {});
+  // 端末の空きが少なくなっても学習記録や保存した画像を消さないよう頼む（対応するブラウザだけ）
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
+}
+</script>
+</body>
+</html>

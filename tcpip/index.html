@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1a7d55" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141815" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="知識マップ">
+<meta name="color-scheme" content="light dark">
+<title>TCP/IP 知識マップ</title>
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f4f5f4; --sf:#ffffff; --sf2:#eef1ef; --ink:#1b1f1d; --ink2:#535b57;
+  --line:#dde1df; --line2:#b9c1bd; --mapbg:#e9ecea; --area:#f7f8f7; --box:#ffffff;
+  --bd:rgba(27,31,29,.28); --edge:#7d8682;
+  --ac:#1d5fc4; --acink:#ffffff; --acw:rgba(29,95,196,.10); --hit:#c2410c;
+  --l0:var(--box); --l1:#d5efe1; --l2:#8fd6b2; --l3:#1a7d55; --l4:#0a4a31;
+  --t0:#1b1f1d; --t1:#1b1f1d; --t2:#1b1f1d; --t3:#ffffff; --t4:#ffffff;
+  --bar:#1a7d55; --okbg:#d5efe1; --okink:#0a4a31; --okbd:#8fd6b2;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac; --s6:#008a17;
+  --halo:rgba(247,248,247,.92); --shadow:0 1px 2px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --bg:#121413; --sf:#1b1e1d; --sf2:#242927; --ink:#e8ebe9; --ink2:#a3aca7;
+    --line:#2e3431; --line2:#4a524e; --mapbg:#101211; --area:#181b1a; --box:#222624;
+    --bd:rgba(232,235,233,.26); --edge:#7c8580;
+    --ac:#7eaaf5; --acink:#0d1626; --acw:rgba(126,170,245,.14); --hit:#fb923c;
+    --l1:#163a2c; --l2:#1f6047; --l3:#45b487; --l4:#a5efcd;
+    --t0:#e8ebe9; --t1:#e8ebe9; --t2:#e8ebe9; --t3:#0b1d15; --t4:#0b1d15;
+    --bar:#45b487; --okbg:#163a2c; --okink:#e8ebe9; --okbd:#1f6047;
+    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#0aac23;
+    --halo:rgba(24,27,26,.92); --shadow:0 1px 2px rgba(0,0,0,.4),0 4px 14px rgba(0,0,0,.3);
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP","Yu Gothic UI",Meiryo,sans-serif;
+  font-size:15px;line-height:1.65;overflow-wrap:break-word;overflow-wrap:anywhere;-webkit-tap-highlight-color:transparent}
+body.noscroll{overflow:hidden}
+a{color:var(--ac)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+sub,sup{font-size:.72em;line-height:0}
+.rt{white-space:nowrap}
+.ov{border-top:1px solid currentColor;padding-top:1px}
+.ri2{font-size:.65em;vertical-align:.7em;margin-right:-.15em}
+.muted{color:var(--ink2)}
+.empty{color:var(--ink2);padding:24px 16px}
+
+/* header */
+.top{background:var(--sf);border-bottom:1px solid var(--line);padding:12px 16px 10px}
+.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;max-width:1600px;margin:0 auto}
+.ttl{min-width:0;flex:1 1 260px}
+h1{font-size:20px;line-height:1.3;margin:0}
+.sub{margin:2px 0 0;color:var(--ink2);font-size:13px}
+.back{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line2);border-radius:10px;color:var(--ink);text-decoration:none;font-size:14px;background:var(--sf)}
+.back:hover{background:var(--sf2)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 18px;flex:0 1 620px;min-width:0}
+.st{min-width:0}
+.stl{font-size:12px;color:var(--ink2);line-height:1.3}
+.stv{font-variant-numeric:tabular-nums;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stv b{font-size:18px}
+.stv span{font-size:13px;color:var(--ink2);margin-left:2px}
+.stb,.bar,.pb,.hb{display:block;height:6px;border-radius:3px;background:var(--sf2);overflow:hidden;margin-top:3px}
+.stb i,.bar i,.pb i,.hb i{display:block;height:100%;border-radius:3px;background:var(--bar)}
+.stb{max-width:220px}
+
+/* tabs */
+.tabs{position:sticky;top:0;z-index:30;display:flex;justify-content:center;background:var(--sf);border-bottom:1px solid var(--line);padding:0 8px}
+.tabs a{flex:1 1 0;max-width:170px;min-width:0;display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 6px;color:var(--ink2);text-decoration:none;font-weight:600;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--ac)}
+.tabs a:hover{color:var(--ink)}
+
+/* controls */
+input[type=search],select{min-height:44px;font:inherit;font-size:15px;color:var(--ink);background:var(--sf);border:1px solid var(--line2);border-radius:10px;padding:0 12px;min-width:0;max-width:100%}
+select{padding-right:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line2);background:var(--sf);color:var(--ink);font-weight:600;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn:hover{background:var(--sf2)}
+.btn.pri{background:var(--ac);border-color:var(--ac);color:var(--acink)}
+.btn.pri:hover{filter:brightness(1.07)}
+.btn.sm{min-height:40px;padding:0 12px;font-size:14px}
+.seg{display:inline-flex;border:1px solid var(--line2);border-radius:10px;overflow:hidden;background:var(--sf)}
+.seg button{min-height:40px;padding:0 14px;border:0;background:transparent;cursor:pointer;font-size:14px;font-weight:600;color:var(--ink2)}
+.seg button+button{border-left:1px solid var(--line2)}
+.seg button[aria-pressed="true"]{background:var(--ac);color:var(--acink)}
+.view{max-width:1600px;margin:0 auto}
+.narrow{max-width:1000px;margin:0 auto;padding:16px}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 16px}
+.srch{flex:1 1 220px;min-width:0;display:flex;align-items:center;gap:8px}
+.srch input{flex:1 1 auto;width:100%}
+.qn{font-size:13px;color:var(--ink2);white-space:nowrap}
+.tools select{flex:0 1 auto}
+
+/* map */
+.mapwrap{display:flex;align-items:stretch;gap:12px;padding:0 16px 8px}
+.mapcol{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
+.mapbox{position:relative;height:calc(100vh - 230px);height:calc(100dvh - 230px);min-height:380px;background:var(--mapbg);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+#svg{display:block;width:100%;height:100%;touch-action:none;-webkit-user-select:none;user-select:none;cursor:grab;font-family:inherit}
+#svg.drag{cursor:grabbing}
+.zoom{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;gap:6px}
+.zoom button{min-width:44px;height:44px;padding:0 10px;border:1px solid var(--line2);border-radius:10px;background:var(--sf);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:var(--shadow)}
+.zoom button.zt{font-size:13px;font-weight:600}
+.lgrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:8px 2px 0;font-size:13px;color:var(--ink2)}
+.lgl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;min-width:0}
+.lgi{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;border:1px solid var(--bd);flex:none}
+.sw.dash{border:1.5px dashed var(--ink2);background:var(--box)}
+.sdot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;margin-right:6px;vertical-align:baseline}
+[data-s="0"].sdot,[data-s="0"].sw{background:var(--s1)} [data-s="1"].sdot,[data-s="1"].sw{background:var(--s2)}
+[data-s="2"].sdot,[data-s="2"].sw{background:var(--s3)} [data-s="3"].sdot,[data-s="3"].sw{background:var(--s4)}
+[data-s="4"].sdot,[data-s="4"].sw{background:var(--s5)} [data-s="5"].sdot,[data-s="5"].sw{background:var(--s6)}
+[data-l="0"].sw{background:var(--l0)} [data-l="1"].sw{background:var(--l1)} [data-l="2"].sw{background:var(--l2)}
+[data-l="3"].sw{background:var(--l3)} [data-l="4"].sw{background:var(--l4)}
+
+/* svg contents */
+.af{fill:var(--area);stroke:var(--line2);stroke-width:1;vector-effect:non-scaling-stroke}
+.atint{fill:none;stroke:none;pointer-events:none}
+.mp .ar[data-l="1"] .atint{fill:var(--l1);opacity:.3} .mp .ar[data-l="2"] .atint{fill:var(--l2);opacity:.3}
+.mp .ar[data-l="3"] .atint{fill:var(--l3);opacity:.3} .mp .ar[data-l="4"] .atint{fill:var(--l4);opacity:.3}
+.ms .ar .atint{opacity:.11}
+.ms .ar[data-s="0"] .atint{fill:var(--s1)} .ms .ar[data-s="1"] .atint{fill:var(--s2)} .ms .ar[data-s="2"] .atint{fill:var(--s3)}
+.ms .ar[data-s="3"] .atint{fill:var(--s4)} .ms .ar[data-s="4"] .atint{fill:var(--s5)} .ms .ar[data-s="5"] .atint{fill:var(--s6)}
+.ms .ar[data-s="0"] .af{stroke:var(--s1)} .ms .ar[data-s="1"] .af{stroke:var(--s2)} .ms .ar[data-s="2"] .af{stroke:var(--s3)}
+.ms .ar[data-s="3"] .af{stroke:var(--s4)} .ms .ar[data-s="4"] .af{stroke:var(--s5)} .ms .ar[data-s="5"] .af{stroke:var(--s6)}
+.at{fill:var(--ink);font-size:14px;font-weight:700;pointer-events:none}
+.atp{font-weight:500}
+.abig{display:none;fill:var(--ink);font-weight:700;pointer-events:none;paint-order:stroke;stroke:var(--halo);stroke-linejoin:round}
+.abp{font-weight:600}
+.far .at{display:none}
+.far .abig{display:block}
+.el{fill:none;stroke:var(--edge);stroke-width:1.3;vector-effect:non-scaling-stroke;opacity:.75}
+.eh{fill:var(--edge);opacity:.75}
+.ed.ea .el,.ed.ec .el{stroke:var(--ac);stroke-width:2.4;opacity:1}
+.ed.ea .eh,.ed.ec .eh{fill:var(--ac);opacity:1}
+.ed.ec .el{stroke-dasharray:7 5}
+.sel .ed:not(.ea):not(.ec){opacity:.13}
+.nd{cursor:pointer;outline:none}
+.nd .bx{fill:var(--l0);stroke:var(--bd);stroke-width:1;vector-effect:non-scaling-stroke}
+.nd .bx.nq{stroke:var(--ink2);stroke-width:1.4;stroke-dasharray:5 3}
+.nd text{fill:var(--t0);pointer-events:none}
+.mp .nd[data-l="1"] .bx{fill:var(--l1)} .mp .nd[data-l="2"] .bx{fill:var(--l2)}
+.mp .nd[data-l="3"] .bx{fill:var(--l3)} .mp .nd[data-l="4"] .bx{fill:var(--l4)}
+.mp .nd[data-l="1"] text{fill:var(--t1)} .mp .nd[data-l="2"] text{fill:var(--t2)}
+.mp .nd[data-l="3"] text{fill:var(--t3)} .mp .nd[data-l="4"] text{fill:var(--t4)}
+.stp{display:none}
+.ms .stp{display:block}
+.ms .nd .bx{stroke-width:1.6}
+.ms .nd[data-s="0"] .bx{stroke:var(--s1)} .ms .nd[data-s="0"] .stp{fill:var(--s1)}
+.ms .nd[data-s="1"] .bx{stroke:var(--s2)} .ms .nd[data-s="1"] .stp{fill:var(--s2)}
+.ms .nd[data-s="2"] .bx{stroke:var(--s3)} .ms .nd[data-s="2"] .stp{fill:var(--s3)}
+.ms .nd[data-s="3"] .bx{stroke:var(--s4)} .ms .nd[data-s="3"] .stp{fill:var(--s4)}
+.ms .nd[data-s="4"] .bx{stroke:var(--s5)} .ms .nd[data-s="4"] .stp{fill:var(--s5)}
+.ms .nd[data-s="5"] .bx{stroke:var(--s6)} .ms .nd[data-s="5"] .stp{fill:var(--s6)}
+.nm{font-weight:600}
+.pct{font-size:10.5px;font-weight:600;font-variant-numeric:tabular-nums}
+.cbg rect{fill:var(--sf);stroke:var(--bd);stroke-width:1;vector-effect:non-scaling-stroke}
+.nd .cbg text{fill:var(--ink)!important;font-size:10.5px;font-weight:700;font-variant-numeric:tabular-nums}
+.fc{display:none;font-size:26px;font-weight:700}
+.far .nm,.far .cbg,.far .pct{display:none}
+.far .fc{display:block}
+.ring{fill:none;stroke:none;vector-effect:non-scaling-stroke}
+.nd.hit .ring{stroke:var(--hit);stroke-width:2.5}
+.nd.ha .ring{stroke:var(--ac);stroke-width:2.5}
+.nd.hc .ring{stroke:var(--ac);stroke-width:2.5;stroke-dasharray:7 5}
+.nd.hs .ring{stroke:var(--ac);stroke-width:4.5}
+.nd:focus-visible .ring{stroke:var(--ac);stroke-width:4;stroke-dasharray:none}
+.nd.fo{opacity:.22}
+.sel .nd:not(.hs):not(.ha):not(.hc){opacity:.22}
+.nxb{display:none}
+.nd.nx .nxb{display:block}
+.nxb circle{fill:var(--ac)}
+.nxb text{fill:var(--acink)!important;font-size:11px;font-weight:700}
+.far .nxb{transform:scale(1.8)}
+
+/* panel */
+.panel{flex:0 0 420px;max-width:420px;position:relative;background:var(--sf);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pin{position:absolute;top:0;left:0;right:0;bottom:0;overflow:auto;overscroll-behavior:contain}
+.ph{position:sticky;top:0;z-index:2;background:var(--sf);padding:12px 56px 10px 18px;border-bottom:1px solid var(--line)}
+.ph h2{font-size:19px;line-height:1.35;margin:2px 0 0;outline:none}
+.pmeta{font-size:12.5px;color:var(--ink2);display:flex;align-items:center;flex-wrap:wrap}
+.x{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;border-radius:10px;background:transparent;font-size:26px;line-height:1;cursor:pointer;color:var(--ink)}
+.x:hover{background:var(--sf2)}
+.psec{padding:12px 18px 14px;border-bottom:1px solid var(--line)}
+.psec:last-child{border-bottom:0}
+.psec h3{font-size:13.5px;margin:0 0 8px;color:var(--ink2);font-weight:700;letter-spacing:.03em}
+.psec h3 .c2{font-weight:500;margin-left:6px}
+.psec ul,.psec ol{margin:0;padding-left:1.25em}
+.psec li+li{margin-top:5px}
+.pgv{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 10px}
+.pgn{font-size:34px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.pgn small{font-size:16px;margin-left:2px}
+.tag{display:inline-flex;align-items:center;font-size:12px;font-weight:700;line-height:1;padding:5px 8px;border-radius:999px;background:var(--okbg);color:var(--okink);border:1px solid var(--okbd);white-space:nowrap}
+.tag.nxt{background:var(--acw);color:var(--ink);border-color:var(--ac)}
+.pgd{margin:6px 0 0;font-size:13.5px;color:var(--ink2)}
+.bar{height:8px;border-radius:4px;margin-top:8px}
+.fml li{font-size:15.5px}
+.fml{list-style:none;padding:0!important}
+.fml li{background:var(--sf2);border-radius:8px;padding:8px 12px}
+.trap{list-style:none;padding:0!important}
+.trap li{position:relative;padding-left:1.4em}
+.trap li::before{content:"!";position:absolute;left:0;top:.15em;width:1.05em;height:1.05em;border-radius:50%;background:var(--ink2);color:var(--sf);font-size:.8em;font-weight:700;display:flex;align-items:center;justify-content:center;line-height:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:4px 12px;border-radius:999px;border:1px solid var(--line2);background:var(--sf);cursor:pointer;font-size:14px;text-align:left;line-height:1.35;max-width:100%}
+.chip:hover{background:var(--sf2)}
+.chip small{color:var(--ink2);font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip.ok small{color:var(--okink)}
+.chk{list-style:none;padding:0!important;counter-reset:c}
+.chk li{padding:10px 0 4px;border-top:1px solid var(--line);margin:0!important}
+.chk li:first-child{border-top:0;padding-top:0}
+.cq{margin:0;font-weight:600}
+.cq::before{counter-increment:c;content:"Q" counter(c) " ";color:var(--ink2);font-weight:700;font-size:13px}
+.crow{display:flex;align-items:flex-start;gap:8px;margin-top:6px}
+.crow>:first-child{flex:1 1 auto;min-width:0}
+.rev{justify-content:flex-start}
+.ca{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--sf2);border-radius:10px;padding:8px 12px;cursor:pointer;min-height:44px;line-height:1.55}
+.cal{display:block;font-size:12px;color:var(--ink2);font-weight:700}
+.cb{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:1px solid var(--line2);border-radius:10px;cursor:pointer;font-size:14px;font-weight:600;background:var(--sf);-webkit-user-select:none;user-select:none}
+.cb input{width:20px;height:20px;margin:0;accent-color:var(--bar)}
+.done .cb{background:var(--okbg);border-color:var(--okbd);color:var(--okink)}
+.exl{list-style:none;padding:0!important}
+.exr{padding:10px 0;border-top:1px solid var(--line);margin:0!important}
+.exl .exr:first-child{border-top:0;padding-top:2px}
+.exid{display:block;font-size:12.5px;color:var(--ink2)}
+.ext{font-weight:600}
+.exc{margin-top:6px}
+.exb{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+@media (min-width:701px){
+  .elist .exr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;align-items:center}
+  .elist .exid,.elist .ext,.elist .exc{grid-column:1}
+  .elist .exb{grid-column:2;grid-row:1 / span 3;margin-top:0;flex-wrap:nowrap}
+  .elist .exc{margin-top:4px}
+  .elist .chip{min-height:34px;padding:2px 10px;font-size:13px}
+}
+.solve[aria-pressed="true"]{background:var(--okbg);border-color:var(--okbd);color:var(--okink)}
+
+/* route */
+.lead{color:var(--ink2);font-size:14px;margin:0 0 10px}
+.rhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:6px}
+.rhead .lead{margin:0;flex:1 1 300px}
+.rlist,.rl{list-style:none;margin:0;padding:0}
+.rg{margin-top:14px;background:var(--sf);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.rgh{display:flex;align-items:center;flex-wrap:wrap;gap:2px 10px;padding:10px 14px;font-weight:700}
+.rgn{min-width:0}
+.rgs{font-size:12.5px;font-weight:500;color:var(--ink2)}
+.rgp{margin-left:auto;font-variant-numeric:tabular-nums}
+.ri{display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;align-items:center;gap:4px 10px;width:100%;min-height:52px;padding:8px 14px;border:0;border-top:1px solid var(--line);background:var(--sf);text-align:left;cursor:pointer}
+.ri:hover{background:var(--sf2)}
+.ri.nx{background:var(--acw)}
+.rno{color:var(--ink2);font-variant-numeric:tabular-nums;font-size:13px}
+.rnm{min-width:0;font-weight:600}
+.rnm .tag{margin-left:6px;vertical-align:1px}
+.rmeta{display:block;font-weight:400;font-size:12.5px;color:var(--ink2)}
+.rpc{display:flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
+.rpc .pb{width:64px;margin:0}
+.rpc b{min-width:3.2em;text-align:right;font-size:14px}
+
+/* trend */
+.trend-text{background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:6px 18px;margin-bottom:8px}
+.trend-text table{display:block;overflow-x:auto;max-width:100%;border-collapse:collapse}
+.trend-text th,.trend-text td{border:1px solid var(--line);padding:4px 8px}
+h3.tt{font-size:16px;margin:22px 0 8px}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;background:var(--sf);border:1px solid var(--line);border-radius:12px}
+.tbl{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{font-size:12.5px;color:var(--ink2);font-weight:700;background:var(--sf2)}
+.tbl th:first-child,.tbl td:first-child{text-align:left;white-space:normal;min-width:7em}
+.tbl td.z{color:var(--ink2)}
+.tbl tr.tot td{font-weight:700;border-top:2px solid var(--line2)}
+.tbl td.bc{width:40%;min-width:70px}
+.hb{height:8px;border-radius:4px;margin:0}
+.hb i{background:var(--s1);border-radius:4px}
+.tsel{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 0;font-size:14px;color:var(--ink2)}
+
+/* exam list */
+.etools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.etools input{flex:1 1 220px}
+.etools select{flex:1 1 140px}
+.ecount{font-size:13px;color:var(--ink2);margin:4px 0 8px}
+.elist{list-style:none;margin:0;padding:0 16px;background:var(--sf);border:1px solid var(--line);border-radius:12px}
+.elist .exr:first-child{border-top:0}
+
+/* footer */
+.foot{max-width:1000px;margin:20px auto 0;padding:16px 16px 32px;color:var(--ink2);font-size:13px;border-top:1px solid var(--line)}
+.foot p{margin:0 0 8px}
+.foot ul{margin:0;padding-left:1.2em}
+
+/* modal */
+.modal{position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:2vh 2vw}
+.mdlg{position:relative;display:flex;flex-direction:column;width:100%;max-width:980px;height:100%;background:var(--sf);border-radius:14px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.mhd{position:relative;padding:10px 56px 8px 16px;border-bottom:1px solid var(--line)}
+.mhd h2{font-size:16px;line-height:1.4;margin:0}
+.mid{font-size:12.5px;color:var(--ink2)}
+.mbody{position:relative;flex:1 1 auto;overflow:auto;background:var(--sf2);overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.mimg{display:block;width:100%;height:auto;background:#fff;cursor:zoom-in}
+.mimg.z{width:200%;max-width:none;cursor:zoom-out}
+.mhint{margin:6px 12px 10px;font-size:12px;color:var(--ink2)}
+.noimg{padding:32px 20px;text-align:center}
+.noimg p{margin:0 0 14px}
+.ansbox{padding:36px 20px;text-align:center}
+.anv{font-size:40px;font-weight:700;margin:0 0 18px;line-height:1.3}
+.anote{font-size:13px;color:var(--ink2);margin:16px auto 0;max-width:34em}
+.mft{border-top:1px solid var(--line);padding:8px 12px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+.mcite{font-size:12px;color:var(--ink2);margin:0 0 6px;line-height:1.5}
+.mcite a{white-space:nowrap}
+.mbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.mbar .seg button{min-height:44px;padding:0 22px;font-size:15px}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:200;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;box-shadow:var(--shadow);max-width:calc(100vw - 32px);opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+
+@media (max-width:1000px){
+  .stats{flex:1 1 100%;order:3}
+  .mapwrap{display:block}
+  .panel{max-width:none;margin-top:12px;overflow:visible}
+  .pin{position:static;overflow:visible}
+  .ph{position:static}
+  .mapbox{height:62vh;height:62dvh;min-height:300px}
+  .mapwrap.open .mapbox{height:46vh;height:46dvh;min-height:260px}
+}
+@media (max-width:700px){
+  .modal{padding:0}
+  .mdlg{border-radius:0}
+}
+@media (max-width:600px){
+  .top{padding:10px 12px 8px}
+  h1{font-size:18px}
+  .stats{gap:4px 10px}
+  .hrow{gap:8px 12px}
+  .ttl{flex-basis:150px}
+  .stv b{font-size:16px}
+  .stv span{font-size:12px}
+  .tools{padding:8px 12px}
+  .srch{flex-basis:100%;order:0}
+  .tools select{flex:1 1 0}
+  .tools #next{order:1}
+  .mapwrap{padding:0 12px 8px}
+  .narrow{padding:12px}
+  .psec{padding:12px 14px}
+  .ph{padding:10px 52px 8px 14px}
+  .tbl th,.tbl td{padding:7px 8px}
+  .rpc .pb{width:40px}
+  .elist{padding:0 12px}
+}
+@media (prefers-reduced-motion: reduce){ .toast{transition:none} }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="hrow">
+    <div class="ttl"><h1 id="h1">知識マップ</h1><p class="sub" id="sub"></p></div>
+    <div class="stats" id="stats"></div>
+    <a class="back" href="../index.html">資格の一覧</a>
+  </div>
+</header>
+<nav class="tabs" id="tabs" aria-label="画面">
+  <a href="#map" data-v="map">マップ</a>
+  <a href="#route" data-v="route">学習順</a>
+  <a href="#trend" data-v="trend">出題傾向</a>
+  <a href="#exam" data-v="exam">過去問</a>
+</nav>
+<main id="main">
+  <section class="view" id="v-map" aria-label="マップ">
+    <div class="tools">
+      <div class="srch"><input type="search" id="q" placeholder="テーマを検索" aria-label="テーマを検索" autocomplete="off" enterkeyhint="search"><span class="qn" id="qn" aria-live="polite"></span></div>
+      <select id="fSub" aria-label="科目で絞り込む"></select>
+      <select id="fExam" aria-label="試験で絞り込む"></select>
+      <select id="fSt" aria-label="状態で絞り込む">
+        <option value="">状態：すべて</option><option value="todo">未習得</option><option value="done">習得済み</option>
+      </select>
+      <button class="btn pri" id="next" type="button">次に学ぶ</button>
+    </div>
+    <div class="mapwrap" id="mapwrap">
+      <div class="mapcol">
+        <div class="mapbox" id="mapbox">
+          <svg id="svg" class="mp" role="group" aria-label="テーマの関係図">
+            <g id="vp"><g id="gA"></g><g id="gE"></g><g id="gN"></g><g id="gL"></g></g>
+          </svg>
+          <div class="zoom">
+            <button type="button" id="zfit" class="zt">全体表示</button>
+            <button type="button" id="zout" aria-label="縮小">−</button>
+            <button type="button" id="zin" aria-label="拡大">＋</button>
+          </div>
+        </div>
+        <div class="lgrow">
+          <div class="seg" role="group" aria-label="色分け">
+            <button type="button" data-cm="p" aria-pressed="true">達成度</button><button type="button" data-cm="s" aria-pressed="false">科目</button>
+          </div>
+          <div class="lgl" id="legend"></div>
+        </div>
+      </div>
+      <aside class="panel" id="panel" aria-label="テーマの内容" hidden><div class="pin" id="pin"></div></aside>
+    </div>
+  </section>
+
+  <section class="view" id="v-route" aria-label="学習順" hidden>
+    <div class="narrow">
+      <div class="rhead">
+        <p class="lead">前提がそろったテーマから、過去問によく出るものを先に並べています。領域ごとにまとめてあり、押すとマップで開きます。</p>
+        <button class="btn" type="button" id="toNext">次に学ぶテーマへ</button>
+      </div>
+      <ol class="rlist" id="routeList"></ol>
+    </div>
+  </section>
+
+  <section class="view" id="v-trend" aria-label="出題傾向" hidden>
+    <div class="narrow">
+      <div class="trend-text" id="trendText"></div>
+      <div class="tsel" id="tselWrap"><label for="tS">集計する試験</label><select id="tS"></select></div>
+      <div id="trendTables"></div>
+    </div>
+  </section>
+
+  <section class="view" id="v-exam" aria-label="過去問" hidden>
+    <div class="narrow">
+      <div class="etools">
+        <input type="search" id="eQ" placeholder="題目・テーマで検索" aria-label="過去問を検索" autocomplete="off">
+        <select id="eS" aria-label="試験の科目"></select>
+        <select id="eY" aria-label="年度"></select>
+        <select id="eT" aria-label="状態"><option value="">状態：すべて</option><option value="todo">未</option><option value="done">解けた</option></select>
+      </div>
+      <p class="ecount" id="eCount" aria-live="polite"></p>
+      <ul class="elist" id="eList"></ul>
+    </div>
+  </section>
+</main>
+<footer class="foot" id="foot"></footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="mdlg" role="dialog" aria-modal="true" aria-labelledby="mT">
+    <div class="mhd"><div class="mid" id="mId"></div><h2 id="mT"></h2><button type="button" class="x" id="mX" aria-label="閉じる">×</button></div>
+    <div class="mbody" id="mBody"><div id="mQ"></div><div id="mA" hidden></div></div>
+    <div class="mft">
+      <p class="mcite" id="mCite"></p>
+      <div class="mbar">
+        <div class="seg" role="group" aria-label="表示の切り替え"><button type="button" id="mbQ" aria-pressed="true">問題</button><button type="button" id="mbA" aria-pressed="false">解答</button></div>
+        <button type="button" class="btn solve" id="mSv" data-act="sv" aria-pressed="false">解けた</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="empty">このページを表示するには JavaScript を有効にしてください。</p></noscript>
+
+<script>
+const DATA = {"meta":{"id":"tcpip","title":"TCP/IP 知識マップ","subtitle":"『マスタリングTCP/IP 入門編』の範囲","key":"tcpip-map-v1","ck":"tcpip-color","subjects":[{"id":"基礎","name":"ネットワークの基礎"},{"id":"IP","name":"IPとトランスポート"},{"id":"応用","name":"アプリケーションとセキュリティ"}],"baseSubject":"基礎","stages":[{"id":"NW","name":"ネットワークスペシャリスト"}],"examSubjects":[{"code":"NW","name":"ネスペ 午前Ⅱ","stage":"NW"}],"years":["2023","2024","2025"],"yearLabels":{"2023":"令和5","2024":"令和6","2025":"令和7"},"officialLinks":[{"label":"IPA 過去問題","url":"https://www.ipa.go.jp/shiken/mondai-kaiotu/index.html"}],"sourceNote":"過去問は独立行政法人情報処理推進機構（IPA）のネットワークスペシャリスト試験 午前Ⅱ の公開問題から切り出したもので、内容は改変していません。","aiNote":"テーマの区分は『マスタリングTCP/IP 入門編』の章立てを参考にしていますが、要点・自己チェックは書籍の文章ではなく、生成AIが一般的な知識と過去問をもとに書いたものです。専門家の校閲は受けていません。","order":30,"trend":"<h3>このマップの考え方<\/h3>\n<ul>\n<li>『マスタリングTCP/IP 入門編』で学ぶ範囲（ネットワークの基礎、データリンク、IP とその周辺技術、TCP/UDP、ルーティング、アプリケーション、セキュリティ）をテーマに分けた地図。書籍の文章や図は使っていない。<\/li>\n<li>本を読み進めながら、読んだ章に当たるテーマの自己チェックで理解を確かめる、という使い方を想定している。<\/li>\n<li>過去問のないテーマ（点線の枠）は、試験には直接出ていないが、他のテーマの前提になる基礎。<\/li>\n<\/ul>\n<h3>このマップに入っている問題<\/h3>\n<ul>\n<li>IPA のネットワークスペシャリスト試験 午前Ⅱ（各年度25問）の令和5〜7年度分から、ネットワークとネットワークセキュリティの64問。ハードウェアや開発技術など範囲外の11問は入れていない。<\/li>\n<li>領域ごとの問題数：セキュリティ技術 11、攻撃と防御 9、IPの仕組み 8、データリンク層 8、アプリケーション 8、ルーティング 7、ネットワークの基本 6、トランスポート層 4、IPの周辺技術 3。<\/li>\n<li>3年続けて出たテーマ：ICMPv6と近隣探索、CIDRと経路集約、DoS攻撃と対策、メールのセキュリティ。令和5年度と令和7年度では、ほぼ同じ問題が4問あった。<\/li>\n<li>ネットワークスペシャリスト試験は令和8年度から CBT 方式になり、午前Ⅱ は「科目A-2」に名前が変わる。IPA によると、出題範囲・出題形式・出題数・試験時間は変わらない。<\/li>\n<\/ul>\n<p>試験の案内は <a href=\"https://www.ipa.go.jp/shiken/kubun/nw.html\">IPA のネットワークスペシャリスト試験のページ<\/a> を参照。（確認日：2026年12月24日）<\/p>\n"},"areas":[{"id":"ネットワークの基本","name":"ネットワークの基本","subj":"基礎","x":0,"y":0,"w":552,"h":274},{"id":"データリンク層","name":"データリンク層","subj":"基礎","x":0,"y":318,"w":552,"h":274},{"id":"IPの仕組み","name":"IPの仕組み","subj":"IP","x":662,"y":0,"w":552,"h":274},{"id":"IPの周辺技術","name":"IPの周辺技術","subj":"IP","x":662,"y":318,"w":552,"h":274},{"id":"トランスポート層","name":"トランスポート層","subj":"IP","x":662,"y":636,"w":552,"h":354},{"id":"ルーティング","name":"ルーティング","subj":"IP","x":751,"y":1034,"w":374,"h":274},{"id":"アプリケーション","name":"アプリケーション","subj":"応用","x":1324,"y":0,"w":552,"h":274},{"id":"セキュリティ技術","name":"セキュリティ技術","subj":"応用","x":1324,"y":318,"w":552,"h":354},{"id":"攻撃と防御","name":"攻撃と防御","subj":"応用","x":1413,"y":716,"w":374,"h":274}],"nodes":[{"id":"n_osi","name":"OSI参照モデルと階層","subj":"基礎","area":"ネットワークの基本","pre":[],"pts":["OSI参照モデルは、下から物理・データリンク・ネットワーク・トランスポート・セション・プレゼンテーション・アプリケーションの7層に通信の機能を分けたものである。","TCP/IPでは、ネットワークインタフェース（リンク）層・インターネット層・トランスポート層・アプリケーション層の4層で考え、OSIの第5〜7層はアプリケーション層にまとめる。","送信側は上の層から受け取ったデータに各層のヘッダを付けて下へ渡し（カプセル化）、受信側は下の層から順にヘッダを外して上へ渡す。","データの単位は、データリンク層ではフレーム、ネットワーク層ではパケット（データグラム）、トランスポート層ではTCPならセグメントと呼ぶ。","TCP/IPのプロトコルの仕様はIETFがRFCとして公開し、イーサネットや無線LANなど下位層の規格はIEEEが決める。"],"fml":[],"chk":[["TCP/IPの4層モデルで、IPが属する層は?","インターネット層"],["OSI参照モデルの第4層は?","トランスポート層"]],"trap":["OSIの第3層（ネットワーク層）はTCP/IPのインターネット層に当たる。TCP/IPの「ネットワークインタフェース層」は第1・2層に当たり、混同しない。"],"depth":0,"ex":[],"x":98,"y":71},{"id":"n_switching","name":"回線交換とパケット交換","subj":"基礎","area":"ネットワークの基本","pre":[],"pts":["回線交換は、通信している間ずっと通信路を占有するので帯域と遅延が一定になるが、送るデータがない間も回線が空かない。","パケット交換は、データを小さなパケットに分け、宛先を書いたヘッダを付けて送るので、1本の回線を多くの通信で共有できる。","パケット交換の中継装置はパケットをいったん蓄えてから転送する（蓄積交換）ので、混雑すると待ち時間が延び、あふれたパケットは捨てられる。","インターネットはパケット交換の網で、IPは届くことを保証しない（ベストエフォート）。確実に届ける仕組みはTCPなど上位の層が受け持つ。"],"fml":[],"chk":[["通信中は回線を占有し、帯域が保証される交換方式は?","回線交換"],["IPが配送を保証しないという性質を何と呼ぶか?","ベストエフォート"]],"trap":["パケット交換では回線を共有するので、混雑すると遅延の揺らぎやパケットの廃棄が起こる。帯域の保証は回線交換の特徴である。"],"depth":0,"ex":[],"x":276,"y":71},{"id":"n_multiplex","name":"多重化方式","subj":"基礎","area":"ネットワークの基本","pre":[],"pts":["多重化は1本の伝送路に複数の通信を載せる技術で、時間で分けるTDM（時分割多重）、周波数で分けるFDM（周波数分割多重）、符号で分けるCDM（符号分割多重）がある。","OFDM（直交周波数分割多重）は、データを多数のサブキャリアに分けて並列に送り、隣り合うサブキャリアを直交させて、重ねて並べても互いに干渉しないようにする。","OFDMは周波数の利用効率が高く、反射波による遅れ（マルチパス）に強いので、無線LAN（802.11a/g/n/ac/ax）、4Gや5Gの携帯電話、地上デジタル放送で使われる。","CCKは802.11bで使われた変調方式で、CDMは各通信に異なる拡散符号を割り当てる方式である。どちらもサブキャリアに分ける方式ではない。","WDM（波長分割多重）は、1本の光ファイバの中で、波長の異なる光に別々の信号を載せる方式である。"],"fml":[],"chk":[["地上デジタル放送や802.11acで使われ、多数のサブキャリアで並列に送る多重化方式は?","OFDM"],["時間を細かく区切り、各通信に順に割り当てる多重化方式は?","TDM（時分割多重）"]],"trap":["OFDMの「直交」は、サブキャリアどうしが重なっても干渉しないことを指す。サブキャリアの間を大きく離して並べる方式ではない。"],"depth":0,"ex":["2023-NW-2"],"x":454,"y":71},{"id":"n_transtime","name":"伝送時間と遅延","subj":"基礎","area":"ネットワークの基本","pre":[],"pts":["伝送時間は、送るデータ量（ビット）を回線速度（ビット/秒）で割って求める。回線の利用率が与えられたら、回線速度×利用率を実際に使える速度として割る。","データ量はバイト、回線速度はビット/秒で表すことが多いので、1バイト＝8ビットで単位をそろえる。","遅延には、ビットを送り出す時間（伝送遅延）、信号が伝わる時間（伝搬遅延。光ファイバで約5μs/km）、中継装置で順番を待つ時間（キューイング遅延）がある。","往復遅延時間（RTT）は、送ってから応答が戻るまでの時間で、TCPのスループットや再送を待つ時間の計算に使う。"],"fml":["伝送時間＝データ量(ビット)÷(回線速度×利用率)","回線利用率＝実際に送ったビット数÷(回線速度×時間)"],"chk":[["10Mバイトのファイルを、100Mビット/秒で利用率80%の回線で送る時間は?","10×8÷(100×0.8)＝1秒"],["1Gビット/秒の回線で、1,250バイトのフレームを送り出すのにかかる時間は?","1,250×8÷10^{9}＝10μs"]],"trap":["回線速度のk、M、Gは10^{3}、10^{6}、10^{9}倍として計算する。バイトからビットへの換算（×8）を忘れない。"],"depth":0,"ex":[],"x":98,"y":151},{"id":"n_error","name":"ビット誤り率と誤り検出","subj":"基礎","area":"ネットワークの基本","pre":[],"pts":["ビット誤り率は送ったビットのうち誤って届くビットの割合で、1×10^{−5}なら10万ビットに1ビットが誤る。","1つの電文がnビットで、ビット誤り率pが十分小さいとき、その電文に誤りが含まれる確率はおよそn×pになる。","誤りが起きる電文の平均個数は、電文の個数×電文1個のビット数×ビット誤り率で求める。","イーサネットのFCSはCRC-32で誤りを検出し、誤りのあるフレームは捨てる。再送するかどうかはTCPなど上位の層が決める。","パリティは1ビットの誤りは検出できるが、2ビットの誤りは検出できない。CRCは連続した誤り（バースト誤り）の検出に強い。"],"fml":["誤りのある電文の数≒電文の数×電文のビット数×ビット誤り率"],"chk":[["ビット誤り率1×10^{−6}の回線で、1,000バイトの電文を500個送ると、誤りのある電文は平均で何個か?","500×8,000×10^{−6}＝4個"],["ビット誤り率1×10^{−5}の回線で、100バイトの電文1個に誤りが含まれる確率は約何%か?","800×10^{−5}＝0.008より約0.8%"]],"trap":["電文の長さをバイトのまま掛けない。ビット数（×8）にしてから誤り率を掛ける。"],"depth":0,"ex":["2023-NW-6","2025-NW-3"],"x":276,"y":151},{"id":"n_traffic","name":"呼量と回線数","subj":"基礎","area":"ネットワークの基本","pre":[],"pts":["呼量（トラフィック量）は、単位時間の中で回線が使われた時間の合計をその単位時間で割った値で、単位はアーラン（erl）である。1アーランは1回線が1時間ふさがり続ける量に当たる。","1時間の呼数×平均保留時間（秒）÷3,600で、1時間当たりの呼量が求まる。電話機1台当たりの頻度で与えられたら、台数を掛けて全体の呼数にする。","呼損率は、回線がすべてふさがっていてつながらない呼の割合で、即時式完全群負荷表（アーランB式の表）で、回線数・呼損率・運べる呼量の関係を引く。","必要な回線数は、表で目標の呼損率の列を見て、加わる呼量以上の値を持つ最小の回線数を選ぶ。"],"fml":["呼量(erl)＝1時間の呼数×平均保留時間(秒)÷3,600"],"chk":[["1時間に90回の呼があり、平均保留時間が2分のときの呼量は?","90×120÷3,600＝3アーラン"],["電話機60台がそれぞれ5分に1回、平均50秒の呼を発生させるときの呼量は?","60×12×50÷3,600＝10アーラン"],["呼損率0.1の列で、4回線が2.045、5回線が2.881アーランのとき、2.5アーランに必要な回線数は?","5回線"]],"trap":["保留時間は秒、呼数は1時間当たりにそろえてから掛ける。表は「呼量以上」の値を持つ行を選ぶので、近い値の行を選ぶのではない。"],"depth":0,"ex":["2024-NW-3","2025-NW-1"],"x":454,"y":151},{"id":"n_cable","name":"伝送媒体とケーブル","subj":"基礎","area":"ネットワークの基本","pre":[],"pts":["ツイストペアケーブルはカテゴリで性能が分かれ、1000BASE-Tはカテゴリ5以上（実際にはカテゴリ5eが一般的）、10GBASE-Tはカテゴリ6Aなら100m、カテゴリ6では55mまで使える。","BASE-Tの規格は、機器とスイッチなどの間のケーブル長を最大100mと定めている。","光ファイバには、コアが細く長距離に向くシングルモードと、コアが太く短距離に向くマルチモードがある。","規格名の「10GBASE-T」は、10Gビット/秒、ベースバンド伝送、ツイストペア（T）を表す。10GBASE-SRやLRなどは光ファイバの規格である。"],"fml":[],"chk":[["10GBASE-Tでカテゴリ6のケーブルを使うときの最大長は?","55m"],["長距離の伝送に向く光ファイバは、シングルモードとマルチモードのどちらか?","シングルモード"]],"trap":["10GBASE-Tでも、カテゴリ6のケーブルでは55mまでしか使えない。100mにはカテゴリ6A以上が要る。"],"depth":0,"ex":["2025-NW-4"],"x":98,"y":231},{"id":"n_ethernet","name":"イーサネットとMAC","subj":"基礎","area":"データリンク層","pre":["n_osi"],"pts":["MACアドレスは48ビットで、上位24ビットが製造者を表すOUI、下位24ビットが製造者の中での番号である。全ビットが1のFF-FF-FF-FF-FF-FFはブロードキャストを表す。","イーサネットのフレームは、プリアンブル（7）とSFD（1）の後に、宛先MACアドレス（6）、送信元MACアドレス（6）、タイプ又は長さ（2）、データ（46〜1,500）、FCS（4）が続く（括弧内はオクテット数）。","フレーム長は宛先アドレスからFCSまでで数え、基本フレームでは最小64、最大1,518オクテットである。データが46オクテットに満たないときは詰め物（パディング）を足す。","タイプの値は上位のプロトコルを示し、IPv4は0x0800、ARPは0x0806、IPv6は0x86DDである。","データ部の最大長1,500オクテットが、イーサネットの上のIPのMTUになる。"],"fml":["フレーム長＝6＋6＋2＋データ＋4＝データ＋18（オクテット）"],"chk":[["1,000オクテットのデータを基本フレームで送るときのフレーム長（宛先アドレスからFCSまで）は?","1,018オクテット"],["20オクテットのデータを送るとき、必要なパディングは何オクテットか?","26オクテット"]],"trap":["プリアンブルとSFDはフレーム長に含めないのが普通である。「宛先アドレスからFCSまで」なら、データに18を足す。"],"depth":1,"ex":["2023-NW-11","2025-NW-2"],"x":276,"y":389},{"id":"n_switch","name":"スイッチとLAN間接続","subj":"基礎","area":"データリンク層","pre":["n_ethernet"],"pts":["リピータやハブは第1層で信号を増幅して全ポートへ流し、ブリッジやレイヤ2スイッチは第2層でMACアドレスを見て転送先のポートを選ぶ。","レイヤ2スイッチは、受け取ったフレームの送信元MACアドレスと受信ポートをMACアドレステーブルに学習し、宛先が未学習のときやブロードキャストのときは、受信ポート以外の全ポートへ送る（フラッディング）。","ルータは第3層でIPアドレスを見て中継し、ブロードキャストを転送しないので、ブロードキャストドメインを分ける。","半二重のイーサネットはCSMA/CDで衝突を検出して再送したが、スイッチと全二重でつなげば衝突は起きない。","ポートミラーリングは、あるポートを流れるフレームの写しを別のポートへ出すスイッチの機能で、IDSや解析装置をつなぐのに使う。"],"fml":[],"chk":[["スイッチが宛先MACアドレスを学習していないときの動作は?","受信ポート以外の全ポートへ転送する（フラッディング）"],["ブロードキャストドメインを分ける装置は、レイヤ2スイッチとルータのどちらか?","ルータ"]],"trap":["スイッチが学習するのは送信元MACアドレスである。宛先MACアドレスを学習するのではない。"],"depth":2,"ex":[],"x":276,"y":469},{"id":"n_vlan","name":"VLANと802.1Q","subj":"基礎","area":"データリンク層","pre":["n_switch"],"pts":["VLANは、スイッチの中を論理的に分けて、ブロードキャストドメインを複数作る技術である。","IEEE 802.1Qのタグは4オクテットで、送信元MACアドレスとタイプ（長さ）の間に挿入する。タグを入れるとフレームが変わるので、FCSは計算し直す。","タグには12ビットのVLAN ID（VID）と3ビットの優先度（PCP）が入り、使えるVIDは1〜4094である。","複数のVLANのフレームを1本で運ぶトランクポートではタグを付けて送り、端末をつなぐアクセスポートではタグを外して送る。","異なるVLANどうしの通信には、ルータやレイヤ3スイッチによるルーティングが必要である。"],"fml":[],"chk":[["802.1Qのタグで、VLAN IDに使われるビット数は?","12ビット"],["802.1Qのタグの長さは何オクテットか?","4オクテット"]],"trap":["タグは宛先MACアドレスの前やIPヘッダの後ろではなく、送信元MACアドレスの直後に入る。"],"depth":3,"ex":["2023-NW-10","2023-NW-11"],"x":276,"y":549},{"id":"n_stp","name":"スパニングツリー","subj":"基礎","area":"データリンク層","pre":["n_switch"],"pts":["スイッチをループ状につなぐとブロードキャストが回り続ける（ブロードキャストストーム）ので、STPはループの一部のポートを止めて、つながりを木の形にする。","STPでは、ブリッジIDが最小のスイッチをルートブリッジに選び、ほかのスイッチは、ルートまでのパスコストの合計が最小になるポートをルートポートにする。","その結果、各スイッチはルートから最小コストの経路でつながり、木に使われないリンクのポートはブロッキングになる。","スイッチどうしはBPDUというフレームで情報を交換する。RSTP（802.1w）は切替えを速くした改良版である。","MSTP（802.1s）は、複数のVLANをまとめたインスタンスごとに別のスパニングツリーを作り、VLANごとに経路を分散できる。"],"fml":[],"chk":[["MSTPが1つのスパニングツリーを作る単位は?","複数のVLANをまとめたインスタンス"],["スイッチがルートポートに選ぶのはどのポートか?","ルートブリッジまでのパスコストの合計が最小のポート"],["ルートAと、A–B（コスト1）、B–C（コスト2）、A–C（コスト4）で三角形につながる3台では、どのリンクがブロックされるか?","A–C（CはBを経由するとコスト3で済むため）"]],"trap":["BPDUはSTPでやり取りするフレームの名前で、プロトコルではない。RSTPは高速化した版で、VLANをまとめる機能はない。"],"depth":3,"ex":["2023-NW-10","2024-NW-5"],"x":98,"y":549},{"id":"n_ppp","name":"PPPとPPPoE","subj":"基礎","area":"データリンク層","pre":["n_osi"],"pts":["PPPは2点間をつなぐデータリンク層のプロトコルで、専用線やダイヤルアップで使い、全二重で、同期・非同期のどちらの回線でも動く。","PPPは、まずLCPでリンクを確立し、次にPAPやCHAPで認証し、最後にNCP（IPならIPCP）でIPアドレスなどを設定する。","PAPはパスワードをそのまま送り、CHAPはチャレンジと応答（ハッシュ値）で認証するので、パスワードそのものは回線に流れない。","PPPoEは、PPPのフレームをイーサネットで運ぶ方式で、光回線などでISPへの接続と認証に使う。PPPoEのヘッダの分だけMTUは1,492オクテットに小さくなる。"],"fml":[],"chk":[["PPPでIPアドレスの割当てを行うNCPは?","IPCP"],["PPPの認証方式のうち、パスワードをそのまま送るのは?","PAP"]],"trap":["PPPは専用線でも使える全二重のプロトコルである。半二重専用や交換網専用ではない。"],"depth":1,"ex":["2024-NW-8","2025-NW-9"],"x":454,"y":389},{"id":"n_wlan","name":"無線LANの規格","subj":"基礎","area":"データリンク層","pre":["n_ethernet"],"pts":["IEEE 802.11bと802.11gは2.4GHz帯、802.11aと802.11acは5GHz帯、802.11nと802.11axは2.4GHz帯と5GHz帯の両方を使う（802.11axは6GHz帯も使える）。","規格上の最大速度は、802.11nが600Mビット/秒、802.11acが6.9Gビット/秒、802.11ax（Wi-Fi 6）が9.6Gビット/秒である。","無線では送信中に衝突を検出できないので、CSMA/CAを使い、電波が空いてからランダムな時間待って送り、受信側のACKで届いたことを確かめる。","互いの電波が届かない端末どうしが同時に送ってしまう隠れ端末問題には、送信前にRTS/CTSで送信を予約して対処する。","SSIDは無線LANのネットワークを識別する名前で、暗号化や認証の鍵ではない。"],"fml":[],"chk":[["2.4GHz帯だけを使う規格は、802.11gと802.11acのどちらか?","802.11g"],["2.4GHz帯と5GHz帯の両方を使い、Wi-Fi 4とも呼ばれる規格は?","802.11n"]],"trap":["802.11nは2.4GHz帯と5GHz帯の両方、802.11acは5GHz帯だけである。逆にしない。"],"depth":2,"ex":["2023-NW-15","2023-NW-21","2025-NW-15"],"x":98,"y":469},{"id":"n_mobile","name":"移動通信とローカル5G","subj":"基礎","area":"データリンク層","pre":[],"pts":["5Gは、高速大容量（eMBB）、超高信頼・低遅延（URLLC）、多数同時接続（mMTC）の3つを特徴とする移動通信の方式である。","ローカル5Gは、企業や自治体が、自分の建物や敷地の中で5Gの網を自ら構築して運用するものである。","ローカル5Gは、土地や建物の所有者などであれば、電気通信事業者でなくても、無線局の免許を取得して構築できる。携帯電話事業者のサービスの一つではない。","ローカル5Gには4.6〜4.9GHz帯（Sub6）と28GHz帯（ミリ波）が割り当てられており、5GHz帯の無線LANとは別のものである。","ネットワークスライシングは、1つの物理的な網を、用途ごとの論理的な網に分けて提供する5Gの技術である。"],"fml":[],"chk":[["ローカル5Gを構築するのに必要な手続は?","無線局の免許の取得"],["5Gの特徴のうち、機械の遠隔制御などに向く超高信頼・低遅延を表す略語は?","URLLC"]],"trap":["ローカル5Gは「5GHz帯の無線LAN」ではなく、携帯電話事業者の電波が届かない所を中継する装置でもない。"],"depth":0,"ex":["2023-NW-14"],"x":98,"y":389},{"id":"n_ipv4addr","name":"IPv4アドレス","subj":"IP","area":"IPの仕組み","pre":["n_osi"],"pts":["IPv4アドレスは32ビットで、8ビットずつ10進数で表し、ネットワーク部とホスト部に分かれる。","かつてのクラスは、先頭のビットが0ならクラスA、10ならB、110ならC、1110ならD（マルチキャスト）、1111ならE（予約）である。","プライベートアドレスは10.0.0.0/8、172.16.0.0/12、192.168.0.0/16で、組織の中で自由に使えるが、そのままではインターネットに出られない。","127.0.0.0/8はループバック（自分自身）であり、ホスト部がすべて0のネットワークアドレスと、すべて1のブロードキャストアドレスも、ホストには割り当てられない。","169.254.0.0/16は、DHCPサーバが見つからないときに自動で付くリンクローカルアドレスである。"],"fml":[],"chk":[["10.20.3.255/16は、ホストに割り当てられるか?","割り当てられる（ホスト部の16ビットがすべて1ではない）"],["192.168.1.0/24のブロードキャストアドレスは?","192.168.1.255"]],"trap":["末尾が255だからといってブロードキャストとは限らない。プレフィックス長からホスト部を求め、それがすべて1かどうかで判断する。"],"depth":1,"ex":["2024-NW-7","2024-NW-13"],"x":760,"y":71},{"id":"n_subnet","name":"サブネットマスク","subj":"IP","area":"IPの仕組み","pre":["n_ipv4addr"],"pts":["サブネットマスクはネットワーク部を1、ホスト部を0にした32ビットの値で、/26のようにプレフィックス長でも表す。","アドレスaとマスクmのビットごとの論理積（a & m）がネットワークアドレス、マスクを反転して論理積をとったもの（a & ~m）がホスト部になる。","ホスト部がhビットなら、ホストに割り当てられるアドレスの数は2^{h}−2である（ネットワークアドレスとブロードキャストアドレスを除く）。","255.255.255.224は/27、255.255.255.192は/26、255.255.255.252は/30で、/30はホストが2台だけの2点間のリンクに使う。"],"fml":["ネットワークアドレス＝a & m、ホスト部＝a & ~m（~はビット反転、&は論理積）","割り当てられるホスト数＝2^{32−プレフィックス長}−2"],"chk":[["192.168.10.77/27のネットワークアドレスは?","192.168.10.64"],["/26のサブネットで、ホストに割り当てられるアドレスの数は?","62"]],"trap":["a｜~m（論理和）はホスト部ではなく、ブロードキャストアドレスを求める式である。~a & m はネットワーク部のビットを反転した値になり、ホスト部ではない。"],"depth":2,"ex":["2023-NW-12","2024-NW-11","2024-NW-12","2025-NW-8"],"x":760,"y":151},{"id":"n_cidr","name":"CIDRと経路集約","subj":"IP","area":"IPの仕組み","pre":["n_subnet"],"pts":["CIDRは、クラスにとらわれずに任意のプレフィックス長でネットワークを区切る方式で、アドレスの無駄を減らし、経路をまとめられる。","連続した複数のネットワークを1つにまとめる（経路集約、スーパーネット化）と、ルーティング表の経路の数が減る。","集約したアドレスは、各ネットワークのアドレスを2進数で並べ、上から共通しているビットまでをネットワーク部とする。2^{n}個の連続したネットワークで、先頭が境界にそろっていれば、プレフィックス長をnだけ短くできる。","VLSM（可変長サブネットマスク）は、1つのネットワークの中でセグメントごとに長さの違うマスクを使う方式で、割り当てる範囲どうしが重ならないようにする。"],"fml":["2^{n}個の連続した/pをまとめる→/(p−n)（先頭が境界にそろうとき）"],"chk":[["172.20.8.0/24〜172.20.11.0/24の4つを集約したネットワークは?","172.20.8.0/22（マスク255.255.252.0）"],["10.1.0.0/24と10.1.1.0/24を最も狭い範囲で集約すると?","10.1.0.0/23"],["172.16.1.0/24を/26に分け、.0/26、.64/26、.192/26が使用済みのとき、残る/26のネットワークアドレスは?","172.16.1.128"]],"trap":["集約の範囲は狭いほど良いが、元のネットワークをすべて含んでいなければならない。第3オクテットなどの値を2進数にして、共通する部分を確かめる。"],"depth":3,"ex":["2023-NW-12","2024-NW-12","2025-NW-8"],"x":938,"y":231},{"id":"n_multicast","name":"マルチキャスト","subj":"IP","area":"IPの仕組み","pre":["n_ipv4addr"],"pts":["マルチキャストは、特定のグループに属する複数のホストへ1回の送信で届ける方式で、IPv4では224.0.0.0/4（クラスD）を使う。","クラスDのアドレスは先頭の4ビットが1110で、残りの28ビットで、受信するホストのグループを識別する。","ホストはIGMPで、どのグループに参加したいかをルータに知らせる。スイッチはIGMPスヌーピングで、不要なポートへの転送を抑える。","224.0.0.0/24は同じリンクの中の制御用で、224.0.0.5はOSPFの全ルータ、224.0.0.9はRIPv2のルータ宛てに使う。","IPv4マルチキャストのMACアドレスは、01-00-5Eに続く部分にIPアドレスの下位23ビットを写して作る。"],"fml":[],"chk":[["224.0.0.9を宛先に使うルーティングプロトコルは?","RIPv2"],["ホストがマルチキャストのグループへの参加をルータに伝えるプロトコルは?","IGMP"]],"trap":["先頭4ビットが1111なのはクラスE（予約）である。127.0.0.1はループバック、ホスト部が全部1のアドレスはブロードキャストで、どちらもマルチキャストではない。"],"depth":2,"ex":["2024-NW-7","2024-NW-13"],"x":938,"y":151},{"id":"n_iphdr","name":"IPv4ヘッダ","subj":"IP","area":"IPの仕組み","pre":["n_ipv4addr"],"pts":["IPv4ヘッダはオプションなしで20オクテットで、バージョン、ヘッダ長、ToS（DSCP）、全長、識別子、フラグ、フラグメントオフセット、TTL、プロトコル番号、ヘッダチェックサム、送信元・宛先IPアドレスを含む。","プロトコル番号はデータ部の中身を示し、ICMPは1、TCPは6、UDPは17、ESPは50、AHは51、OSPFは89である。","TTLはルータを1つ通るたびに1減り、0になるとパケットを捨ててICMPの時間超過を送り返す。経路のループでパケットが回り続けるのを防ぐ。","ポート番号はIPヘッダではなくTCPやUDPのヘッダに、MACアドレスはイーサネットのヘッダにある。"],"fml":[],"chk":[["IPv4ヘッダのプロトコル番号で、TCPを表す値は?","6"],["IPv4ヘッダ（オプションなし）の長さは?","20オクテット"]],"trap":["ICMPにはポート番号がない。ICMPかどうかは、TCPやUDPのヘッダではなく、IPヘッダのプロトコル番号で分かる。"],"depth":2,"ex":["2023-NW-5","2024-NW-10","2025-NW-7"],"x":1116,"y":151},{"id":"n_mtu","name":"MTUとフラグメント","subj":"IP","area":"IPの仕組み","pre":["n_iphdr","n_ethernet"],"pts":["MTUは1つのフレームで運べるIPパケットの最大長で、イーサネットでは1,500オクテットである。","MTUより長いIPv4パケットはルータが分割（フラグメント化）し、受信側が識別子、フラグ、フラグメントオフセットを使って組み立て直す。","TCPで1つのセグメントに入れるデータの最大長MSSは、MTUからIPヘッダ（20）とTCPヘッダ（20）を引いた値で、イーサネットでは1,460オクテットになる。","経路MTU探索は、DFビット（分割禁止）を立てて送り、大きすぎるときに返るICMPを手がかりに、経路の途中で最も小さいMTUを見つける方法である。","IPv6ではルータは分割せず、必要なら送信元だけが分割する。"],"fml":["MSS＝MTU−IPヘッダ−TCPヘッダ＝1,500−20−20＝1,460"],"chk":[["MTUが1,492オクテットのPPPoEで、オプションなしのIPv4とTCPを使うときのMSSは?","1,452オクテット"],["IPv4でフラグメント化を禁止するヘッダのビットは?","DFビット"]],"trap":["MACヘッダとFCSはMTUに含まれない。MTUから引くのはIPヘッダとTCPヘッダだけである。"],"depth":3,"ex":["2023-NW-5"],"x":1116,"y":231},{"id":"n_ipv6","name":"IPv6アドレスとヘッダ","subj":"IP","area":"IPの仕組み","pre":["n_ipv4addr"],"pts":["IPv6アドレスは128ビットで、16ビットずつ16進数で8つに区切って書き、0が続くブロックは1か所だけ「::」で省略できる。","主なアドレスは、グローバルユニキャスト（2000::/3）、リンクローカル（fe80::/10。各インタフェースに必ず付く）、マルチキャスト（ff00::/8）で、ブロードキャストはない。","IPv6の基本ヘッダは40オクテットの固定長で、チェックサムを持たず、オプションは拡張ヘッダとして後ろにつなぐ。TTLに当たる項目はホップリミットである。","アドレスの自動設定には、ルータ広告のプレフィックスから自分でアドレスを作るSLAAC（ステートレス）と、DHCPv6サーバから受け取るステートフルな方式がある。","IPv4と共存させるには、両方を同時に動かすデュアルスタック、IPv6パケットをIPv4で包むトンネル、アドレスを変換するNAT64などを使う。"],"fml":[],"chk":[["IPv6のリンクローカルアドレスのプレフィックスは?","fe80::/10"],["IPv6の基本ヘッダの長さは?","40オクテット"]],"trap":["IPv6にはブロードキャストがない。同じリンクの全ノードへ送るときは、マルチキャスト（ff02::1）を使う。"],"depth":2,"ex":[],"x":760,"y":231},{"id":"n_arp","name":"ARP","subj":"IP","area":"IPの周辺技術","pre":["n_ipv4addr","n_ethernet"],"pts":["ARPは、同じネットワークにいる相手のIPv4アドレスから、そのMACアドレスを求めるプロトコルである。","ARP要求はブロードキャストで全員に送り、そのIPアドレスを持つ機器だけがユニキャストでARP応答を返す。","得たMACアドレスはARPテーブル（キャッシュ）にしばらく保存する。宛先が別のネットワークなら、デフォルトゲートウェイのMACアドレスを求める。","自分のIPアドレスを問い合わせるGratuitous ARPは、アドレスの重複の検出や、機器を交換したときに周りのキャッシュを更新させるのに使う。","RARPは逆に、MACアドレスから自分のIPアドレスを得る古いプロトコルである。IPv6ではARPを使わず、ICMPv6の近隣探索が代わりを務める。"],"fml":[],"chk":[["ARP要求は、ユニキャストとブロードキャストのどちらで送るか?","ブロードキャスト"],["MACアドレスから自分のIPアドレスを得るプロトコルは?","RARP"]],"trap":["ARPとRARPはIPv4のためのもので、IPv6のアドレス解決には使わない。"],"depth":2,"ex":["2023-NW-1","2024-NW-6"],"x":760,"y":389},{"id":"n_icmp","name":"ICMP","subj":"IP","area":"IPの周辺技術","pre":["n_iphdr"],"pts":["ICMPはIPの通信の誤りや状態を知らせるプロトコルで、IPヘッダのプロトコル番号1で運ばれ、ポート番号を持たない。","pingは、エコー要求（タイプ8）とエコー応答（タイプ0）で疎通を確かめる。","宛先に届けられないときは到達不能（タイプ3）、TTLが0になったときは時間超過（タイプ11）が返る。tracerouteはTTLを1から順に増やして送り、返ってくる時間超過で経路を調べる。","リダイレクト（タイプ5）は、もっと良い次のルータがあることを送信元に知らせる。","経路MTU探索では、DFビット付きのパケットが大きすぎると、到達不能（フラグメントが必要）が返る。"],"fml":[],"chk":[["pingが使うICMPのメッセージは?","エコー要求とエコー応答"],["tracerouteが経路を調べるのに使うICMPのメッセージは?","時間超過"]],"trap":["ICMPはトランスポート層のプロトコルではなく、TCPやUDPのポート番号では識別できない。"],"depth":3,"ex":["2025-NW-7"],"x":938,"y":469},{"id":"n_ndp","name":"ICMPv6と近隣探索","subj":"IP","area":"IPの周辺技術","pre":["n_ipv6","n_arp"],"pts":["IPv6では、ICMPv6が誤りの通知に加えて、近隣探索（NDP）やマルチキャストのグループ管理（MLD）を受け持つ。","近隣要請（NS）と近隣広告（NA）で、相手のIPv6アドレスに対応するMACアドレスを解決する。IPv4のARPの役割を果たすのはICMPv6である。","ルータ要請（RS）とルータ広告（RA）で、ホストはプレフィックスやデフォルトルータを知り、SLAACでアドレスを作る。RAのMフラグやOフラグで、DHCPv6を使うかどうかも伝える。","アドレスを使い始める前に、そのアドレス宛てにNSを送り、応答がないことで重複がないと確かめる重複アドレス検出（DAD）も、近隣探索で行う。","経路MTU探索で使う「パケット過大」（Packet Too Big）はICMPv6の誤り通知で、近隣探索のメッセージではない。DHCPv6サーバはマルチキャストで探し、リンクローカルのプレフィックスfe80::/10は決まっているので、RAで受け取るものではない。"],"fml":[],"chk":[["IPv6でアドレスの重複がないかを確かめる仕組みは?","DAD（重複アドレス検出）"],["IPv6でMACアドレスを解決するのに使うメッセージは?","近隣要請（NS）と近隣広告（NA）"]],"trap":["IPv6のアドレス解決はICMPv6で行う。DHCPv6やIGMP、RIPngではない。"],"depth":3,"ex":["2023-NW-1","2024-NW-6","2025-NW-12"],"x":1116,"y":469},{"id":"n_dhcp","name":"DHCP","subj":"IP","area":"IPの周辺技術","pre":["n_ipv4addr"],"pts":["DHCPは、IPアドレス、サブネットマスク、デフォルトゲートウェイ、DNSサーバなどの設定を、端末に自動で貸し出すプロトコルである。","手順はDISCOVER（探索、ブロードキャスト）→OFFER（提案）→REQUEST（要求）→ACK（承認）の順で、UDPの67番（サーバ）と68番（クライアント）を使う。","貸し出したアドレスには有効期間（リース期間）があり、クライアントは期間の半分を過ぎると延長を要求する。","DISCOVERはブロードキャストでルータを越えないので、別のネットワークのDHCPサーバを使うときは、ルータにDHCPリレーエージェントを置く。","IPv6では、DHCPv6でアドレスを配るステートフルな方式と、RAとSLAACでアドレスを作るステートレスな方式がある。"],"fml":[],"chk":[["DHCPで、クライアントが最初に送るメッセージは?","DHCPDISCOVER"],["DHCPサーバが使うUDPのポート番号は?","67"]],"trap":["DHCPはルータを越えないブロードキャストを使う。サーバを別のセグメントに置くならリレーエージェントが要る。"],"depth":2,"ex":[],"x":938,"y":389},{"id":"n_nat","name":"NATとNAPT","subj":"IP","area":"IPの周辺技術","pre":["n_ipv4addr","n_port"],"pts":["NATはプライベートアドレスとグローバルアドレスを1対1で変換し、NAPT（IPマスカレード）はポート番号も変換して、1つのグローバルアドレスを多くの端末で共有する。","NAPTの装置は、内側のアドレスとポートの組と外側のポートとの対応表を作り、戻りのパケットを正しい端末へ届ける。","外から始まる通信は対応表がないと届かないので、内側のサーバを公開するには静的な対応（ポートフォワーディング）を設定する。","IPアドレスを書き換えると、それを含むチェックサムや認証値も変わる。IPsecのAHはIPヘッダも認証するのでNATと両立せず、ESPはUDPの4500番で包むNATトラバーサルで通す。","IPv4アドレスの不足を補う技術で、ISPの側でさらに変換するキャリアグレードNAT（CGN）もある。"],"fml":[],"chk":[["1つのグローバルアドレスを複数の端末で共有するために、ポート番号も変換する方式は?","NAPT（IPマスカレード）"],["NATの環境でIPsecを通すとき、ESPを包むのに使うUDPのポート番号は?","4500"]],"trap":["NAPTの内側の端末へは、静的な設定がない限り、外から通信を始められない。"],"depth":2,"ex":[],"x":1116,"y":389},{"id":"n_dns","name":"DNSの仕組み","subj":"IP","area":"IPの周辺技術","pre":["n_ipv4addr"],"pts":["DNSはドメイン名とIPアドレスなどを対応づける分散データベースで、ルートを頂点とする木構造のゾーンを、それぞれの権威DNSサーバが管理する。","クライアントのリゾルバはキャッシュDNSサーバ（フルサービスリゾルバ）に再帰的に問い合わせ、キャッシュDNSサーバはルートから順に権威DNSサーバをたどって（反復問合せ）答えを得て、TTLの間覚えておく。","主な資源レコードは、A（IPv4アドレス）、AAAA（IPv6アドレス）、MX（メールサーバ）、NS（権威DNSサーバ）、CNAME（別名）、PTR（逆引き）、TXT（SPFなどの文字情報）である。","問合せは普通UDPの53番を使い、応答が大きいときやゾーン転送ではTCPの53番を使う。","権威DNSサーバはプライマリとセカンダリで二重化し、セカンダリはゾーン転送で内容を写して、名前解決の可用性を高める。"],"fml":[],"chk":[["IPv6アドレスを表すDNSの資源レコードは?","AAAA"],["IPアドレスからドメイン名を引く（逆引き）ときのレコードは?","PTR"]],"trap":["キャッシュDNSサーバが誰からの再帰的な問合せでも受け付ける（オープンリゾルバ）と、DNSを使った増幅攻撃に悪用される。"],"depth":2,"ex":[],"x":760,"y":469},{"id":"n_tunnel","name":"トンネリングとVPN","subj":"IP","area":"IPの周辺技術","pre":["n_iphdr"],"pts":["トンネリングは、あるパケットを丸ごと別のプロトコルのデータ部に入れて（カプセル化して）運ぶ技術で、外側のヘッダで出口まで届けてから元のパケットを取り出す。","GREやIP-in-IPはIPパケットをIPで包み、L2TPはPPPのフレームをUDPで運ぶ。IPv6パケットをIPv4で包んでIPv4の網を越えるトンネルもある。","VPNには、インターネットの上で暗号化して作るインターネットVPN（IPsecやTLSを使う）と、通信事業者の閉じた網で作るIP-VPN（MPLSを使う）や広域イーサネットがある。","MPLSは、パケットに短いラベルを付け、ラベルを見て転送する技術で、IP-VPNで利用者ごとの経路を分けるのに使う。","包むたびにヘッダが増えるので、トンネルの中で運べる元のパケットの最大長（MTU）は小さくなる。"],"fml":[],"chk":[["PPPのフレームをUDPで運ぶトンネリングのプロトコルは?","L2TP"],["通信事業者の閉域網で、ラベルを使って転送するIP-VPNの技術は?","MPLS"]],"trap":["トンネリングだけでは暗号化されない。GREやL2TPは、IPsecなどと組み合わせて初めて内容が守られる。"],"depth":3,"ex":[],"x":760,"y":549},{"id":"n_port","name":"ポート番号","subj":"IP","area":"トランスポート層","pre":["n_osi"],"pts":["ポート番号は16ビットの値で、トランスポート層で、同じホストの中のどのアプリケーション宛てかを区別する。","0〜1023はウェルノウンポート、1024〜49151は登録済みポート、49152〜65535はクライアントが一時的に使う動的ポートである。","主なポートは、FTP 20/21、SSH 22、Telnet 23、SMTP 25、DNS 53、DHCP 67/68、HTTP 80、POP3 110、NTP 123、IMAP 143、SNMP 161/162、BGP 179、HTTPS 443、IKE 500、RIP 520、メールの投稿（サブミッション）587である。","1つの通信は、送信元と宛先のIPアドレス、送信元と宛先のポート番号、プロトコルの5つの組で識別される。","送信元ポート番号と宛先ポート番号は、TCPとUDPのどちらのヘッダにもある。"],"fml":[],"chk":[["SMTPのウェルノウンポートは?","25"],["HTTPSのウェルノウンポートは?","443"]],"trap":["ポート番号はIPヘッダやMACヘッダにはなく、TCPやUDPのヘッダにある。宛先IPアドレスやTTLはIPヘッダの項目である。"],"depth":1,"ex":["2024-NW-10"],"x":760,"y":707},{"id":"n_udp","name":"UDP","subj":"IP","area":"トランスポート層","pre":["n_port"],"pts":["UDPはコネクションを作らず、再送や順序の制御もしない軽いプロトコルで、ヘッダは送信元ポート、宛先ポート、長さ、チェックサムの8オクテットだけである。","遅れて届くより欠けるほうがましな音声や映像（RTP）、問合せと応答が1往復で済むDNS、DHCP、NTP、SNMP、RIPなどがUDPを使う。","ブロードキャストやマルチキャストのような1対多の通信はUDPで行う。","信頼性が必要なら、アプリケーションの側で確認や再送を作る。QUIC（HTTP/3で使う）はUDPの上で再送や暗号化を行う。","送信元のIPアドレスを偽っても送れてしまうので、UDPのサービスは反射型の攻撃に悪用されやすい。"],"fml":[],"chk":[["UDPのヘッダの長さは?","8オクテット"],["遅れて届くより欠けるほうがましな音声をIP電話で運ぶプロトコルと、その下のトランスポートプロトコルは?","RTPとUDP"]],"trap":["UDPのヘッダにはシーケンス番号や確認応答番号がなく、順序の制御や再送はしない。"],"depth":2,"ex":[],"x":760,"y":787},{"id":"n_tcp","name":"TCPのヘッダと番号","subj":"IP","area":"トランスポート層","pre":["n_port"],"pts":["TCPヘッダはオプションなしで20オクテットで、送信元・宛先ポート、シーケンス番号、確認応答番号（各32ビット）、ヘッダ長、フラグ（SYN、ACK、FIN、RST、PSH、URG）、ウィンドウサイズ（16ビット）、チェックサムなどを含む。","シーケンス番号は送るデータのオクテット単位の位置を示し、続けて送るセグメントのシーケンス番号は、直前のセグメントのシーケンス番号にそのデータのオクテット数を足した値になる。","確認応答番号は「次に受け取りたいオクテットのシーケンス番号」で、受け取ったセグメントのシーケンス番号にそのデータ長を足した値を返す。","シーケンス番号の初期値は接続ごとにランダムに選び、32ビットの最大値（2^{32}−1）を超えると0に戻る。"],"fml":[],"chk":[["シーケンス番号1,000で500オクテットのデータを送った後、続けて送るセグメントのシーケンス番号は?","1,500"],["シーケンス番号2,000、データ長100オクテットのセグメントを受け取った側が返す確認応答番号は?","2,100"]],"trap":["確認応答番号は、受け取ったシーケンス番号そのものではなく、次に期待する番号である。番号は1ずつではなく、オクテット数ずつ増える。"],"depth":2,"ex":["2023-NW-5","2024-NW-9"],"x":938,"y":787},{"id":"n_tcpconn","name":"TCPの接続と状態","subj":"IP","area":"トランスポート層","pre":["n_tcp"],"pts":["TCPはSYN→SYN+ACK→ACKの3ウェイハンドシェイクで接続を確立し、互いのシーケンス番号の初期値を伝え合う。","サーバはLISTEN（待ち受け）の状態でSYNを受け付け、SYN+ACKを返してSYN-RECEIVEDになり、ACKを受けてESTABLISHEDになる。クライアントはSYNを送るとSYN-SENTになる。","切断はFINとACKを双方向でやり取りし、先に切断を始めた側は、遅れて届くパケットに備えてTIME-WAITで一定時間待つ。","RSTは接続を強制的に打ち切るときに送る。","SYNだけを大量に送り、SYN-RECEIVEDの接続をため込ませて資源を使い果たさせるのがSYNフラッド攻撃である。"],"fml":[],"chk":[["サーバがSYN+ACKを返して、最後のACKを待っている状態は?","SYN-RECEIVED"],["先に切断を始めた側が、最後に一定時間待つ状態は?","TIME-WAIT"]],"trap":["SYN-SENTはSYNを送った側（クライアント）の状態である。サーバがSYNを待ち受けるのはLISTENである。"],"depth":3,"ex":["2025-NW-11"],"x":938,"y":867},{"id":"n_window","name":"フロー制御とウィンドウ","subj":"IP","area":"トランスポート層","pre":["n_tcp"],"pts":["TCPでは受信側が受け取れる量をウィンドウサイズとして知らせ、送信側はその範囲なら確認応答を待たずに続けて送る（スライディングウィンドウ）。","確認応答が届くとウィンドウが先へ進む。受信側のバッファがいっぱいならウィンドウを0と知らせて送信を止めさせる。","確認応答を待たずに送れる量がウィンドウサイズに限られるので、1回の往復時間（RTT）の間に送れるのは最大でウィンドウサイズ分である。","ヘッダのウィンドウ欄は16ビットで最大65,535オクテットなので、高速で遠い回線では、ウィンドウスケールのオプションで拡大する。"],"fml":["最大スループット＝ウィンドウサイズ÷RTT"],"chk":[["ウィンドウサイズ65,536バイト、RTT 10ミリ秒のときの最大スループットは約何Mビット/秒か?","65,536×8÷0.01≒52Mビット/秒"],["ウィンドウサイズを0と知らされた送信側はどうするか?","送信を止め、ウィンドウが開くのを待つ"]],"trap":["回線を速くしても、ウィンドウサイズ÷RTTを超えてスループットは上がらない。"],"depth":3,"ex":[],"x":760,"y":867},{"id":"n_retrans","name":"TCPの再送制御","subj":"IP","area":"トランスポート層","pre":["n_tcp"],"pts":["TCPは、送ったセグメントへの確認応答が再送タイムアウト（RTO）までに来なければ、そのセグメントを再送する。RTOは測ったRTTをもとに決める。","受信側は途中が抜けると、同じ確認応答番号を繰り返し返す（重複ACK）。送信側は重複ACKを3回受けると、タイムアウトを待たずに再送する（高速再送）。","SACK（選択確認応答）を使うと、受信側は受け取り済みの範囲を知らせ、送信側は抜けた部分だけを再送できる。","再送を繰り返すたびにRTOを倍に延ばし、混雑した網に負荷をかけ続けないようにする。"],"fml":[],"chk":[["送信側が高速再送を行う合図は?","同じ確認応答番号の重複ACKを3回受けること"],["受け取り済みの範囲を知らせて、抜けた部分だけを再送させる仕組みは?","SACK（選択確認応答）"]],"trap":["重複ACKが1回来ただけでは再送しない。パケットの順序が入れ替わっただけでも重複ACKは起こるからである。"],"depth":3,"ex":[],"x":1116,"y":867},{"id":"n_congestion","name":"輻輳制御","subj":"IP","area":"トランスポート層","pre":["n_window"],"pts":["輻輳制御は網の混雑を推定して送信量を調整する仕組みで、送信側は輻輳ウィンドウ（cwnd）と受信側のウィンドウの小さいほうまで送る。","スロースタートではcwndを小さく始め、RTTごとにほぼ倍に増やす。しきい値を超えると輻輳回避に移り、RTTごとに1セグメントずつ増やす。","Renoなど従来の方式はパケットの損失を混雑の合図としてcwndを減らし、CUBICは最後の損失からの時間の3次関数でcwndを増やす。","BBRはGoogleが開発した方式で、損失ではなく、ボトルネックの帯域と往復の伝搬時間（最小のRTT）を測って送信の速さを決める。","HMACは改ざん検知の認証符号、RSAは公開鍵暗号、SPFはOSPFの最短経路の計算法であり、どれもTCPの輻輳制御のアルゴリズムではない。"],"fml":[],"chk":[["パケット損失ではなく、ボトルネックの帯域と往復の伝搬時間を推定して送信量を決める輻輳制御は?","BBR"],["スロースタートの間、輻輳ウィンドウはRTTごとにどう増えるか?","ほぼ2倍ずつ増える"]],"trap":["フロー制御（受信側の都合で抑える）と輻輳制御（網の混雑に合わせて抑える）を混同しない。"],"depth":4,"ex":["2023-NW-4"],"x":760,"y":947},{"id":"n_routing","name":"ルーティングの基本","subj":"IP","area":"ルーティング","pre":["n_subnet"],"pts":["ルータは経路表（ルーティングテーブル）の宛先ネットワークと次の転送先を見てパケットを中継し、当てはまる経路が複数あれば、プレフィックスが最も長いものを選ぶ（最長一致）。","どの経路にも当てはまらない宛先は、デフォルトルート（0.0.0.0/0）に従って送る。","経路表は、人が設定する静的ルーティングか、ルータどうしが情報を交換する動的ルーティングで作る。動的ルーティングは、障害が起きると自動で経路を切り替える。","動的ルーティングのプロトコルは、組織の中（AS内）で使うIGP（RIP、OSPF）と、AS間で使うEGP（BGP）に分かれる。","経路の決め方には、距離（ホップ数）と方向を交換する距離ベクトル型（RIP）、リンクの状態を交換して各ルータが網の地図を作るリンクステート型（OSPF）、ASの経路を交換するパスベクトル型（BGP）がある。"],"fml":[],"chk":[["宛先10.1.2.3に対し、10.1.0.0/16と10.1.2.0/24の経路があるとき、選ばれるのは?","10.1.2.0/24（最長一致）"],["AS間の経路制御に使うプロトコルの種類は、IGPとEGPのどちらか?","EGP"]],"trap":["静的ルーティングでは、障害が起きても経路は自動で切り替わらない。"],"depth":3,"ex":["2023-NW-3","2023-NW-7"],"x":849,"y":1105},{"id":"n_rip","name":"RIP","subj":"IP","area":"ルーティング","pre":["n_routing"],"pts":["RIPは距離ベクトル型のプロトコルで、経由するルータの数（ホップ数）が最小の経路を選ぶ。最大は15ホップで、16は到達不能を表す。","30秒ごとに経路表の全体を隣のルータに送り、UDPの520番を使う。","RIPv1はサブネットマスクを送れずブロードキャストを使うが、RIPv2はサブネットマスクを送れて可変長サブネットマスクに対応し、マルチキャスト（224.0.0.9）と認証も使える。","IPv6に対応した版はRIPngで、RIPv1とRIPv2はIPv6に対応していない。","距離が無限に増え続ける問題をスプリットホライズンなどで抑えるが、収束が遅く、大規模な網には向かない。"],"fml":[],"chk":[["RIPで到達不能を表すホップ数は?","16"],["RIPが経路表を送る間隔は?","30秒"]],"trap":["可変長サブネットマスクとマルチキャストはRIPv2でも使える。OSPFだけの特徴ではない。"],"depth":4,"ex":["2024-NW-4","2024-NW-14","2025-NW-10"],"x":849,"y":1185},{"id":"n_ospf","name":"OSPF","subj":"IP","area":"ルーティング","pre":["n_routing"],"pts":["OSPFはリンクステート型のプロトコルで、各ルータがLSAを交換して同じリンク状態データベース（LSDB）を持ち、ダイクストラ法（SPF）で最短経路を計算する。","経路の良さはコストの合計で比べ、コストは基準帯域÷インタフェースの帯域で決めることが多い（基準帯域は100Mビット/秒が一般的）ので、帯域の広い回線が選ばれやすい。","網をエリアに分け、すべてのエリアをバックボーンエリア（エリア0）につなぐ階層構造にして、LSAの量と計算の負荷を減らす。","Helloパケットで隣接関係を作り、変化があったときだけLSAを送る。IPのプロトコル番号89で直接運ばれ、マルチキャストの224.0.0.5と224.0.0.6を使う。","IPv4用がOSPFv2、IPv6用がOSPFv3である。可変長サブネットマスクに対応し、障害が起きると動的に経路を変える。"],"fml":[],"chk":[["OSPFv2が対応しているIPのバージョンは?","IPv4だけ"],["OSPFで、すべてのエリアがつながるべきエリアの番号は?","エリア0（バックボーンエリア）"]],"trap":["OSPFはAS内で使うIGPである。AS間のEGPはBGPである。"],"depth":4,"ex":["2023-NW-3","2024-NW-1","2024-NW-4","2024-NW-14","2025-NW-10"],"x":1027,"y":1185},{"id":"n_bgp","name":"BGP","subj":"IP","area":"ルーティング","pre":["n_routing"],"pts":["BGP-4はAS（自律システム）の間で経路を交換するEGPで、通るASの並び（AS_PATH）などの属性で経路を選ぶパスベクトル型である。","ASは同じ管理ポリシーで運用されるネットワークの集まりで、2オクテット又は4オクテットのAS番号で識別される。","BGPはTCPの179番で相手のルータ（ピア）と接続し、最初に全経路を交換した後は、経路が変わったときだけ差分（UPDATE）を送る。","AS間の接続をeBGP、同じAS内のBGPルータどうしの接続をiBGPという。CIDRに対応し、経路の集約もできる。","ホップ数で経路を選ぶのはRIP、エリアとバックボーンを持ち帯域をコストに組み込むのはOSPFで、BGPではない。"],"fml":[],"chk":[["BGPが接続に使うトランスポートプロトコルとポート番号は?","TCPの179番"],["BGPでASを識別するAS番号の長さは?","2オクテット又は4オクテット"]],"trap":["Router-LSAやエリア、Helloによる隣接関係はOSPFの用語で、BGPのASの説明ではない。"],"depth":4,"ex":["2023-NW-7","2024-NW-1","2025-NW-10"],"x":849,"y":1265},{"id":"n_sdn","name":"SDNとOpenFlow","subj":"IP","area":"ルーティング","pre":["n_routing"],"pts":["SDNは、経路を決める制御（コントロールプレーン）とパケットを転送する処理（データプレーン）を分け、ソフトウェアのコントローラで網全体をまとめて制御する考え方である。","OpenFlowでは、スイッチは、コントローラから設定されたフローテーブルの条件と動作に従ってパケットを処理する。","フローテーブルに当てはまらないパケットを受けたスイッチは、Packet-Inメッセージでそのパケットをコントローラへ送る。","コントローラはFlow-Modでスイッチのフローテーブルを書き換え、Packet-Outでスイッチに特定のパケットを出力させる。Echoは接続が生きているかの確認に使う。","ネットワークの仮想化には、VXLANのようにL2のフレームをUDPで包み、物理的な網の上に多数の論理的なL2の網を作る技術もある。"],"fml":[],"chk":[["Packet-Outメッセージを送るのは、コントローラとスイッチのどちらか?","コントローラ"],["コントローラがスイッチのフローテーブルを変更するメッセージは?","Flow-Mod"]],"trap":["Packet-Outはコントローラからスイッチへ送るメッセージである。向きを取り違えない。"],"depth":4,"ex":["2025-NW-13"],"x":1027,"y":1265},{"id":"n_http","name":"HTTP","subj":"応用","area":"アプリケーション","pre":["n_port"],"pts":["HTTPはWebブラウザとWebサーバの間で要求と応答をやり取りするプロトコルで、要求メッセージはリクエスト行、ヘッダ、空行、メッセージボディの順に並ぶ。","GETメソッドでは、フォームの入力データをURLの後ろに「?名前=値」の形で付けるので、データはリクエスト行に入る。POSTメソッドでは、データをメッセージボディに入れる。","応答の最初の行にはステータスコードが入り、200は成功、301と302は転送、404は見つからない、500はサーバ内部の誤りを表す。","HTTP自体は状態を持たない（ステートレス）ので、ログイン状態などはcookieで保つ。HTTP/1.1では1つのTCP接続を続けて使える（持続的接続）。","HTTP/2は1つの接続で複数の要求を並行して運び、HTTP/3はQUIC（UDP）の上で動く。HTTPSはHTTPをTLSで守ったもので、443番を使う。"],"fml":[],"chk":[["GETメソッドで送るフォームのデータは、URLのどこに付くか?","「?」の後ろ（クエリ文字列）"],["HTTPのステータスコード404の意味は?","要求したものが見つからない"]],"trap":["GETのデータはヘッダではなくリクエスト行（URL）に入る。URLは記録に残りやすいので、秘密の情報はGETで送らない。"],"depth":2,"ex":["2025-NW-6"],"x":1422,"y":71},{"id":"n_web","name":"Webの関連技術","subj":"応用","area":"アプリケーション","pre":["n_http"],"pts":["WebDAVはHTTPを拡張したプロトコルで、Webサーバ上のファイルの参照、作成、削除、ロック、バージョン管理を行える。","Web API（REST API）は、HTTPで呼び出すとJSONなどの形式でデータを返す、プログラム向けの窓口である。","マッシュアップは、他のサイトが提供するWeb API（地図検索など）を呼び出して得た情報を組み合わせ、自分のWebページで新しいサービスとして表示する手法である。ページを切り替えずに一部だけを書き換えるのはAjaxという別の技術である。","プロキシサーバはクライアントの代わりにWebサーバへ接続し、リバースプロキシはWebサーバの前に置いて、負荷分散やキャッシュを行う。","CDNは、コンテンツの複製を各地のキャッシュサーバに置き、利用者の近くから配信して、元のサーバの負荷と応答時間を減らす。"],"fml":[],"chk":[["WebDAVが拡張している元のプロトコルは?","HTTP"],["他のサイトのWeb APIで得た情報を組み合わせて、1つのページで表示する手法は?","マッシュアップ"]],"trap":["SOAPでアプリケーションを連携させること（Webサービス）や、ブラウザでftp://のURLからダウンロードすることはWebDAVではない。プラグインで動画を出すことや、他のサイトへのリンクを並べるだけのことはマッシュアップではない。"],"depth":3,"ex":["2023-NW-13","2023-NW-25","2024-NW-16"],"x":1422,"y":151},{"id":"n_mail","name":"電子メールのプロトコル","subj":"応用","area":"アプリケーション","pre":["n_dns"],"pts":["メールの送信とサーバ間の転送はSMTP（TCPの25番）で行い、宛先ドメインのメールサーバはDNSのMXレコードで探す。","利用者がメールを出すときは、サブミッションポート（587番）に接続し、SMTP-AUTHで認証を受けてから送るのが一般的である。","届いたメールの受信には、端末へ取り込むPOP3（110番）と、サーバ上でフォルダを管理するIMAP4（143番）を使う。TLSで暗号化した版は、POP3Sが995番、IMAPSが993番である。","MIMEは、日本語や添付ファイルなど、テキスト以外のデータをメールで送るための形式である。","Webメールは、ブラウザからHTTPでWebメールのサーバに接続し、そのサーバがIMAPなどでメールを扱う仕組みである。"],"fml":[],"chk":[["サーバ上でメールをフォルダごとに管理しながら読む受信のプロトコルは?","IMAP4"],["宛先ドメインのメールサーバを示すDNSのレコードは?","MX"]],"trap":["POP3とIMAP4は受信用で、送信やサーバ間の転送にはSMTPを使う。"],"depth":3,"ex":["2023-NW-20"],"x":1600,"y":71},{"id":"n_ftp","name":"FTP","subj":"応用","area":"アプリケーション","pre":["n_tcpconn"],"pts":["FTPは、命令をやり取りする制御用のコネクション（サーバの21番）と、ファイルを運ぶデータ転送用のコネクションの2本を使う。","アクティブモードでは、クライアントがPORTコマンドで自分の待ち受けポートを知らせ、サーバの20番からクライアントへデータ転送用のコネクションを張る。","パッシブモードでは、クライアントがPASVコマンドでサーバのデータ転送用のポートを要求し、クライアントからサーバへ接続する。クライアントがNAPTやファイアウォールの内側にあるときに向く。","FTPは利用者名とパスワードを暗号化せずに送るので、SSHを使うSFTPや、TLSを使うFTPSが使われる。","MODEは転送モード、TYPEはデータの形式、ACCTは課金のための情報を指定するコマンドである。"],"fml":[],"chk":[["パッシブモードで、データ転送用のコネクションを張りに行くのはクライアントとサーバのどちらか?","クライアント"],["FTPの制御用のコネクションでサーバが待ち受けるポート番号は?","21"]],"trap":["PORTはクライアントの待ち受けポートを知らせるコマンドで、サーバから接続される（アクティブモード）。"],"depth":4,"ex":["2025-NW-14"],"x":1600,"y":231},{"id":"n_mgmt","name":"ネットワーク管理","subj":"応用","area":"アプリケーション","pre":["n_udp"],"pts":["SNMPは、管理される機器（エージェント）の状態をマネージャが集めるプロトコルで、機器の情報はMIBという木構造の項目で表す。","マネージャはGetRequestで値を読み、SetRequestで設定を変える（UDPの161番）。エージェントは異常などをTrapで自分からマネージャへ知らせる（UDPの162番）。","SNMPv1とv2cはコミュニティ名という平文の合言葉で認証し、SNMPv3は利用者ごとの認証と暗号化ができる。","NTPはUDPの123番で時刻を合わせるプロトコルで、正確な時計からの階層をストラタムで表す。ログの時刻をそろえるのに欠かせない。","syslogは、機器のログをUDPの514番などで収集用のサーバへ送る仕組みである。"],"fml":[],"chk":[["SNMPのエージェントが、自分からマネージャへ異常を知らせるメッセージは?","Trap"],["NTPが使うUDPのポート番号は?","123"]],"trap":["SNMPで機器の情報を表すのはMIBである。MIBは疎通確認の手段ではない。"],"depth":3,"ex":["2023-NW-17"],"x":1778,"y":71},{"id":"n_voip","name":"IP電話と音声品質","subj":"応用","area":"アプリケーション","pre":["n_udp"],"pts":["IP電話は、呼の制御（発信、着信、切断）にSIPを使い、音声そのものはUDPの上のRTPで運ぶ。","音声の符号化の速さは、G.711が64kビット/秒、G.729（CS-ACELP）が8kビット/秒で、1パケットの音声ペイロードは符号化の速さ×パケットを作る周期で求まる。","1パケットにはペイロードのほかにRTP（12）、UDP（8）、IPv4（20）のヘッダ（オクテット）が付くので、周期を短くすると遅延は減るが、ヘッダの割合が増える。","音声品質の指標のうち、MOS値は人が聞いて1〜5で付ける主観評価で、R値は遅延、エコー、雑音、パケット損失などから計算で求める値（0〜100）である。","ジッタは遅延の揺らぎで、受信側は揺らぎ吸収バッファで吸収する。"],"fml":["1パケットの音声ペイロード(バイト)＝符号化の速さ(ビット/秒)×周期(秒)÷8"],"chk":[["G.711（64kビット/秒）で20ミリ秒ごとにパケットを作るときの音声ペイロードは?","64,000×0.02÷8＝160バイト"],["G.729（8kビット/秒）で40ミリ秒ごとにパケットを作るときの音声ペイロードは?","8,000×0.04÷8＝40バイト"]],"trap":["MOS値は主観による評価である。雑音やエコー、遅延から計算する客観的な指標はR値である。"],"depth":3,"ex":["2024-NW-2","2024-NW-15"],"x":1600,"y":151},{"id":"n_qos","name":"QoSと優先制御","subj":"応用","area":"アプリケーション","pre":["n_iphdr"],"pts":["QoSは、音声など遅延に弱い通信を優先したり帯域を確保したりして、通信の品質を保つ仕組みである。","パケットの優先度は、IPv4ヘッダのToS欄の上位6ビットを使うDSCPや、802.1Qタグの3ビットの優先度で表す。","ルータは優先度ごとの待ち行列を持ち、優先度の高い順に送る方式（PQ）や、重みに応じて順に送る方式（WFQ）で送り出す。","シェーピングは、超えた分をバッファで待たせて送信の速さを平らにする。ポリシングは、契約の速さを超えた分を捨てるか、優先度を下げる。","品質の指標には、帯域、遅延、ジッタ（遅延の揺らぎ）、パケット損失率がある。"],"fml":[],"chk":[["IPv4ヘッダで優先度を表すのに使う6ビットの値は?","DSCP"],["超えた分を捨てずにバッファで待たせ、送信の速さを一定にする制御は?","シェーピング"]],"trap":["ポリシングは超えた分を捨てる（又は印を付ける）制御で、待たせて平らにするのはシェーピングである。"],"depth":3,"ex":[],"x":1778,"y":151},{"id":"n_iot","name":"IoTのプロトコル","subj":"応用","area":"アプリケーション","pre":["n_udp"],"pts":["CoAPは、電力や処理能力の小さいIoT機器のための軽いプロトコルで、UDPの上で動き、HTTPに似たGETやPOSTなどの要求を、短いバイナリのヘッダで送る。","CoAPは、確認が必要なメッセージ（Confirmable）では確認応答と再送を使うので、パケット損失が起きやすい網でも、小電力の機器が通信できる。","MQTTは、TCPの上で、ブローカを介して出版・購読（Publish/Subscribe）型で短いメッセージを配る軽いプロトコルである。","LPWAは、省電力で数km以上届く低速な無線通信の総称で、LoRaWAN、Sigfox、NB-IoTなどがある。","CoAPは、大容量のデータや音声・映像のリアルタイム通信のためのものではなく、テキストベースでもない。"],"fml":[],"chk":[["CoAPが下位に使うトランスポートプロトコルは?","UDP"],["ブローカを介して出版・購読型でメッセージを配る、IoT向けのプロトコルは?","MQTT"]],"trap":["CoAPはテキストベースではなく、短いバイナリのヘッダを使う。"],"depth":3,"ex":["2023-NW-8","2025-NW-5"],"x":1422,"y":231},{"id":"n_crypto","name":"暗号とハッシュ","subj":"応用","area":"セキュリティ技術","pre":[],"pts":["共通鍵暗号（AESなど）は暗号化と復号に同じ鍵を使い、処理が速いので、通信の本体の暗号化に使う。鍵の長さは128ビットや256ビットである。","公開鍵暗号（RSA、楕円曲線暗号）は公開鍵で暗号化して秘密鍵で復号する。鍵を配りやすいが処理が遅いので、共通鍵の受渡しや署名に使う。","デジタル署名は、送信者が自分の秘密鍵で署名を作り、受信者が送信者の公開鍵で検証して、送信者の確認と改ざんの検知を行う。","ハッシュ関数（SHA-256など）は任意のデータから固定長の値を作り、元のデータには戻せない。HMACはハッシュ関数と共通鍵で作るメッセージ認証符号で、改ざんの検知に使い、暗号化はしない。","Diffie-Hellman鍵交換は、やり取りを盗聴されても両者だけが共通の鍵を作れる方式で、TLSやIKEで使う。"],"fml":[],"chk":[["デジタル署名を検証するのに使う鍵は?","送信者の公開鍵"],["HMAC-SHA1の用途は、暗号化と改ざん検知のどちらか?","改ざん検知（メッセージ認証）"]],"trap":["署名を作るのは送信者の秘密鍵、検証するのは送信者の公開鍵である。公開鍵で署名して秘密鍵で検証するのではない。"],"depth":0,"ex":["2024-NW-19","2024-NW-21"],"x":1422,"y":389},{"id":"n_pki","name":"証明書とPKI","subj":"応用","area":"セキュリティ技術","pre":["n_crypto"],"pts":["デジタル証明書は、公開鍵とその持ち主を結び付け、認証局（CA）が署名したもので、X.509という形式で書かれる。","サーバ証明書にはサーバのFQDN（ドメイン名）が書かれ、ブラウザは接続先の名前と一致するかを確かめる。IPアドレスの記載は必須ではないので、サーバのIPアドレスを変えても証明書を取り直す必要はない。","クライアント証明書は利用者や端末を認証するためのもので、ICカードやUSBトークンに入れて持ち歩けば、特定のPCに限らずに使える。","有効期限の内でも、秘密鍵の漏えいなどで失効した証明書があるので、CRL（失効リスト）やOCSPで確かめる。","ルート認証局の証明書を信頼の起点にして、中間認証局を経てサーバ証明書までの署名の連鎖をたどって検証する。"],"fml":[],"chk":[["サーバ証明書で、サーバを識別するために書かれる名前は?","FQDN（ドメイン名）"],["証明書が失効していないかをオンラインで問い合わせるプロトコルは?","OCSP"]],"trap":["証明書に入っているのは持ち主の公開鍵で、秘密鍵は入っていない。"],"depth":1,"ex":["2023-NW-19","2025-NW-16"],"x":1422,"y":469},{"id":"n_tls","name":"TLS","subj":"応用","area":"セキュリティ技術","pre":["n_pki"],"pts":["TLSは、TCPの上でアプリケーションの通信を暗号化し、改ざんを検知し、サーバ証明書で接続先のサーバを認証するプロトコルで、HTTPS（443番）などで使う。","ハンドシェイクで使う暗号の組合せを決め、鍵交換（ECDHEなど）で共通鍵を作り、その後のデータはAES（128ビットや256ビット）などの共通鍵暗号で暗号化する。","クライアント証明書を使えば利用者も認証できるが、それは任意であり、Webサーバへの事前の利用者登録がなくてもTLSの通信はできる。","1つのIPアドレスで複数のサイトを運用するときは、SNIで接続したいホスト名を最初に伝え、サーバはそれに合う証明書を返す。","TLS 1.3は、ハンドシェイクを1往復に縮め、安全でない古い暗号方式を外した版である。SSLや古いTLSは脆弱なので使わない。"],"fml":[],"chk":[["TLSでデータ本体の暗号化に使うのは、共通鍵暗号と公開鍵暗号のどちらか?","共通鍵暗号"],["1つのIPアドレスで複数のHTTPSサイトを運用するために、ホスト名を伝えるTLSの拡張は?","SNI"]],"trap":["TLSの共通鍵の長さを「128ビット未満で任意」に選ぶことはない。128ビット以上の決まった長さを使う。"],"depth":2,"ex":["2025-NW-16"],"x":1422,"y":549},{"id":"n_ipsec","name":"IPsec","subj":"応用","area":"セキュリティ技術","pre":["n_crypto","n_tunnel"],"pts":["IPsecはIP層で暗号化と認証を行う仕組みで、認証だけを行うAH（プロトコル番号51）と、暗号化と認証を行うESP（プロトコル番号50）がある。","トランスポートモードはIPのデータ部だけを守り、トンネルモードは元のIPパケット全体を新しいIPヘッダで包んで守るので、拠点間のVPNに使う。","ESPのトンネルモードでは、元のIPヘッダからESPトレーラまでが暗号化され、ESPヘッダからESPトレーラまでが認証（ESP認証データ）の対象になる。新しいIPヘッダは暗号化されない。","通信の前にIKE（UDPの500番、NATを越えるときは4500番）で互いを認証し、使うアルゴリズムと鍵を決めてSAを作る。アルゴリズムを決めるのはAHではなくIKEである。","HMAC-SHA1やHMAC-SHA256はESPやAHで完全性を確かめる認証のアルゴリズムで、暗号化のアルゴリズムはAESなどである。"],"fml":[],"chk":[["ESPのトンネルモードで、ESPヘッダは暗号化の範囲に入るか?","入らない（認証の範囲には入る）"],["IKEが使うUDPのポート番号は?","500"]],"trap":["新しいIPヘッダは経路の途中のルータが読むので暗号化しない。また、AHは暗号化を行わない。"],"depth":4,"ex":["2023-NW-9","2024-NW-21"],"x":1778,"y":469},{"id":"n_auth","name":"802.1XとRADIUS","subj":"応用","area":"セキュリティ技術","pre":["n_pki"],"pts":["IEEE 802.1Xは、LANや無線LANにつなぐ利用者をポートの単位で認証する枠組みで、端末（サプリカント）、スイッチやアクセスポイント（オーセンティケータ）、認証サーバの3者で構成し、認証の手順にはEAPを使う。","認証サーバには一般にRADIUSを使う。RADIUSはリモートアクセスなどで認証、認可、アカウンティング（利用記録）の情報をやり取りするプロトコルで、UDPの1812番と1813番を使う。","EAP-TLSはサーバとクライアントの両方の証明書で認証するので、クライアント証明書が必要である。PEAPやEAP-TTLSはサーバ証明書だけを使い、利用者はパスワードなどで認証する。","EAP-MD5はパスワードのハッシュ値だけで利用者を認証し、サーバを認証しない。EAP-FASTは証明書の代わりにPACという資格情報を使う。","PAPとCHAPはPPPの認証方式、PPTPはVPNのトンネリングのプロトコルで、どれもアカウンティングの情報は扱わない。"],"fml":[],"chk":[["PEAPやEAP-TTLSで必要な証明書は、サーバとクライアントのどちらのものか?","サーバ証明書だけ"],["RADIUSのアカウンティングが使うUDPのポート番号は?","1813"]],"trap":["802.1Xは認証の枠組みである。パスワードをセッションごとに作る仕組みや、衝突を検知する方式ではない。"],"depth":2,"ex":["2023-NW-19","2023-NW-21","2024-NW-8","2025-NW-19"],"x":1600,"y":549},{"id":"n_wlansec","name":"無線LANのセキュリティ","subj":"応用","area":"セキュリティ技術","pre":["n_wlan","n_auth"],"pts":["WEPはRC4を使う古い方式で、短時間で鍵が解読されるので使わない。WPA2はAES（CCMP）で暗号化し、WPA3はさらに強くした方式である。","Personalモードは事前共有鍵（PSK）やパスフレーズで接続し、WPA3-PersonalはSAEという鍵交換で、パスワードの総当たりによる解読に強くした。","Enterpriseモードは、IEEE 802.1Xで利用者ごとに認証し、認証の後に動的に作られて共有される暗号鍵で通信を暗号化する。WPA3-Enterpriseもこの構成である。","SSIDはネットワークの名前で鍵ではない。SSIDを隠すステルス機能やMACアドレスフィルタリングだけでは十分な対策にならない。","EAPは認証の手順の枠組み、RADIUSは認証サーバとのプロトコルで、どちらも無線区間の通信を暗号化する方式そのものではない。"],"fml":[],"chk":[["WEPで使われ、脆弱性が知られている暗号方式は?","RC4"],["WPA3-Personalで使う、総当たりに強い鍵交換の方式は?","SAE"]],"trap":["SSIDは秘密鍵ではない。名前を知っていても、それだけで暗号化された通信ができるわけではない。"],"depth":3,"ex":["2025-NW-19"],"x":1600,"y":629},{"id":"n_dnssec","name":"DNSのセキュリティ","subj":"応用","area":"セキュリティ技術","pre":["n_dns","n_crypto"],"pts":["DNSキャッシュポイズニングは、偽の応答をキャッシュDNSサーバに覚え込ませ、利用者を偽のサーバへ誘導する攻撃である。","DNSSECは、権威DNSサーバが資源レコードにデジタル署名（RRSIG）を付け、受け取った側が公開鍵（DNSKEY）で検証して、応答の送り主の正当性とデータの完全性を確かめる仕組みである。","上位のゾーンが下位のゾーンの鍵のハッシュ（DSレコード）に署名するので、ルートから信頼の連鎖をたどって検証できる。DNSSECは暗号化はしない。","TSIGは、共通鍵とハッシュ関数を使い、ゾーン転送や動的更新の要求を送ってきた相手を認証する仕組みで、DNSSECとは別のものである。","キャッシュDNSサーバは、再帰的な問合せを受け付ける送信元を自組織などに限り、オープンリゾルバにしない。"],"fml":[],"chk":[["DNSSECで資源レコードに付けるデジタル署名のレコードは?","RRSIG"],["共通鍵とハッシュ関数で、ゾーン転送や動的更新の相手を認証する仕組みは?","TSIG"]],"trap":["DNSSECは応答の正しさを確かめる仕組みで、通信の暗号化でも、セカンダリDNSサーバによる二重化でもない。"],"depth":3,"ex":["2025-NW-20"],"x":1600,"y":469},{"id":"n_mailsec","name":"メールのセキュリティ","subj":"応用","area":"セキュリティ技術","pre":["n_mail","n_crypto"],"pts":["OP25B（Outbound Port 25 Blocking）は、ISPが、自社の動的IPアドレスから自社の管理外のネットワークのTCP 25番への直接の通信を遮断して、迷惑メールの送信を防ぐ対策である。","IP25B（Inbound Port 25 Blocking）は、ISPが、他社の動的IPアドレスから自社の受信メールサーバの25番への接続を遮断する対策である。","SPFは、送信元ドメインのDNSに、そのドメインのメールを送ってよいサーバのIPアドレスをSPFレコード（TXTレコード）として書いておき、受信側が送ってきたサーバのIPアドレスと照らし合わせる送信ドメイン認証である。","DKIMは送信側のメールサーバが秘密鍵でメールに署名し、受信側がDNSで公開された公開鍵で検証する。DMARCは、SPFやDKIMで認証に失敗したメールの扱い（none：何もしない、quarantine：隔離、reject：拒否）を送信側のドメインがDNSで宣言する仕組みで、送信元へ送り返すという方針はない。","S/MIMEでは、送信者は自分の秘密鍵でメールに署名し、受信者は送信者の公開鍵で検証する。暗号化には受信者の公開鍵を使う。"],"fml":[],"chk":[["DKIMで、受信側が署名の検証に使う公開鍵はどこで公開されているか?","送信側ドメインのDNS"],["DMARCで、認証に失敗したメールを隔離させる方針の値は?","quarantine"]],"trap":["OP25Bが止めるのは「自社の動的IPアドレスから外の25番」への通信である。外から自社の受信サーバへの通信を止めるのはIP25Bである。"],"depth":4,"ex":["2023-NW-20","2024-NW-19","2025-NW-21"],"x":1778,"y":549},{"id":"n_firewall","name":"ファイアウォールとDMZ","subj":"応用","area":"攻撃と防御","pre":["n_port"],"pts":["パケットフィルタリング型のファイアウォールは、IPアドレス、プロトコル、ポート番号などのヘッダの情報で、パケットを通すか捨てるかを決める。","ステートフルインスペクションは通信の状態（接続の行きと戻り）を覚えておき、内側から始めた通信の戻りのパケットだけを通す。","アプリケーションゲートウェイ（プロキシ）型はアプリケーション層の中身まで見て中継し、WAFはWebアプリケーションへの攻撃（SQLインジェクションなど）をHTTPの中身から検知して防ぐ。","DMZは外部ネットワークと内部ネットワークの間に置く境界のネットワークで、外部に公開するWebサーバやメールサーバを置き、外から内部ネットワークへ直接入らせない。","ファイアウォールは、内部から外部への不要な通信も制限する。外向きの25番を止めることはその例である。"],"fml":[],"chk":[["外部に公開するサーバを置くために、内部と外部の間に設ける区域は?","DMZ"],["Webアプリケーションへの攻撃を、HTTPの中身を見て防ぐ装置は?","WAF"]],"trap":["パケットフィルタリングは、HTTPの中身などアプリケーションのデータを見ない。"],"depth":2,"ex":[],"x":1689,"y":867},{"id":"n_ids","name":"IDSとIPS","subj":"応用","area":"攻撃と防御","pre":[],"pts":["IDS（侵入検知システム）は不正な通信を検知して知らせ、IPS（侵入防止システム）は検知した通信の遮断まで行う。","インラインモードでは装置を通信経路の途中に置き、監視する通信をすべて通過させるので、その場で遮断できる。スイッチのミラーポートにつなぐ方式は通信の写しを経路の外から見るだけなので、確実に遮断するのは難しい。","シグネチャ型（不正検出型）は、既知の攻撃のパターンを定義しておき、それと一致する通信を不正と判断する。未知の攻撃は見逃しやすい。","アノマリ型（異常検出型）は、通常時の通信を学習しておき、そこから外れた通信を不正と判断する。未知の攻撃も検知できるが、誤検知が増えやすい。","正常な通信を不正と判断するのを誤検知（フォールスポジティブ）、不正を見逃すのを検知漏れ（フォールスネガティブ）という。"],"fml":[],"chk":[["未知の攻撃を検知しやすいのは、シグネチャ型とアノマリ型のどちらか?","アノマリ型"],["正常な通信を不正と判断してしまうことを何というか?","誤検知（フォールスポジティブ）"]],"trap":["「通常時から外れた通信を不正とする」のはアノマリ型で、シグネチャ型ではない。"],"depth":0,"ex":["2023-NW-18"],"x":1511,"y":787},{"id":"n_dos","name":"DoS攻撃と対策","subj":"応用","area":"攻撃と防御","pre":["n_tcpconn","n_udp"],"pts":["DoS攻撃は、大量の要求などでサーバや回線の資源を使い果たさせ、サービスを妨害する攻撃で、多数の機器（ボット）から一斉に行うものをDDoS攻撃という。","SYNフラッドはSYNだけを大量に送って接続待ちの資源を使い果たさせる攻撃で、Slow HTTP攻撃は少しずつ長い時間をかけて要求を送り続け、Webサーバのセッションを占有する攻撃である。","DRDoS（反射型DDoS）は、送信元を標的のIPアドレスに偽った要求を多数のDNSサーバやNTPサーバへ送り、それらの応答を標的に集中させる攻撃で、要求より応答が大きいほど攻撃が増幅される。","NTPの増幅攻撃では、状態確認機能（monlist）が小さな要求に大きな応答を返すので、NTPサーバの設定でmonlistを無効にして踏み台にされるのを防ぐ。DNSではオープンリゾルバをなくす。","送信元を偽ったパケットは、ISPなどが入口で自分の網のアドレス以外を送信元とするパケットを捨てる（イングレスフィルタリング）ことで減らせる。CDNを使うと、アクセスが多数のキャッシュサーバに分散するので、DDoS攻撃の影響を副次的に軽くできる。"],"fml":[],"chk":[["SYNだけを大量に送り、接続待ちの資源を使い果たさせる攻撃は?","SYNフラッド攻撃"],["反射型のDDoS攻撃で、攻撃者が要求の送信元に書き込むのは誰のIPアドレスか?","標的のIPアドレス"]],"trap":["ゼロデイ攻撃は、修正が公開される前に脆弱性を突く攻撃で、DRDoSとは別のものである。"],"depth":4,"ex":["2023-NW-17","2024-NW-16","2025-NW-18"],"x":1511,"y":947},{"id":"n_malware","name":"マルウェアと対策","subj":"応用","area":"攻撃と防御","pre":[],"pts":["ポリモーフィック型マルウェアは、感染のたびに自分のコードを異なる鍵で暗号化するなどして姿を変え、既知のパターンとの照合では検知されないようにする。","ボットは攻撃者のC&Cサーバから遠隔操作されるマルウェアで、ルートキットは侵入の痕跡やマルウェアを隠すための道具一式である。","RLO（Right-to-Left Override）は文字の表示順を右から左に変える制御文字で、ファイル名に入れて拡張子を偽装する。例えば「abc[RLO]txt.exe」は「abcexe.txt」と表示され、実行ファイルが文書ファイルに見える。","検出の方法には、定義ファイルのパターンと照合するパターンマッチング法、実際の動作（データの読み書きや通信）を監視するビヘイビア法、感染していないことを示す情報を付けておき検査時の不整合で見つけるチェックサム法、安全な場所に保管した原本と比べるコンペア法がある。","偽の感染警告で利用者を脅して偽のソフトの購入を迫るのは偽セキュリティソフト（スケアウェア）、脆弱なシステムをわざと公開して攻撃を観察するのはハニーポットである。"],"fml":[],"chk":[["安全な場所に保管した原本と比べてマルウェアを見つける検出方法は?","コンペア法"],["ファイル名「abc[RLO]fdp.exe」は、画面にどう表示されるか?","abcexe.pdf"]],"trap":["ポリモーフィック型は「複数のOSで動く」という意味ではない。コードの姿を変えて検知を逃れるという意味である。"],"depth":0,"ex":["2023-NW-16","2024-NW-17","2024-NW-20"],"x":1689,"y":787},{"id":"n_attack","name":"盗聴と攻撃の手口","subj":"応用","area":"攻撃と防御","pre":[],"pts":["中間者（MITM）攻撃は、通信の間に割り込んで内容を盗聴したり改ざんしたりする攻撃で、相手の認証（証明書の確認など）やデジタル署名で防ぐ。MITB攻撃は、ブラウザに入り込んだマルウェアが通信の内容を書き換える攻撃である。","サイドチャネル攻撃は、暗号装置の処理時間や消費電力、漏れる電磁波などを測って、内部の秘密鍵などの秘密情報を推定する攻撃である。","テンペスト攻撃は、ディスプレイやケーブルから放射される電磁波を傍受して表示内容などを再現する攻撃で、対策は電磁波の遮蔽である。","無線LANの電波は誰でも受信できるので、盗聴は通信の暗号化で防ぐ。キーロガーはキー入力を記録して盗むもの、スミッシングはSMSを使ったフィッシングである。","パスワードリスト攻撃は他のサイトから漏れたIDとパスワードの組を試す攻撃、リバースブルートフォース攻撃はパスワードを固定してIDを次々に変えて試す攻撃である。"],"fml":[],"chk":[["パスワードを1つに固定し、IDを次々に変えて試す攻撃は?","リバースブルートフォース攻撃"],["MITB攻撃で通信の内容を書き換えるのは、どこに入り込んだマルウェアか?","Webブラウザ"]],"trap":["テンペスト攻撃は無線LANの通信の傍受ではない。機器から意図せず漏れる電磁波を使う。"],"depth":0,"ex":["2024-NW-16","2024-NW-18","2025-NW-17"],"x":1511,"y":867}],"exam":[{"id":"2023-NW-1","y":"2023","s":"NW","no":1,"lab":"問1","st":"NW","t":"IPv6でMACアドレスを解決するプロトコル","n":["n_ndp","n_arp"],"img":"img/2023-NW-1.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問1"},{"id":"2023-NW-2","y":"2023","s":"NW","no":2,"lab":"問2","st":"NW","t":"サブキャリアを直交させて並べる多重化方式","n":["n_multiplex"],"img":"img/2023-NW-2.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問2"},{"id":"2023-NW-3","y":"2023","s":"NW","no":3,"lab":"問3","st":"NW","t":"OSPFについての正しい記述","n":["n_ospf","n_routing"],"img":"img/2023-NW-3.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ア","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問3"},{"id":"2023-NW-4","y":"2023","s":"NW","no":4,"lab":"問4","st":"NW","t":"TCPの輻輳制御のアルゴリズム","n":["n_congestion"],"img":"img/2023-NW-4.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ア","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問4"},{"id":"2023-NW-5","y":"2023","s":"NW","no":5,"lab":"問5","st":"NW","t":"MTU1,500のときにTCPで分割なしに送れるデータ長","n":["n_mtu","n_tcp","n_iphdr"],"img":"img/2023-NW-5.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問5"},{"id":"2023-NW-6","y":"2023","s":"NW","no":6,"lab":"問6","st":"NW","t":"ビット誤り率から誤りを含む電文の数を求める","n":["n_error"],"img":"img/2023-NW-6.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問6"},{"id":"2023-NW-7","y":"2023","s":"NW","no":7,"lab":"問7","st":"NW","t":"BGP-4の説明","n":["n_bgp","n_routing"],"img":"img/2023-NW-7.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問7"},{"id":"2023-NW-8","y":"2023","s":"NW","no":8,"lab":"問8","st":"NW","t":"IoT向けのCoAPの特徴","n":["n_iot"],"img":"img/2023-NW-8.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問8"},{"id":"2023-NW-9","y":"2023","s":"NW","no":9,"lab":"問9","st":"NW","t":"ESPのトンネルモードで暗号化される範囲","n":["n_ipsec"],"img":"img/2023-NW-9.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問9"},{"id":"2023-NW-10","y":"2023","s":"NW","no":10,"lab":"問10","st":"NW","t":"複数のVLANをまとめてスパニングツリーを作るプロトコル","n":["n_stp","n_vlan"],"img":"img/2023-NW-10.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問10"},{"id":"2023-NW-11","y":"2023","s":"NW","no":11,"lab":"問11","st":"NW","t":"802.1QのVLANタグの挿入位置","n":["n_vlan","n_ethernet"],"img":"img/2023-NW-11.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問11"},{"id":"2023-NW-12","y":"2023","s":"NW","no":12,"lab":"問12","st":"NW","t":"4つの/20を最も狭く集約したネットワーク","n":["n_cidr","n_subnet"],"img":"img/2023-NW-12.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問12"},{"id":"2023-NW-13","y":"2023","s":"NW","no":13,"lab":"問13","st":"NW","t":"WebDAVの特徴","n":["n_web"],"img":"img/2023-NW-13.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問13"},{"id":"2023-NW-14","y":"2023","s":"NW","no":14,"lab":"問14","st":"NW","t":"ローカル5Gの特徴","n":["n_mobile"],"img":"img/2023-NW-14.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問14"},{"id":"2023-NW-15","y":"2023","s":"NW","no":15,"lab":"問15","st":"NW","t":"802.11nと802.11acが使う周波数帯","n":["n_wlan"],"img":"img/2023-NW-15.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問15"},{"id":"2023-NW-16","y":"2023","s":"NW","no":16,"lab":"問16","st":"NW","t":"ポリモーフィック型マルウェアの説明","n":["n_malware"],"img":"img/2023-NW-16.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問16"},{"id":"2023-NW-17","y":"2023","s":"NW","no":17,"lab":"問17","st":"NW","t":"NTPの増幅攻撃で踏み台にされないための対策","n":["n_dos","n_mgmt"],"img":"img/2023-NW-17.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ア","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問17"},{"id":"2023-NW-18","y":"2023","s":"NW","no":18,"lab":"問18","st":"NW","t":"インラインで動くシグネチャ型IPSの特徴","n":["n_ids"],"img":"img/2023-NW-18.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問18"},{"id":"2023-NW-19","y":"2023","s":"NW","no":19,"lab":"問19","st":"NW","t":"クライアント証明書が必要なEAPの方式","n":["n_auth","n_pki"],"img":"img/2023-NW-19.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問19"},{"id":"2023-NW-20","y":"2023","s":"NW","no":20,"lab":"問20","st":"NW","t":"ISPが行うOP25Bの例","n":["n_mailsec","n_mail"],"img":"img/2023-NW-20.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問20"},{"id":"2023-NW-21","y":"2023","s":"NW","no":21,"lab":"問21","st":"NW","t":"IEEE 802.1Xが定めているもの","n":["n_auth","n_wlan"],"img":"img/2023-NW-21.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"ア","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問21"},{"id":"2023-NW-25","y":"2023","s":"NW","no":25,"lab":"問25","st":"NW","t":"マッシュアップでWebの情報を表示する例","n":["n_web"],"img":"img/2023-NW-25.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_nw_am2_ans.pdf","cite":"出典：令和5年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問25"},{"id":"2024-NW-1","y":"2024","s":"NW","no":1,"lab":"問1","st":"NW","t":"BGP-4におけるASの説明","n":["n_bgp","n_ospf"],"img":"img/2024-NW-1.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問1"},{"id":"2024-NW-2","y":"2024","s":"NW","no":2,"lab":"問2","st":"NW","t":"G.729で20ミリ秒ごとに作るパケットの音声ペイロード","n":["n_voip"],"img":"img/2024-NW-2.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"ア","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問2"},{"id":"2024-NW-3","y":"2024","s":"NW","no":3,"lab":"問3","st":"NW","t":"呼量と負荷表から必要な回線数を求める","n":["n_traffic"],"img":"img/2024-NW-3.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問3"},{"id":"2024-NW-4","y":"2024","s":"NW","no":4,"lab":"問4","st":"NW","t":"RIP-2と比べてOSPFだけに当てはまる特徴","n":["n_ospf","n_rip"],"img":"img/2024-NW-4.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問4"},{"id":"2024-NW-5","y":"2024","s":"NW","no":5,"lab":"問5","st":"NW","t":"コスト付きの網でルートから作るスパニングツリー","n":["n_stp"],"img":"img/2024-NW-5.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問5"},{"id":"2024-NW-6","y":"2024","s":"NW","no":6,"lab":"問6","st":"NW","t":"IPv6でARPの役割を担うプロトコル","n":["n_ndp","n_arp"],"img":"img/2024-NW-6.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問6"},{"id":"2024-NW-7","y":"2024","s":"NW","no":7,"lab":"問7","st":"NW","t":"IPv4マルチキャストアドレスの性質","n":["n_multicast","n_ipv4addr"],"img":"img/2024-NW-7.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問7"},{"id":"2024-NW-8","y":"2024","s":"NW","no":8,"lab":"問8","st":"NW","t":"リモートアクセスの認証とアカウンティングのプロトコル","n":["n_auth","n_ppp"],"img":"img/2024-NW-8.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問8"},{"id":"2024-NW-9","y":"2024","s":"NW","no":9,"lab":"問9","st":"NW","t":"TCPのシーケンス番号と確認応答番号","n":["n_tcp"],"img":"img/2024-NW-9.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"ア","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問9"},{"id":"2024-NW-10","y":"2024","s":"NW","no":10,"lab":"問10","st":"NW","t":"TCPとUDPの両方のヘッダにある項目","n":["n_port","n_iphdr"],"img":"img/2024-NW-10.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問10"},{"id":"2024-NW-11","y":"2024","s":"NW","no":11,"lab":"問11","st":"NW","t":"IPアドレスとマスクからホスト部を求める式","n":["n_subnet"],"img":"img/2024-NW-11.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問11"},{"id":"2024-NW-12","y":"2024","s":"NW","no":12,"lab":"問12","st":"NW","t":"4つの/24をCIDRで最小のスーパーネットにする","n":["n_cidr","n_subnet"],"img":"img/2024-NW-12.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問12"},{"id":"2024-NW-13","y":"2024","s":"NW","no":13,"lab":"問13","st":"NW","t":"ホストに割り当てられるIPアドレス","n":["n_ipv4addr","n_multicast"],"img":"img/2024-NW-13.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問13"},{"id":"2024-NW-14","y":"2024","s":"NW","no":14,"lab":"問14","st":"NW","t":"OSPFとRIPのIPv6への対応","n":["n_ospf","n_rip"],"img":"img/2024-NW-14.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問14"},{"id":"2024-NW-15","y":"2024","s":"NW","no":15,"lab":"問15","st":"NW","t":"雑音・エコー・遅延から算出する音声品質の指標","n":["n_voip"],"img":"img/2024-NW-15.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問15"},{"id":"2024-NW-16","y":"2024","s":"NW","no":16,"lab":"問16","st":"NW","t":"CDNで副次的に軽くできる脅威","n":["n_dos","n_web","n_attack"],"img":"img/2024-NW-16.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"ア","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問16"},{"id":"2024-NW-17","y":"2024","s":"NW","no":17,"lab":"問17","st":"NW","t":"RLOを使った手口","n":["n_malware"],"img":"img/2024-NW-17.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問17"},{"id":"2024-NW-18","y":"2024","s":"NW","no":18,"lab":"問18","st":"NW","t":"消費電力などから装置内部の秘密を推定する攻撃","n":["n_attack"],"img":"img/2024-NW-18.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問18"},{"id":"2024-NW-19","y":"2024","s":"NW","no":19,"lab":"問19","st":"NW","t":"なりすましメールの対策","n":["n_mailsec","n_crypto"],"img":"img/2024-NW-19.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問19"},{"id":"2024-NW-20","y":"2024","s":"NW","no":20,"lab":"問20","st":"NW","t":"マルウェアを検出するビヘイビア法","n":["n_malware"],"img":"img/2024-NW-20.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問20"},{"id":"2024-NW-21","y":"2024","s":"NW","no":21,"lab":"問21","st":"NW","t":"IPsecについての正しい記述","n":["n_ipsec","n_crypto"],"img":"img/2024-NW-21.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_qs.pdf","ans":"ア","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_nw_am2_ans.pdf","cite":"出典：令和6年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問21"},{"id":"2025-NW-1","y":"2025","s":"NW","no":1,"lab":"問1","st":"NW","t":"電話機の呼の頻度と保留時間から呼量を求める","n":["n_traffic"],"img":"img/2025-NW-1.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問1"},{"id":"2025-NW-2","y":"2025","s":"NW","no":2,"lab":"問2","st":"NW","t":"802.3の基本フレームのフレーム長","n":["n_ethernet"],"img":"img/2025-NW-2.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問2"},{"id":"2025-NW-3","y":"2025","s":"NW","no":3,"lab":"問3","st":"NW","t":"ビット誤り率から誤りを含む電文の数を求める","n":["n_error"],"img":"img/2025-NW-3.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問3"},{"id":"2025-NW-4","y":"2025","s":"NW","no":4,"lab":"問4","st":"NW","t":"10GBASE-Tでカテゴリ6Aを使うときの最大長","n":["n_cable"],"img":"img/2025-NW-4.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問4"},{"id":"2025-NW-5","y":"2025","s":"NW","no":5,"lab":"問5","st":"NW","t":"IoT向けのCoAPの特徴","n":["n_iot"],"img":"img/2025-NW-5.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問5"},{"id":"2025-NW-6","y":"2025","s":"NW","no":6,"lab":"問6","st":"NW","t":"HTMLフォームのデータが入るHTTP要求の部分","n":["n_http"],"img":"img/2025-NW-6.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問6"},{"id":"2025-NW-7","y":"2025","s":"NW","no":7,"lab":"問7","st":"NW","t":"ICMPであることを示すヘッダの情報","n":["n_iphdr","n_icmp"],"img":"img/2025-NW-7.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"ア","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問7"},{"id":"2025-NW-8","y":"2025","s":"NW","no":8,"lab":"問8","st":"NW","t":"VLSMで他と重ならないサブネットを選ぶ","n":["n_cidr","n_subnet"],"img":"img/2025-NW-8.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問8"},{"id":"2025-NW-9","y":"2025","s":"NW","no":9,"lab":"問9","st":"NW","t":"PPPについての正しい記述","n":["n_ppp"],"img":"img/2025-NW-9.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問9"},{"id":"2025-NW-10","y":"2025","s":"NW","no":10,"lab":"問10","st":"NW","t":"経路情報の交換にUDPを使うルーティングプロトコル","n":["n_rip","n_bgp","n_ospf"],"img":"img/2025-NW-10.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問10"},{"id":"2025-NW-11","y":"2025","s":"NW","no":11,"lab":"問11","st":"NW","t":"サーバがSYNを受け付けるTCPの状態","n":["n_tcpconn"],"img":"img/2025-NW-11.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"ア","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問11"},{"id":"2025-NW-12","y":"2025","s":"NW","no":12,"lab":"問12","st":"NW","t":"ICMPv6の近隣探索の使われ方","n":["n_ndp"],"img":"img/2025-NW-12.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"ア","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問12"},{"id":"2025-NW-13","y":"2025","s":"NW","no":13,"lab":"問13","st":"NW","t":"OpenFlowスイッチからコントローラへパケットを送るメッセージ","n":["n_sdn"],"img":"img/2025-NW-13.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問13"},{"id":"2025-NW-14","y":"2025","s":"NW","no":14,"lab":"問14","st":"NW","t":"FTPでサーバのデータ転送ポートを要求するコマンド","n":["n_ftp"],"img":"img/2025-NW-14.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問14"},{"id":"2025-NW-15","y":"2025","s":"NW","no":15,"lab":"問15","st":"NW","t":"802.11nと802.11acが使う周波数帯","n":["n_wlan"],"img":"img/2025-NW-15.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問15"},{"id":"2025-NW-16","y":"2025","s":"NW","no":16,"lab":"問16","st":"NW","t":"TLSについての正しい記述","n":["n_tls","n_pki"],"img":"img/2025-NW-16.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問16"},{"id":"2025-NW-17","y":"2025","s":"NW","no":17,"lab":"問17","st":"NW","t":"テンペスト攻撃とその対策","n":["n_attack"],"img":"img/2025-NW-17.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問17"},{"id":"2025-NW-18","y":"2025","s":"NW","no":18,"lab":"問18","st":"NW","t":"DRDoS攻撃に当たるもの","n":["n_dos"],"img":"img/2025-NW-18.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"ウ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問18"},{"id":"2025-NW-19","y":"2025","s":"NW","no":19,"lab":"問19","st":"NW","t":"無線LANの暗号化通信の規格","n":["n_wlansec","n_auth"],"img":"img/2025-NW-19.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"エ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問19"},{"id":"2025-NW-20","y":"2025","s":"NW","no":20,"lab":"問20","st":"NW","t":"DNSSECの機能","n":["n_dnssec"],"img":"img/2025-NW-20.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問20"},{"id":"2025-NW-21","y":"2025","s":"NW","no":21,"lab":"問21","st":"NW","t":"ISPが行うOP25Bの例","n":["n_mailsec"],"img":"img/2025-NW-21.png","q":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_qs.pdf","ans":"イ","a":"https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_nw_am2_ans.pdf","cite":"出典：令和7年度 春期 ネットワークスペシャリスト試験 午前Ⅱ 問21"}]};
+(function () {
+'use strict';
+var $ = function (id) { return document.getElementById(id); };
+if (!DATA || !DATA.meta) {
+  $('main').innerHTML = '<p class="empty">データが埋め込まれていません。</p>';
+  return;
+}
+
+/* ---------- data ---------- */
+var M = DATA.meta;
+var NODES = Array.isArray(DATA.nodes) ? DATA.nodes : [];
+var AREAS = Array.isArray(DATA.areas) ? DATA.areas : [];
+var EXAM = Array.isArray(DATA.exam) ? DATA.exam : [];
+var SUBJ = Array.isArray(M.subjects) ? M.subjects : [];
+var ES = Array.isArray(M.examSubjects) ? M.examSubjects : [];
+var STG = Array.isArray(M.stages) ? M.stages : [];
+var SI = new Map(), ESI = new Map(), NB = new Map(), AB = new Map(), EB = new Map();
+SUBJ.forEach(function (s, i) { SI.set(s.id, i); });
+ES.forEach(function (s, i) { ESI.set(s.code, i); });
+AREAS.forEach(function (a) { AB.set(a.id, a); });
+NODES.forEach(function (n) { NB.set(n.id, n); });
+EXAM.forEach(function (e) {
+  EB.set(e.id, e);
+  e.n = Array.isArray(e.n) ? e.n.filter(function (id) { return NB.has(id); }) : [];
+  if (!e.st) { var es = ES[ESI.get(e.s)]; e.st = es ? es.stage : ''; }
+});
+var YEARS = Array.isArray(M.years) && M.years.length ? M.years.slice() : [];
+EXAM.forEach(function (e) { if (YEARS.indexOf(e.y) < 0) YEARS.push(e.y); });
+var YI = new Map(); YEARS.forEach(function (y, i) { YI.set(y, i); });
+function esIdx(c) { return ESI.has(c) ? ESI.get(c) : 999; }
+function exCmp(a, b) {
+  return (YI.get(a.y) - YI.get(b.y)) || (esIdx(a.s) - esIdx(b.s)) || ((+a.no || 0) - (+b.no || 0)) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+}
+var EXAM_SORTED = EXAM.slice().sort(exCmp);
+var exOf = new Map();
+EXAM.forEach(function (e) { e.n.forEach(function (id) { if (!exOf.has(id)) exOf.set(id, []); exOf.get(id).push(e.id); }); });
+var CH = new Map(), AREA_NODES = new Map();
+NODES.forEach(function (n) {
+  n.pre = (Array.isArray(n.pre) ? n.pre : []).filter(function (p) { return NB.has(p) && p !== n.id; });
+  n.pts = n.pts || []; n.fml = n.fml || []; n.trap = n.trap || [];
+  n.chk = (Array.isArray(n.chk) ? n.chk : []).filter(Array.isArray);
+  n.ex = (Array.isArray(n.ex) ? n.ex.filter(function (id) { return EB.has(id); }) : (exOf.get(n.id) || []))
+    .sort(function (a, b) { return exCmp(EB.get(a), EB.get(b)); });
+  n.si = (SI.has(n.subj) ? SI.get(n.subj) : 0) % 6;
+  n.x = +n.x || 0; n.y = +n.y || 0;
+  CH.set(n.id, []);
+  if (!AREA_NODES.has(n.area)) AREA_NODES.set(n.area, []);
+  AREA_NODES.get(n.area).push(n);
+});
+NODES.forEach(function (n) { n.pre.forEach(function (p) { CH.get(p).push(n.id); }); });
+AREAS.forEach(function (a) { a.x = +a.x || 0; a.y = +a.y || 0; a.w = +a.w || 0; a.h = +a.h || 0; });
+
+function closure(start, next) {
+  var out = new Set(), st = [start];
+  while (st.length) {
+    var c = st.pop();
+    next(c).forEach(function (x) { if (x !== start && !out.has(x)) { out.add(x); st.push(x); } });
+  }
+  return out;
+}
+var ancM = new Map(), desM = new Map();
+function anc(id) { if (!ancM.has(id)) ancM.set(id, closure(id, function (c) { return NB.get(c).pre; })); return ancM.get(id); }
+function des(id) { if (!desM.has(id)) desM.set(id, closure(id, function (c) { return CH.get(c); })); return desM.get(id); }
+
+/* ---------- text helpers ---------- */
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+function braceEnd(s, open) {
+  var d = 0;
+  for (var j = open; j < s.length; j++) {
+    if (s[j] === '{') d++;
+    else if (s[j] === '}') { d--; if (d === 0) return j; }
+  }
+  return -1;
+}
+/* scan _{ } ^{ } √{ } √[n]{ } ; out(kind, inner, index) builds the result */
+function mathScan(s, out) {
+  var r = '', i = 0;
+  while (i < s.length) {
+    var ch = s[i], j, k;
+    if ((ch === '_' || ch === '^') && s[i + 1] === '{' && (j = braceEnd(s, i + 1)) > 0) {
+      r += out(ch === '_' ? 'sub' : 'sup', mathScan(s.slice(i + 2, j), out)); i = j + 1; continue;
+    }
+    if (ch === '\u221a') {
+      if (s[i + 1] === '{' && (j = braceEnd(s, i + 1)) > 0) {
+        r += out('sqrt', mathScan(s.slice(i + 2, j), out)); i = j + 1; continue;
+      }
+      if (s[i + 1] === '[' && (k = s.indexOf(']', i + 2)) > 0 && s[k + 1] === '{' && (j = braceEnd(s, k + 1)) > 0) {
+        r += out('root', mathScan(s.slice(k + 2, j), out), mathScan(s.slice(i + 2, k), out)); i = j + 1; continue;
+      }
+    }
+    r += ch; i++;
+  }
+  return r;
+}
+function mathHTML(s) {
+  return mathScan(esc(s), function (kind, inner, idx) {
+    if (kind === 'sub') return '<sub>' + inner + '</sub>';
+    if (kind === 'sup') return '<sup>' + inner + '</sup>';
+    if (kind === 'sqrt') return '<span class="rt">\u221a<span class="ov">' + inner + '</span></span>';
+    return '<span class="rt"><span class="ri2">' + idx + '</span>\u221a<span class="ov">' + inner + '</span></span>';
+  });
+}
+var SUBC = '₀₁₂₃₄₅₆₇₈₉', SUPC = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+function mapChars(t, digits, extra) {
+  var r = '';
+  for (var i = 0; i < t.length; i++) {
+    var c = t[i];
+    if (c >= '0' && c <= '9') r += digits[+c];
+    else if (extra[c]) r += extra[c];
+    else return null;
+  }
+  return r;
+}
+var SUBX = { '+': '₊', '-': '₋', '−': '₋', '=': '₌', '(': '₍', ')': '₎' };
+var SUPX = { '+': '⁺', '-': '⁻', '−': '⁻', '=': '⁼', '(': '⁽', ')': '⁾', 'n': 'ⁿ', 'i': 'ⁱ' };
+/* plain text (for SVG labels, aria, search) */
+function plain(s) {
+  return mathScan(String(s == null ? '' : s), function (kind, inner, idx) {
+    if (kind === 'sub') return mapChars(inner, SUBC, SUBX) || inner;
+    if (kind === 'sup') return mapChars(inner, SUPC, SUPX) || '^' + inner;
+    var r = inner.length > 1 ? '\u221a(' + inner + ')' : '\u221a' + inner;
+    return kind === 'root' ? (mapChars(idx, SUPC, SUPX) || idx) + r : r;
+  });
+}
+function norm(s) {
+  s = String(s || '');
+  if (s.normalize) s = s.normalize('NFKC');
+  return s.toLowerCase().replace(/\s+/g, ' ').trim();
+}
+function safeUrl(u) {
+  u = String(u == null ? '' : u).trim();
+  if (!u) return '';
+  if (/^(https?:)?\/\//i.test(u)) return u;
+  if (/^[a-z][a-z0-9+.\-]*:/i.test(u)) return '';
+  return u;
+}
+function extLink(u, label, cls) {
+  u = safeUrl(u);
+  if (!u) return '';
+  return '<a' + (cls ? ' class="' + cls + '"' : '') + ' href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(label) + '</a>';
+}
+function subjName(id) { var s = SUBJ[SI.get(id)]; return s ? s.name : (id || ''); }
+function yLabel(y) { return (M.yearLabels && M.yearLabels[y]) || y; }
+function esName(c) { var s = ES[ESI.get(c)]; return s ? s.name : c; }
+function stName(id) { for (var i = 0; i < STG.length; i++) if (STG[i].id === id) return STG[i].name; return id; }
+function exLabel(e) { return yLabel(e.y) + ' ' + esName(e.s) + ' ' + (e.lab || ('問' + e.no)); }
+NODES.forEach(function (n) { n._pn = plain(n.name); n._q = norm(n._pn + ' ' + n.name); });
+EXAM.forEach(function (e) {
+  e._q = norm([e.id, exLabel(e), plain(e.t), e.t].concat(e.n.map(function (id) { return NB.get(id)._pn; })).join(' '));
+});
+
+/* ---------- storage (spec 14) ---------- */
+var KEY = M.key || ('kmap-' + (M.id || 'data'));
+var CKEY = M.ck || (KEY + '-color');
+var S = { ck: {}, sv: {} }, loaded = false, saveWarned = false;
+function load() {
+  var raw = null;
+  S = { ck: {}, sv: {} };
+  try { raw = localStorage.getItem(KEY); } catch (err) { raw = null; }
+  if (raw) {
+    var o = null;
+    try { o = JSON.parse(raw); } catch (err) { o = null; }
+    if (o && typeof o === 'object' && !Array.isArray(o)) {
+      Object.keys(o).forEach(function (k) { if (k !== 'ck' && k !== 'sv') S[k] = o[k]; });
+      if (o.ck && typeof o.ck === 'object') Object.keys(o.ck).forEach(function (k) {
+        if (Array.isArray(o.ck[k])) S.ck[k] = o.ck[k].map(function (v) { return v === true || v === 1; });
+      });
+      if (o.sv && typeof o.sv === 'object') Object.keys(o.sv).forEach(function (k) { if (o.sv[k]) S.sv[k] = 1; });
+    } else {
+      try { if (localStorage.getItem(KEY + '-broken') == null) localStorage.setItem(KEY + '-broken', raw); } catch (err) { /* ignore */ }
+    }
+  }
+  loaded = true;
+}
+function save() {
+  if (!loaded) return;
+  try { localStorage.setItem(KEY, JSON.stringify(S)); }
+  catch (err) { if (!saveWarned) { saveWarned = true; toast('学習記録を保存できませんでした（ブラウザの保存領域が使えません）'); } }
+}
+function lsGet(k) { try { return localStorage.getItem(k); } catch (err) { return null; } }
+function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (err) { /* ignore */ } }
+
+/* ---------- progress (spec 11) ---------- */
+function ckArr(n) { return S.ck[n.id] || []; }
+function cDone(n) { var a = ckArr(n), d = 0; for (var i = 0; i < n.chk.length; i++) if (a[i]) d++; return d; }
+function eDone(n) { var d = 0; n.ex.forEach(function (id) { if (S.sv[id]) d++; }); return d; }
+function prog(n) {
+  var c = n.chk.length ? cDone(n) / n.chk.length : 0;
+  if (!n.ex.length) return c;
+  return (c + eDone(n) / n.ex.length) / 2;
+}
+function mastered(n) { return n.chk.length > 0 && cDone(n) === n.chk.length; }
+function areaProg(a) {
+  var ns = AREA_NODES.get(a.id) || [];
+  if (!ns.length) return 0;
+  var s = 0; ns.forEach(function (n) { s += prog(n); });
+  return s / ns.length;
+}
+function pct(v) {
+  if (!(v > 0)) return 0;
+  if (v >= 1) return 100;
+  return Math.min(99, Math.max(1, Math.floor(v * 100 + 1e-9)));
+}
+function level(v) { return !(v > 0) ? 0 : v < 0.5 ? 1 : v < 0.75 ? 2 : v < 1 ? 3 : 4; }
+function covered(e) { return e.n.length > 0 && e.n.every(function (id) { return mastered(NB.get(id)); }); }
+
+/* route order (spec 11.3) */
+var ROUTE = (function () {
+  var dsum = new Map();
+  NODES.forEach(function (n) { var s = 0; des(n.id).forEach(function (d) { s += NB.get(d).ex.length; }); dsum.set(n.id, s); });
+  var placed = new Set(), rem = NODES.slice(), order = [], prev = null;
+  while (rem.length) {
+    var cands = rem.filter(function (n) { return n.pre.every(function (p) { return placed.has(p); }); });
+    if (!cands.length) cands = rem; /* cycle guard */
+    var best = null, bs = -Infinity;
+    cands.forEach(function (n) {
+      var sc = n.ex.length * 2 + dsum.get(n.id);
+      if (prev) { if (n.area === prev.area) sc += 400; else if (n.subj === prev.subj) sc += 120; }
+      if (M.baseSubject != null && n.subj === M.baseSubject) sc += 900;
+      if (sc > bs) { bs = sc; best = n; }
+    });
+    order.push(best); placed.add(best.id); rem.splice(rem.indexOf(best), 1); prev = best;
+  }
+  return order;
+})();
+function nextTheme() {
+  for (var i = 0; i < ROUTE.length; i++) {
+    var n = ROUTE[i];
+    if (!mastered(n) && n.pre.every(function (p) { return mastered(NB.get(p)); })) return n;
+  }
+  for (var j = 0; j < ROUTE.length; j++) if (!mastered(ROUTE[j])) return ROUTE[j];
+  return null;
+}
+
+/* ---------- misc UI helpers ---------- */
+var toastT = 0;
+function toast(msg) {
+  var t = $('toast'); t.textContent = msg; t.classList.add('on');
+  clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('on'); }, 2600);
+}
+var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+function isNarrow() { return window.innerWidth <= 1000; }
+var measureCtx = document.createElement('canvas').getContext('2d');
+var FONT = getComputedStyle(document.body).fontFamily;
+function tw(text, px, weight) { measureCtx.font = (weight || 400) + ' ' + px + 'px ' + FONT; return measureCtx.measureText(text).width; }
+function cssq(s) { return window.CSS && CSS.escape ? CSS.escape(s) : String(s).replace(/["\\]/g, '\\$&'); }
+
+/* ---------- header / footer ---------- */
+document.title = M.title || '知識マップ';
+$('h1').textContent = M.title || '知識マップ';
+$('sub').textContent = M.subtitle || '';
+if (!M.subtitle) $('sub').hidden = true;
+(function () {
+  var h = '';
+  if (M.aiNote) h += '<p>' + esc(M.aiNote) + '</p>';
+  if (M.sourceNote) h += '<p>' + esc(M.sourceNote) + '</p>';
+  h += '<p>学習記録はこの端末のブラウザの中にだけ保存されます。ほかの端末やブラウザとは同期しません。</p>';
+  var links = (M.officialLinks || []).map(function (l) { var a = extLink(l.url, l.label || l.url); return a ? '<li>' + a + '</li>' : ''; }).join('');
+  if (links) h += '<p>公式の情報</p><ul>' + links + '</ul>';
+  $('foot').innerHTML = h;
+})();
+function renderStats() {
+  var m = 0, cov = 0, sol = 0;
+  NODES.forEach(function (n) { if (mastered(n)) m++; });
+  EXAM.forEach(function (e) { if (covered(e)) cov++; if (S.sv[e.id]) sol++; });
+  function st(label, a, b, unit, tip) {
+    var p = b ? a / b * 100 : 0;
+    return '<div class="st" title="' + esc(tip) + '"><div class="stl">' + label + '</div><div class="stv"><b>' + a + '</b><span>/' + b + ' ' + unit +
+      '</span></div><div class="stb"><i style="width:' + p.toFixed(1) + '%"></i></div></div>';
+  }
+  $('stats').innerHTML =
+    st('習得', m, NODES.length, 'テーマ', '自己チェックをすべて済ませたテーマの数') +
+    st('過去問カバー', cov, EXAM.length, '問', '必要なテーマをすべて習得した過去問の数') +
+    st('解けた', sol, EXAM.length, '問', '「解けた」を付けた過去問の数');
+}
+
+/* ---------- map ---------- */
+var BW = 150, BH = 46, FAR = 0.55;
+var SVGNS = 'http://www.w3.org/2000/svg';
+var svg = $('svg'), vp = $('vp'), mapbox = $('mapbox');
+function se(tag, attrs, parent) {
+  var e = document.createElementNS(SVGNS, tag);
+  if (attrs) for (var k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+/* greedy line breaking; widths[i] = max width of line i; null if it needs more lines */
+function wrapText(text, px, weight, widths) {
+  var lines = [], cur = '';
+  for (var i = 0; i < text.length; i++) {
+    var c = text[i], maxW = widths[Math.min(lines.length, widths.length - 1)];
+    if (tw(cur + c, px, weight) <= maxW || !cur) { cur += c; continue; }
+    var sp = cur.lastIndexOf(' ');
+    if (/[A-Za-z0-9]/.test(c) && /[A-Za-z0-9]$/.test(cur) && sp > 0) { lines.push(cur.slice(0, sp)); cur = cur.slice(sp + 1) + c; }
+    else { lines.push(cur); cur = c === ' ' ? '' : c; }
+    if (lines.length >= widths.length) return null;
+  }
+  if (cur) lines.push(cur);
+  return lines.length <= widths.length ? lines : null;
+}
+function ellipsize(text, px, weight, maxW, maxLines) {
+  var lines = [], cur = '';
+  for (var i = 0; i < text.length; i++) {
+    var c = text[i];
+    if (tw(cur + c, px, weight) <= maxW || !cur) { cur += c; continue; }
+    lines.push(cur); cur = c;
+    if (lines.length === maxLines) {
+      var last = lines[maxLines - 1];
+      while (last.length > 1 && tw(last + '…', px, weight) > maxW) last = last.slice(0, -1);
+      lines[maxLines - 1] = last + '…';
+      return lines;
+    }
+  }
+  if (cur) lines.push(cur);
+  return lines;
+}
+var gA = $('gA'), gE = $('gE'), gN = $('gN'), gL = $('gL');
+var EDGES = [];
+var BB = { x0: 0, y0: 0, x1: 1, y1: 1 };
+function buildMap() {
+  var x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  function ext(a, b, c, d) { x0 = Math.min(x0, a); y0 = Math.min(y0, b); x1 = Math.max(x1, c); y1 = Math.max(y1, d); }
+  AREAS.forEach(function (a) {
+    ext(a.x, a.y, a.x + a.w, a.y + a.h);
+    var g = se('g', { 'class': 'ar', 'data-s': (SI.has(a.subj) ? SI.get(a.subj) : 0) % 6 }, gA);
+    se('rect', { 'class': 'af', x: a.x, y: a.y, width: a.w, height: a.h, rx: 16 }, g);
+    se('rect', { 'class': 'atint', x: a.x, y: a.y, width: a.w, height: a.h, rx: 16 }, g);
+    var t = se('text', { 'class': 'at', x: a.x + 16, y: a.y + 25 }, g);
+    var tn = se('tspan', null, t); tn.textContent = plain(a.name);
+    a._tp = se('tspan', { 'class': 'atp', dx: 8 }, t);
+    a._g = g;
+    /* big label for zoomed-out view (drawn above the boxes) */
+    var nm = plain(a.name), bo = bigLayout(nm, a.w, a.h);
+    a._bl = bo;
+    a._big = se('text', { 'class': 'abig', 'text-anchor': 'middle' }, gL);
+    a._bigT = bo.lines.map(function (l) { var s = se('tspan', { x: a.x + a.w / 2 }, a._big); s.textContent = l; return s; });
+    a._bigP = se('tspan', { 'class': 'abp', x: a.x + a.w / 2 }, a._big);
+  });
+  NODES.forEach(function (n) {
+    ext(n.x - BW / 2, n.y - BH / 2, n.x + BW / 2, n.y + BH / 2);
+    n.pre.forEach(function (p) {
+      var a = NB.get(p), g = se('g', { 'class': 'ed' }, gE), d = edgeGeom(a, n);
+      se('path', { 'class': 'el', d: d.line }, g);
+      se('path', { 'class': 'eh', d: d.head }, g);
+      EDGES.push({ a: p, b: n.id, g: g });
+    });
+    var g = se('g', { 'class': 'nd', tabindex: '0', role: 'button', 'data-id': n.id, 'data-s': n.si,
+      transform: 'translate(' + (n.x - BW / 2) + ',' + (n.y - BH / 2) + ')' }, gN);
+    se('rect', { 'class': 'ring', x: -5, y: -5, width: BW + 10, height: BH + 10, rx: 12 }, g);
+    se('rect', { 'class': 'bx' + (n.ex.length ? '' : ' nq'), width: BW, height: BH, rx: 8 }, g);
+    se('path', { 'class': 'stp', d: 'M7 0V' + BH + 'A8 8 0 0 1 0 ' + (BH - 8) + 'V8A8 8 0 0 1 7 0Z' }, g);
+    /* full width; the last line leaves room for the % at bottom right, a 3rd line also for the count badge */
+    var FW = BW - 18, lay = null;
+    var L = [[13, [FW], 15], [12.5, [FW, FW - 32], 15], [11, [FW - 34, FW, FW - 32], 12.6]];
+    for (var i = 0; i < L.length && !lay; i++) { var ls = wrapText(n._pn, L[i][0], 600, L[i][1]); if (ls) lay = { lines: ls, px: L[i][0], lh: L[i][2] }; }
+    if (!lay) lay = { lines: ellipsize(n._pn, 11, 600, FW - 34, 3), px: 11, lh: 12.6 };
+    var t = se('text', { 'class': 'nm', 'font-size': lay.px }, g);
+    var y = BH / 2 - lay.lines.length * lay.lh / 2 + lay.lh * 0.76;
+    lay.lines.forEach(function (l, k) { var s = se('tspan', { x: 11, y: (y + k * lay.lh).toFixed(1) }, t); s.textContent = l; });
+    n._pct = se('text', { 'class': 'pct', x: BW - 7, y: BH - 7, 'text-anchor': 'end' }, g);
+    n._cb = se('g', { 'class': 'cbg' }, g);
+    n._cbr = se('rect', { y: -8, height: 16, rx: 8 }, n._cb);
+    n._cnt = se('text', { 'class': 'cnt', y: 3.8, 'text-anchor': 'middle' }, n._cb);
+    n._fc = se('text', { 'class': 'fc', x: BW / 2, y: BH / 2 + 9, 'text-anchor': 'middle' }, g);
+    var nx = se('g', { 'class': 'nxb' }, g);
+    se('circle', { cx: 2, cy: 2, r: 10 }, nx);
+    var nt = se('text', { x: 2, y: 6, 'text-anchor': 'middle' }, nx); nt.textContent = '次';
+    n._g = g;
+  });
+  if (x0 < Infinity) BB = { x0: x0, y0: y0, x1: x1, y1: y1 };
+}
+/* zoomed-out area label: one line, or two lines split at a separator / script change / the middle */
+function scriptOf(c) {
+  if (/[\u30a0-\u30ff\uff66-\uff9f]/.test(c)) return 'k';
+  if (/[\u3040-\u309f]/.test(c)) return 'h';
+  if (/[\u3400-\u9fff]/.test(c)) return 'c';
+  return 'o';
+}
+function bigLayout(nm, w, h) {
+  function fsOf(lines) {
+    var lw = Math.max.apply(null, lines.map(function (l) { return tw(l, 100, 700) / 100; }));
+    return Math.min(w * 0.84 / Math.max(lw, 0.5), h * 0.78 / (lines.length * 1.18 + 1.05));
+  }
+  var one = { lines: [nm], fs: fsOf([nm]) };
+  if (nm.length < 4) return one;
+  var seps = '・ 　/／、と', mid = nm.length / 2, best = null;
+  for (var i = 1; i < nm.length; i++) {
+    if (Math.abs(i - mid) > nm.length / 4 + 0.5) continue;
+    var cls = seps.indexOf(nm[i - 1]) >= 0 ? 3 : (scriptOf(nm[i - 1]) !== scriptOf(nm[i]) && scriptOf(nm[i]) !== 'h') ? 2 : 1;
+    var score = cls * 100 - Math.abs(i - mid);
+    if (!best || score > best.score) best = { i: i, cls: cls, score: score };
+  }
+  if (!best) return one;
+  var two = { lines: [nm.slice(0, best.i).trim(), nm.slice(best.i).trim()] };
+  two.fs = fsOf(two.lines);
+  return two.fs > one.fs * (best.cls === 1 ? 1.5 : 1.1) ? two : one;
+}
+function edgeGeom(a, b) {
+  var dx = b.x - a.x, dy = b.y - a.y;
+  var gx = Math.abs(dx) - BW, gy = Math.abs(dy) - BH;
+  var x1, y1, x2, y2, c1x, c1y, c2x, c2y, c;
+  if (gy >= gx) {
+    var sy = dy >= 0 ? 1 : -1;
+    x1 = a.x; y1 = a.y + sy * BH / 2; x2 = b.x; y2 = b.y - sy * BH / 2;
+    c = Math.max(22, Math.abs(y2 - y1) * 0.45);
+    c1x = x1; c1y = y1 + sy * c; c2x = x2; c2y = y2 - sy * c;
+  } else {
+    var sx = dx >= 0 ? 1 : -1;
+    x1 = a.x + sx * BW / 2; y1 = a.y; x2 = b.x - sx * BW / 2; y2 = b.y;
+    c = Math.max(22, Math.abs(x2 - x1) * 0.45);
+    c1x = x1 + sx * c; c1y = y1; c2x = x2 - sx * c; c2y = y2;
+  }
+  var ux = x2 - c2x, uy = y2 - c2y, ul = Math.sqrt(ux * ux + uy * uy) || 1; ux /= ul; uy /= ul;
+  var bx = x2 - ux * 9, by = y2 - uy * 9, px = -uy * 4.6, py = ux * 4.6;
+  function f(v) { return v.toFixed(1); }
+  return {
+    line: 'M' + f(x1) + ' ' + f(y1) + 'C' + f(c1x) + ' ' + f(c1y) + ' ' + f(c2x) + ' ' + f(c2y) + ' ' + f(bx + ux * 2) + ' ' + f(by + uy * 2),
+    head: 'M' + f(x2) + ' ' + f(y2) + 'L' + f(bx + px) + ' ' + f(by + py) + 'L' + f(bx - px) + ' ' + f(by - py) + 'Z'
+  };
+}
+
+/* filters */
+var fSub = $('fSub'), fExam = $('fExam'), fSt = $('fSt'), qIn = $('q');
+(function () {
+  fSub.innerHTML = '<option value="">科目：すべて</option>' + SUBJ.map(function (s) { return '<option value="' + esc(s.id) + '">' + esc(s.name) + '</option>'; }).join('');
+  var o = '<option value="">試験：すべて</option>';
+  if (STG.length > 1) o += STG.map(function (s) { return '<option value="st:' + esc(s.id) + '">' + esc(s.name) + 'の出題</option>'; }).join('');
+  o += ES.map(function (s) { return '<option value="es:' + esc(s.code) + '">' + esc(s.name) + '</option>'; }).join('');
+  fExam.innerHTML = o;
+  if (!SUBJ.length) fSub.hidden = true;
+  if (!ES.length && STG.length < 2) fExam.hidden = true;
+})();
+function examMatch(e, f) {
+  if (!f) return true;
+  if (f.slice(0, 3) === 'st:') return e.st === f.slice(3);
+  if (f.slice(0, 3) === 'es:') return e.s === f.slice(3);
+  return true;
+}
+var HITS = [], hitIdx = -1;
+function applyFilters() {
+  var q = norm(qIn.value), fs = fSub.value, fe = fExam.value, ft = fSt.value;
+  HITS = [];
+  NODES.forEach(function (n) {
+    var ok = true, hit = false;
+    if (fs && n.subj !== fs) ok = false;
+    if (ok && fe && !n.ex.some(function (id) { return examMatch(EB.get(id), fe); })) ok = false;
+    if (ok && ft) { var m = mastered(n); if (ft === 'todo' ? m : !m) ok = false; }
+    if (q) { hit = n._q.indexOf(q) >= 0; if (!hit) ok = false; }
+    n._g.classList.toggle('fo', !ok);
+    n._g.classList.toggle('hit', hit && ok);
+    if (hit && ok) HITS.push(n);
+  });
+  $('qn').textContent = q ? HITS.length + '件' : '';
+}
+
+/* paint progress onto map */
+var colorMode = lsGet(CKEY) === 's' ? 's' : 'p';
+function setColorMode(m, store) {
+  colorMode = m;
+  svg.classList.toggle('mp', m === 'p'); svg.classList.toggle('ms', m === 's');
+  Array.prototype.forEach.call(document.querySelectorAll('[data-cm]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-cm') === m)); });
+  var h;
+  if (m === 'p') {
+    h = [['0', '0%'], ['1', '1–49%'], ['2', '50–74%'], ['3', '75–99%'], ['4', '100%']].map(function (x) {
+      return '<span class="lgi"><span class="sw" data-l="' + x[0] + '"></span>' + x[1] + '</span>';
+    }).join('');
+  } else {
+    h = SUBJ.map(function (s, i) { return '<span class="lgi"><span class="sw" data-s="' + (i % 6) + '"></span>' + esc(s.name) + '</span>'; }).join('');
+  }
+  h += '<span class="lgi"><span class="sw dash"></span>過去問なし</span>';
+  $('legend').innerHTML = h;
+  if (store) { lsSet(CKEY, m); sizeMap(); }
+}
+function paint() {
+  var nx = nextTheme(), fe = fExam.value;
+  NODES.forEach(function (n) {
+    var v = prog(n), p = pct(v), m = mastered(n);
+    n._g.setAttribute('data-l', level(v));
+    n._pct.textContent = (m ? '✓' : '') + (p > 0 ? p + '%' : '');
+    var c = fe ? n.ex.filter(function (id) { return examMatch(EB.get(id), fe); }).length : n.ex.length;
+    var ct = c ? c + '問' : '';
+    if (n._cnt.textContent !== ct || !n._cbw) {
+      n._cnt.textContent = ct;
+      n._cb.style.display = c ? '' : 'none';
+      var bw = Math.ceil(tw(ct, 10.5, 700)) + 12;
+      n._cbr.setAttribute('x', BW - 8 - bw); n._cbr.setAttribute('width', bw);
+      n._cnt.setAttribute('x', BW - 8 - bw / 2);
+      n._cbw = bw;
+    }
+    n._fc.textContent = c ? String(c) : '';
+    n._g.classList.toggle('nx', nx === n);
+    n._g.setAttribute('aria-label', n._pn + '、達成度' + p + '%、過去問' + n.ex.length + '問' + (m ? '、習得済み' : '') + (nx === n ? '、次に学ぶテーマ' : ''));
+  });
+  AREAS.forEach(function (a) {
+    var v = areaProg(a);
+    a._g.setAttribute('data-l', level(v));
+    a._tp.textContent = pct(v) + '%';
+    a._bigP.textContent = pct(v) + '%';
+  });
+}
+
+/* pan & zoom */
+var T = { k: 1, x: 0, y: 0 }, isFar = null, needFit = true, anim = 0, lastSize = null;
+function vsize() { return { w: svg.clientWidth || mapbox.clientWidth || 1, h: svg.clientHeight || mapbox.clientHeight || 1 }; }
+function fitK() {
+  var r = vsize(), pad = 14;
+  return Math.max(0.02, Math.min((r.w - 2 * pad) / Math.max(1, BB.x1 - BB.x0), (r.h - 2 * pad) / Math.max(1, BB.y1 - BB.y0)));
+}
+function kMin() { return Math.min(0.5, fitK() * 0.8); }
+var KMAX = 2.5;
+function applyT() {
+  vp.setAttribute('transform', 'translate(' + T.x.toFixed(2) + ',' + T.y.toFixed(2) + ') scale(' + T.k.toFixed(4) + ')');
+  var far = T.k < FAR;
+  if (far !== isFar) { isFar = far; svg.classList.toggle('far', far); }
+  if (far) sizeBig();
+}
+function sizeBig() {
+  AREAS.forEach(function (a) {
+    var fs = Math.min(19 / T.k, a._bl.fs), n = a._bl.lines.length, lh = fs * 1.18;
+    var total = n * lh + fs * 1.05;
+    var y = a.y + a.h / 2 - total / 2 + fs * 0.9;
+    a._big.setAttribute('font-size', fs.toFixed(1));
+    a._big.setAttribute('stroke-width', (fs * 0.22).toFixed(1));
+    a._bigT.forEach(function (t, i) { t.setAttribute('y', (y + i * lh).toFixed(1)); });
+    a._bigP.setAttribute('y', (y + n * lh + fs * 0.05).toFixed(1));
+    a._bigP.setAttribute('font-size', (fs * 0.9).toFixed(1));
+  });
+}
+function clampK(k) { return Math.max(kMin(), Math.min(KMAX, k)); }
+function stopAnim() { if (anim) { cancelAnimationFrame(anim); anim = 0; } }
+function animTo(k, x, y) {
+  stopAnim();
+  if (reduceMotion) { T.k = k; T.x = x; T.y = y; applyT(); return; }
+  var s = { k: T.k, x: T.x, y: T.y }, t0 = performance.now(), D = 320;
+  function step(now) {
+    var t = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - t, 3);
+    T.k = s.k + (k - s.k) * e; T.x = s.x + (x - s.x) * e; T.y = s.y + (y - s.y) * e;
+    applyT();
+    anim = t < 1 ? requestAnimationFrame(step) : 0;
+  }
+  anim = requestAnimationFrame(step);
+}
+function zoomAt(f, cx, cy, animate) {
+  var k2 = clampK(T.k * f), r = k2 / T.k;
+  var x = cx - (cx - T.x) * r, y = cy - (cy - T.y) * r;
+  if (animate) animTo(k2, x, y); else { stopAnim(); T.k = k2; T.x = x; T.y = y; applyT(); }
+}
+function fit(animate) {
+  var r = vsize(), k = fitK();
+  var x = (r.w - (BB.x1 - BB.x0) * k) / 2 - BB.x0 * k, y = (r.h - (BB.y1 - BB.y0) * k) / 2 - BB.y0 * k;
+  if (animate) animTo(k, x, y); else { T.k = k; T.x = x; T.y = y; applyT(); }
+  needFit = false;
+}
+function centerOn(n, minK) {
+  var r = vsize(), k = minK ? Math.max(T.k, minK) : T.k;
+  k = Math.max(kMin(), Math.min(KMAX, k));
+  animTo(k, r.w / 2 - n.x * k, r.h / 2 - n.y * k);
+}
+function ensureVisible(n) {
+  var r = vsize(), m = 24;
+  var sx = n.x * T.k + T.x, sy = n.y * T.k + T.y, hw = BW / 2 * T.k, hh = BH / 2 * T.k;
+  if (sx - hw < m || sx + hw > r.w - m || sy - hh < m || sy + hh > r.h - m - 54) centerOn(n);
+}
+function sizeMap() {
+  if (isNarrow()) { mapbox.style.height = ''; return; }
+  if (curView !== 'map') return;
+  var top = mapbox.getBoundingClientRect().top + window.pageYOffset;
+  var lg = mapbox.nextElementSibling ? mapbox.nextElementSibling.offsetHeight : 0;
+  mapbox.style.height = Math.max(380, window.innerHeight - top - lg - 18) + 'px';
+}
+window.addEventListener('resize', sizeMap);
+/* first view: everything, or on a small screen the full height around the next theme */
+function initialView() {
+  var r = vsize(), k = fitK();
+  if (k >= 0.25) { fit(false); return; }
+  var kh = Math.min(0.5, (r.h - 28) / Math.max(1, BB.y1 - BB.y0));
+  var n = nextTheme(), cx = n ? n.x : BB.x0 + r.w / 2 / kh;
+  T.k = Math.max(k, kh);
+  T.x = r.w / 2 - cx * T.k;
+  T.x = Math.min(14 - BB.x0 * T.k, Math.max(r.w - 14 - BB.x1 * T.k, T.x));
+  T.y = (r.h - (BB.y1 - BB.y0) * T.k) / 2 - BB.y0 * T.k;
+  applyT();
+  needFit = false;
+}
+function onResize() {
+  var r = vsize();
+  if (r.w < 2 || r.h < 2) return;
+  if (needFit) { initialView(); lastSize = r; return; }
+  if (lastSize) { T.x += (r.w - lastSize.w) / 2; T.y += (r.h - lastSize.h) / 2; applyT(); }
+  lastSize = r;
+}
+if (window.ResizeObserver) new ResizeObserver(onResize).observe(mapbox);
+else window.addEventListener('resize', onResize);
+
+var ptrs = new Map(), drag = null, pinch = null, lastPtrDown = 0;
+function rel(e) { var b = svg.getBoundingClientRect(); return { x: e.clientX - b.left, y: e.clientY - b.top }; }
+function pinchInfo() {
+  var a = Array.from(ptrs.values()), p = a[0], q = a[1];
+  return { d: Math.max(1, Math.hypot(p.x - q.x, p.y - q.y)), x: (p.x + q.x) / 2, y: (p.y + q.y) / 2 };
+}
+svg.addEventListener('pointerdown', function (e) {
+  if (e.pointerType === 'mouse' && e.button !== 0) return;
+  lastPtrDown = Date.now();
+  stopAnim();
+  try { svg.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+  ptrs.set(e.pointerId, rel(e));
+  if (ptrs.size === 1) {
+    var tgt = e.target && e.target.closest ? e.target.closest('.nd') : null;
+    drag = { p: rel(e), tx: T.x, ty: T.y, moved: false, node: tgt };
+  } else if (ptrs.size === 2) {
+    if (drag) drag.moved = true;
+    var pi = pinchInfo();
+    pinch = { d0: pi.d, k0: T.k, wx: (pi.x - T.x) / T.k, wy: (pi.y - T.y) / T.k };
+  }
+});
+svg.addEventListener('pointermove', function (e) {
+  if (!ptrs.has(e.pointerId)) return;
+  ptrs.set(e.pointerId, rel(e));
+  if (ptrs.size >= 2 && pinch) {
+    var pi = pinchInfo(), k = clampK(pinch.k0 * pi.d / pinch.d0);
+    T.k = k; T.x = pi.x - pinch.wx * k; T.y = pi.y - pinch.wy * k; applyT();
+  } else if (drag) {
+    var p = rel(e), dx = p.x - drag.p.x, dy = p.y - drag.p.y;
+    if (!drag.moved && Math.abs(dx) + Math.abs(dy) > 6) { drag.moved = true; svg.classList.add('drag'); }
+    if (drag.moved) { T.x = drag.tx + dx; T.y = drag.ty + dy; applyT(); }
+  }
+});
+function ptrEnd(e) {
+  if (!ptrs.has(e.pointerId)) return;
+  ptrs.delete(e.pointerId);
+  if (ptrs.size === 1) {
+    pinch = null;
+    var p = Array.from(ptrs.values())[0];
+    drag = { p: p, tx: T.x, ty: T.y, moved: true, node: null };
+  } else if (ptrs.size === 0) {
+    if (drag && !drag.moved && drag.node && e.type === 'pointerup') selectTheme(drag.node.getAttribute('data-id'), {});
+    drag = null; pinch = null; svg.classList.remove('drag');
+  }
+}
+svg.addEventListener('pointerup', ptrEnd);
+svg.addEventListener('pointercancel', ptrEnd);
+svg.addEventListener('wheel', function (e) {
+  e.preventDefault();
+  var p = rel(e), dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY;
+  zoomAt(Math.exp(-dy * (e.ctrlKey ? 0.01 : 0.0018)), p.x, p.y, false);
+}, { passive: false });
+svg.addEventListener('keydown', function (e) {
+  var g = e.target && e.target.closest ? e.target.closest('.nd') : null;
+  if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectTheme(g.getAttribute('data-id'), { kbd: true }); }
+});
+svg.addEventListener('focusin', function (e) {
+  var g = e.target && e.target.closest ? e.target.closest('.nd') : null;
+  if (g && Date.now() - lastPtrDown > 400) ensureVisible(NB.get(g.getAttribute('data-id')));
+});
+mapbox.addEventListener('keydown', function (e) {
+  if (e.target.tagName === 'INPUT') return;
+  var r = vsize();
+  if (e.key === '+' || e.key === '=') { zoomAt(1.3, r.w / 2, r.h / 2, true); e.preventDefault(); }
+  else if (e.key === '-' || e.key === '_') { zoomAt(1 / 1.3, r.w / 2, r.h / 2, true); e.preventDefault(); }
+  else if (e.key === '0') { fit(true); e.preventDefault(); }
+});
+$('zin').addEventListener('click', function () { var r = vsize(); zoomAt(1.4, r.w / 2, r.h / 2, true); });
+$('zout').addEventListener('click', function () { var r = vsize(); zoomAt(1 / 1.4, r.w / 2, r.h / 2, true); });
+$('zfit').addEventListener('click', function () { fit(true); });
+Array.prototype.forEach.call(document.querySelectorAll('[data-cm]'), function (b) {
+  b.addEventListener('click', function () { setColorMode(b.getAttribute('data-cm'), true); });
+});
+[fSub, fExam, fSt].forEach(function (s) { s.addEventListener('change', function () { applyFilters(); paint(); }); });
+qIn.addEventListener('input', function () { hitIdx = -1; applyFilters(); });
+qIn.addEventListener('keydown', function (e) {
+  if (e.key !== 'Enter') return;
+  e.preventDefault();
+  if (!HITS.length) { if (qIn.value.trim()) toast('一致するテーマはありません'); return; }
+  hitIdx = (hitIdx + 1) % HITS.length;
+  selectTheme(HITS[hitIdx].id, { zoom: true });
+});
+$('next').addEventListener('click', goNext);
+function goNext() {
+  var n = nextTheme();
+  if (!n) { toast('すべてのテーマを習得しました'); return; }
+  selectTheme(n.id, { zoom: true, kbd: false });
+}
+
+/* selection highlight */
+var SEL = null;
+function setSel(n) {
+  SEL = n;
+  svg.classList.toggle('sel', !!n);
+  var A = n ? anc(n.id) : new Set(), C = n ? new Set(CH.get(n.id)) : new Set();
+  NODES.forEach(function (m) {
+    m._g.classList.toggle('hs', m === n);
+    m._g.classList.toggle('ha', A.has(m.id));
+    m._g.classList.toggle('hc', C.has(m.id));
+  });
+  EDGES.forEach(function (e) {
+    e.g.classList.toggle('ea', !!n && A.has(e.a) && (e.b === n.id || A.has(e.b)));
+    e.g.classList.toggle('ec', !!n && e.a === n.id);
+  });
+}
+
+/* ---------- theme panel ---------- */
+var panel = $('panel'), pin = $('pin'), mapwrap = $('mapwrap');
+var openT = null, REV = new Set(), pendingFocus = null;
+function chip(n) {
+  var m = mastered(n), p = pct(prog(n));
+  return '<button type="button" class="chip' + (m ? ' ok' : '') + '" data-act="theme" data-id="' + esc(n.id) + '">' +
+    '<span>' + mathHTML(n.name) + '</span><small>' + (m ? '✓ 習得' : p + '%') + '</small></button>';
+}
+function exRow(e, withChips) {
+  var sv = !!S.sv[e.id];
+  var h = '<li class="exr" data-ex="' + esc(e.id) + '"><span class="exid">' + esc(exLabel(e)) + '</span><span class="ext">' + mathHTML(e.t) + '</span>';
+  if (withChips && e.n.length) h += '<div class="chips exc">' + e.n.map(function (id) { return chip(NB.get(id)); }).join('') + '</div>';
+  h += '<div class="exb"><button type="button" class="btn sm" data-act="openq" data-ex="' + esc(e.id) + '">問題を見る</button>';
+  if (e.ans != null) h += '<button type="button" class="btn sm" data-act="opena" data-ex="' + esc(e.id) + '">解答を見る</button>';
+  h += '<button type="button" class="btn sm solve" data-act="sv" data-ex="' + esc(e.id) + '" aria-pressed="' + sv + '">' + (sv ? '✓ 解けた' : '解けた') + '</button></div></li>';
+  return h;
+}
+function listSec(title, arr, cls) {
+  if (!arr.length) return '';
+  return '<section class="psec"><h3>' + title + '</h3><ul' + (cls ? ' class="' + cls + '"' : '') + '>' +
+    arr.map(function (x) { return '<li>' + mathHTML(x) + '</li>'; }).join('') + '</ul></section>';
+}
+function panelHTML(n) {
+  var v = prog(n), p = pct(v), cd = cDone(n), ed = eDone(n), m = mastered(n), isNx = nextTheme() === n, a = AB.get(n.area), ck = ckArr(n);
+  var h = '<div class="ph"><div class="pmeta"><span class="sdot" data-s="' + n.si + '"></span>' + esc(subjName(n.subj)) + (a ? '　' + esc(a.name) : '') + '</div>' +
+    '<h2 id="pT" tabindex="-1">' + mathHTML(n.name) + '</h2><button type="button" class="x" data-act="close" aria-label="閉じる">×</button></div>';
+  h += '<section class="psec"><h3>達成度</h3><div class="pgv"><span class="pgn">' + p + '<small>%</small></span>' +
+    (m ? '<span class="tag">✓ 習得済み</span>' : '') + (isNx ? '<span class="tag nxt">次に学ぶテーマ</span>' : '') + '</div>' +
+    '<div class="bar" role="progressbar" aria-label="達成度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + p + '"><i style="width:' + p + '%"></i></div>' +
+    '<p class="pgd">自己チェック ' + cd + '/' + n.chk.length + '　' + (n.ex.length ? '解けた過去問 ' + ed + '/' + n.ex.length : '関連する過去問なし') + '</p></section>';
+  h += '<section class="psec"><h3>先に知っておくこと</h3>' + (n.pre.length ? '<div class="chips">' + n.pre.map(function (id) { return chip(NB.get(id)); }).join('') + '</div>' : '<p class="muted" style="margin:0">なし（ここから始められます）</p>') + '</section>';
+  h += listSec('要点', n.pts, '');
+  h += listSec('公式', n.fml, 'fml');
+  h += listSec('間違えやすい点', n.trap, 'trap');
+  h += '<section class="psec"><h3>自己チェック<span class="c2">' + cd + '/' + n.chk.length + '</span></h3><ol class="chk">' + n.chk.map(function (c, i) {
+    var done = !!ck[i], rv = REV.has(n.id + ':' + i);
+    return '<li' + (done ? ' class="done"' : '') + '><p class="cq">' + mathHTML(c[0]) + '</p><div class="crow">' +
+      (rv ? '<button type="button" class="ca" data-act="rev" data-i="' + i + '" aria-expanded="true"><span class="cal">答え（押すと隠す）</span>' + mathHTML(c[1]) + '</button>'
+          : '<button type="button" class="btn sm rev" data-act="rev" data-i="' + i + '" aria-expanded="false">答えを見る</button>') +
+      '<label class="cb"><input type="checkbox" data-act="ck" data-i="' + i + '"' + (done ? ' checked' : '') + '><span>済</span></label></div></li>';
+  }).join('') + '</ol></section>';
+  h += '<section class="psec"><h3>関連する過去問<span class="c2">' + n.ex.length + '問</span></h3>' +
+    (n.ex.length ? '<ul class="exl">' + n.ex.map(function (id) { return exRow(EB.get(id), false); }).join('') + '</ul>'
+                 : '<p class="muted" style="margin:0">過去問での出題はありません（出題範囲に含まれるテーマ）。</p>') + '</section>';
+  var ch = CH.get(n.id);
+  h += '<section class="psec"><h3>ここから進めること</h3>' + (ch.length ? '<div class="chips">' + ch.map(function (id) { return chip(NB.get(id)); }).join('') + '</div>' : '<p class="muted" style="margin:0">なし</p>') + '</section>';
+  return h;
+}
+function renderPanel(keep) {
+  if (!openT) return;
+  var st = isNarrow() ? 0 : pin.scrollTop, ae = document.activeElement, fk = null;
+  if (keep && ae && pin.contains(ae)) fk = { act: ae.getAttribute('data-act'), i: ae.getAttribute('data-i'), ex: ae.getAttribute('data-ex') };
+  pin.innerHTML = panelHTML(openT);
+  if (!isNarrow()) pin.scrollTop = st;
+  if (fk && fk.act) {
+    var sel = '[data-act="' + fk.act + '"]' + (fk.i != null ? '[data-i="' + fk.i + '"]' : '') + (fk.ex ? '[data-ex="' + cssq(fk.ex) + '"]' : '');
+    var el = pin.querySelector(sel);
+    if (el) el.focus({ preventScroll: true });
+  }
+}
+function openPanel(n) {
+  var pf = pendingFocus; pendingFocus = null;
+  if (openT === n && !panel.hidden) return;
+  var was = !panel.hidden;
+  openT = n;
+  panel.hidden = false;
+  mapwrap.classList.add('open');
+  renderPanel(false);
+  pin.scrollTop = 0;
+  setSel(n);
+  pf = pf || { zoom: true };
+  requestAnimationFrame(function () {
+    if (pf.zoom) centerOn(n, 0.9); else if (pf.center) centerOn(n); else ensureVisible(n);
+    if (isNarrow() && (!was || pf.zoom)) {
+      var tabsH = $('tabs').offsetHeight;
+      var top = mapbox.getBoundingClientRect().top + window.pageYOffset - tabsH - 8;
+      window.scrollTo({ top: Math.max(0, top), behavior: reduceMotion ? 'auto' : 'smooth' });
+    }
+    if (pf.kbd) { var h2 = $('pT'); if (h2) h2.focus({ preventScroll: isNarrow() ? false : true }); }
+  });
+}
+function closePanelUI() {
+  if (panel.hidden) return;
+  var hadFocus = panel.contains(document.activeElement), n = openT;
+  panel.hidden = true;
+  mapwrap.classList.remove('open');
+  openT = null;
+  setSel(null);
+  if (hadFocus && n) n._g.focus({ preventScroll: true });
+}
+pin.addEventListener('change', function (e) {
+  var t = e.target;
+  if (t.getAttribute('data-act') !== 'ck' || !openT) return;
+  var n = openT, i = +t.getAttribute('data-i'), a = (S.ck[n.id] || []).slice();
+  while (a.length < n.chk.length) a.push(false);
+  a[i] = !!t.checked;
+  S.ck[n.id] = a;
+  save();
+  refreshProgress(true);
+});
+
+/* ---------- route view ---------- */
+var routeDirty = true;
+function renderRoute() {
+  var nx = nextTheme(), h = '', cur = null, i = 0;
+  ROUTE.forEach(function (n) {
+    if (cur === null || cur !== n.area) {
+      if (cur !== null) h += '</ol></li>';
+      cur = n.area;
+      var a = AB.get(n.area);
+      h += '<li class="rg"><div class="rgh"><span class="sdot" data-s="' + n.si + '"></span><span class="rgn">' + esc(a ? a.name : n.area) + '</span><span class="rgs">' + esc(subjName(n.subj)) + '</span>' +
+        (a ? '<span class="rgp">' + pct(areaProg(a)) + '%</span>' : '') + '</div><ol class="rl">';
+    }
+    i++;
+    var p = pct(prog(n)), m = mastered(n);
+    h += '<li><button type="button" class="ri' + (n === nx ? ' nx' : '') + '" data-act="theme" data-zoom="1" data-id="' + esc(n.id) + '"><span class="rno">' + i + '</span>' +
+      '<span class="rnm">' + mathHTML(n.name) + (n === nx ? '<span class="tag nxt">次に学ぶ</span>' : '') + (m ? '<span class="tag">✓ 習得</span>' : '') +
+      '<span class="rmeta">過去問 ' + n.ex.length + '問' + (n.pre.length ? '・前提 ' + n.pre.length : '') + '</span></span>' +
+      '<span class="rpc"><span class="pb"><i style="width:' + p + '%"></i></span><b>' + p + '%</b></span></button></li>';
+  });
+  if (cur !== null) h += '</ol></li>';
+  $('routeList').innerHTML = h || '<li class="empty">テーマがありません</li>';
+  routeDirty = false;
+}
+$('toNext').addEventListener('click', function () {
+  var b = document.querySelector('#routeList .ri.nx');
+  if (!b) { toast('すべてのテーマを習得しました'); return; }
+  b.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' });
+  b.focus({ preventScroll: true });
+});
+
+/* ---------- trend view ---------- */
+var trendDone = false;
+function renderTrend() {
+  $('trendText').innerHTML = M.trend || '';
+  if (!M.trend) $('trendText').hidden = true;
+  var tS = $('tS');
+  tS.innerHTML = '<option value="">すべて</option>' + STG.map(function (s) { return '<option value="' + esc(s.id) + '">' + esc(s.name) + '</option>'; }).join('');
+  if (STG.length < 2) $('tselWrap').hidden = true;
+  tS.addEventListener('change', renderTrendTables);
+  renderTrendTables();
+  trendDone = true;
+}
+function bars(rows, max) {
+  return rows.map(function (r) {
+    return '<tr><td>' + r[0] + '</td>' + (r.length > 3 ? '<td style="text-align:left">' + r[3] + '</td>' : '') + '<td>' + r[1] + '</td><td>' + r[2] + '</td><td class="bc"><span class="hb"><i style="width:' +
+      (max ? (r[1] / max * 100).toFixed(1) : 0) + '%"></i></span></td></tr>';
+  }).join('');
+}
+function renderTrendTables() {
+  var st = $('tS').value;
+  var es = ES.filter(function (s) { return !st || s.stage === st; });
+  var ex = EXAM.filter(function (e) { return !st || e.st === st; });
+  var extra = [];
+  ex.forEach(function (e) { if (!ESI.has(e.s) && extra.indexOf(e.s) < 0) extra.push(e.s); });
+  var cols = es.map(function (s) { return { code: s.code, name: s.name }; }).concat(extra.map(function (c) { return { code: c, name: c }; }));
+  var cnt = {}, tot = 0;
+  ex.forEach(function (e) { var k = e.y + '|' + e.s; cnt[k] = (cnt[k] || 0) + 1; tot++; });
+  function cell(v) { return v ? '<td>' + v + '</td>' : '<td class="z">–</td>'; }
+  var h = '<h3 class="tt">年度・科目ごとの問題数</h3><div class="tw"><table class="tbl"><thead><tr><th scope="col">年度</th>' +
+    cols.map(function (c) { return '<th scope="col">' + esc(c.name) + '</th>'; }).join('') + '<th scope="col">計</th></tr></thead><tbody>';
+  YEARS.forEach(function (y) {
+    var rs = 0, row = cols.map(function (c) { var v = cnt[y + '|' + c.code] || 0; rs += v; return cell(v); }).join('');
+    h += '<tr><td>' + esc(yLabel(y)) + (yLabel(y) !== y ? ' <span class="muted">(' + esc(y) + ')</span>' : '') + '</td>' + row + cell(rs) + '</tr>';
+  });
+  h += '<tr class="tot"><td>計</td>' + cols.map(function (c) { var v = 0; YEARS.forEach(function (y) { v += cnt[y + '|' + c.code] || 0; }); return cell(v); }).join('') + cell(tot) + '</tr></tbody></table></div>';
+  /* by map subject & area, counted by the first (central) theme */
+  var bs = new Map(), ba = new Map(), none = 0;
+  SUBJ.forEach(function (s) { bs.set(s.id, 0); });
+  AREAS.forEach(function (a) { ba.set(a.id, 0); });
+  ex.forEach(function (e) {
+    var n = NB.get(e.n[0]);
+    if (!n) { none++; return; }
+    bs.set(n.subj, (bs.get(n.subj) || 0) + 1);
+    ba.set(n.area, (ba.get(n.area) || 0) + 1);
+  });
+  function share(v) { return tot ? (v / tot * 100).toFixed(1) + '%' : '–'; }
+  var sr = Array.from(bs.entries()).sort(function (a, b) { return b[1] - a[1] || (SI.get(a[0]) - SI.get(b[0])); });
+  var smax = sr.length ? sr[0][1] : 0;
+  h += '<h3 class="tt">科目ごとの出題数 <span class="muted" style="font-size:13px;font-weight:400">（中心テーマで数える）</span></h3><div class="tw"><table class="tbl"><thead><tr><th scope="col">科目</th><th scope="col">問題数</th><th scope="col">割合</th><th scope="col"><span class="muted">比較</span></th></tr></thead><tbody>' +
+    bars(sr.map(function (r) { return ['<span class="sdot" data-s="' + ((SI.has(r[0]) ? SI.get(r[0]) : 0) % 6) + '"></span>' + esc(subjName(r[0])), r[1], share(r[1])]; }), smax) +
+    (none ? '<tr><td>テーマ未設定</td><td>' + none + '</td><td>' + share(none) + '</td><td></td></tr>' : '') + '</tbody></table></div>';
+  var ar = Array.from(ba.entries()).sort(function (a, b) { return b[1] - a[1]; });
+  var amax = ar.length ? ar[0][1] : 0;
+  h += '<h3 class="tt">領域ごとの出題数 <span class="muted" style="font-size:13px;font-weight:400">（中心テーマで数える）</span></h3><div class="tw"><table class="tbl"><thead><tr><th scope="col">領域</th><th scope="col" style="text-align:left">科目</th><th scope="col">問題数</th><th scope="col">割合</th><th scope="col"><span class="muted">比較</span></th></tr></thead><tbody>' +
+    ar.map(function (r) {
+      var a = AB.get(r[0]);
+      return '<tr><td>' + esc(a ? a.name : r[0]) + '</td><td style="text-align:left;white-space:normal" class="muted">' + esc(a ? subjName(a.subj) : '') + '</td><td>' + r[1] + '</td><td>' + share(r[1]) +
+        '</td><td class="bc"><span class="hb"><i style="width:' + (amax ? (r[1] / amax * 100).toFixed(1) : 0) + '%"></i></span></td></tr>';
+    }).join('') + '</tbody></table></div>';
+  $('trendTables').innerHTML = h;
+}
+
+/* ---------- exam list view ---------- */
+var eS = $('eS'), eY = $('eY'), eT = $('eT'), eQ = $('eQ'), examDone = false, examDirty = false;
+(function () {
+  var o = '<option value="">科目：すべて</option>';
+  if (STG.length > 1) o += STG.map(function (s) { return '<option value="st:' + esc(s.id) + '">' + esc(s.name) + '（すべて）</option>'; }).join('');
+  o += ES.map(function (s) { return '<option value="es:' + esc(s.code) + '">' + esc(s.name) + '</option>'; }).join('');
+  eS.innerHTML = o;
+  eY.innerHTML = '<option value="">年度：すべて</option>' + YEARS.map(function (y) { return '<option value="' + esc(y) + '">' + esc(yLabel(y)) + '</option>'; }).join('');
+})();
+function renderExamList() {
+  var fs = eS.value, fy = eY.value, ft = eT.value, q = norm(eQ.value), rows = [];
+  EXAM_SORTED.forEach(function (e) {
+    if (fs && !examMatch(e, fs)) return;
+    if (fy && e.y !== fy) return;
+    var sv = !!S.sv[e.id];
+    if ((ft === 'todo' && sv) || (ft === 'done' && !sv)) return;
+    if (q && e._q.indexOf(q) < 0) return;
+    rows.push(exRow(e, true));
+  });
+  $('eCount').textContent = EXAM.length + '問中 ' + rows.length + '問を表示';
+  $('eList').innerHTML = rows.join('') || '<li class="empty">該当する問題はありません</li>';
+  examDone = true; examDirty = false;
+}
+[eS, eY, eT].forEach(function (s) { s.addEventListener('change', renderExamList); });
+eQ.addEventListener('input', renderExamList);
+
+/* ---------- image modal (spec 13.3) ---------- */
+var modal = $('modal'), mBody = $('mBody'), mQ = $('mQ'), mA = $('mA');
+var openQ = null, mMode = 'q', mScroll = { t: 0, l: 0 }, pendingMode = null, lastFocus = null;
+function noImg(e, msg) {
+  var q = extLink(e.q, '公式の問題PDFを開く', 'btn');
+  return '<div class="noimg"><p>' + msg + '</p>' + (q || '<p class="muted">公式PDFのリンクがありません。</p>') + '</div>';
+}
+function openModal(e) {
+  if (openQ === e && !modal.hidden) return;
+  if (modal.hidden) lastFocus = document.activeElement;
+  openQ = e;
+  $('mId').textContent = exLabel(e);
+  $('mT').innerHTML = mathHTML(e.t);
+  var src = safeUrl(e.img);
+  mQ.innerHTML = src ? '<img class="mimg" alt="' + esc(exLabel(e)) + 'の問題" src="' + esc(src) + '"><p class="mhint">画像をタップすると2倍に拡大します（もう一度で戻ります）</p>' : noImg(e, 'この問題の画像はありません。');
+  var img = mQ.querySelector('img');
+  if (img) img.addEventListener('error', function () { mQ.innerHTML = noImg(e, '問題の画像を読み込めませんでした。'); });
+  mA.innerHTML = e.ans != null ? '<div class="ansbox"><p class="anv">正解：' + esc(e.ans) + '</p>' +
+    (extLink(e.a, '公式の解答PDFで確かめる', 'btn') || '') + '<p class="anote">正解は公式の解答から転記しています。</p></div>' : '';
+  $('mbA').hidden = e.ans == null;
+  var cite = [];
+  if (e.cite) cite.push(esc(e.cite));
+  if (M.sourceNote) cite.push(esc(M.sourceNote));
+  var links = [extLink(e.q, '問題PDF ↗'), extLink(e.a, '解答PDF ↗')].filter(Boolean).join('　');
+  if (!e.a) links += (links ? '　' : '') + '<span>解答は未公開</span>';
+  $('mCite').innerHTML = cite.join('　') + (links ? '<br>' + links : '');
+  setSolveBtn($('mSv'), !!S.sv[e.id]);
+  $('mSv').setAttribute('data-ex', e.id);
+  modal.hidden = false;
+  document.body.classList.add('noscroll');
+  mScroll = { t: 0, l: 0 };
+  setMode(pendingMode || 'q', true);
+  pendingMode = null;
+  $('mX').focus({ preventScroll: true });
+}
+function setMode(m, init) {
+  if (!openQ) return;
+  if (m === 'a' && openQ.ans == null) m = 'q';
+  if (!init && m === mMode) return;
+  if (!init && mMode === 'q') mScroll = { t: mBody.scrollTop, l: mBody.scrollLeft };
+  mMode = m;
+  mQ.hidden = m !== 'q'; mA.hidden = m !== 'a';
+  $('mbQ').setAttribute('aria-pressed', String(m === 'q'));
+  $('mbA').setAttribute('aria-pressed', String(m === 'a'));
+  if (m === 'q') { mBody.scrollTop = mScroll.t; mBody.scrollLeft = mScroll.l; } else { mBody.scrollTop = 0; mBody.scrollLeft = 0; }
+}
+function closeModalUI() {
+  if (modal.hidden) return;
+  modal.hidden = true;
+  openQ = null;
+  mQ.innerHTML = ''; mA.innerHTML = '';
+  document.body.classList.remove('noscroll');
+  if (lastFocus && document.contains(lastFocus)) { try { lastFocus.focus({ preventScroll: true }); } catch (err) { /* ignore */ } }
+}
+$('mbQ').addEventListener('click', function () { setMode('q'); });
+$('mbA').addEventListener('click', function () { setMode('a'); });
+$('mX').addEventListener('click', function () { closeOverlay('q'); });
+modal.addEventListener('click', function (e) { if (e.target === modal) closeOverlay('q'); });
+mQ.addEventListener('click', function (e) {
+  var img = e.target.closest ? e.target.closest('.mimg') : null;
+  if (!img) return;
+  var r = img.getBoundingClientRect(), br = mBody.getBoundingClientRect();
+  var fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+  img.classList.toggle('z');
+  mBody.scrollLeft = img.offsetLeft + fx * img.offsetWidth - (e.clientX - br.left);
+  mBody.scrollTop = img.offsetTop + fy * img.offsetHeight - (e.clientY - br.top);
+});
+modal.addEventListener('keydown', function (e) {
+  if (e.key !== 'Tab') return;
+  var f = Array.prototype.filter.call(modal.querySelectorAll('button,a[href],[tabindex]:not([tabindex="-1"])'), function (x) { return !x.hidden && x.offsetParent !== null; });
+  if (!f.length) return;
+  var first = f[0], last = f[f.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+});
+
+/* ---------- shared actions ---------- */
+function setSolveBtn(b, sv) { b.setAttribute('aria-pressed', String(sv)); b.textContent = sv ? '✓ 解けた' : '解けた'; }
+function toggleSolved(id) {
+  if (S.sv[id]) delete S.sv[id]; else S.sv[id] = 1;
+  save();
+  var sv = !!S.sv[id];
+  Array.prototype.forEach.call(document.querySelectorAll('[data-act="sv"][data-ex="' + cssq(id) + '"]'), function (b) { setSolveBtn(b, sv); });
+  refreshProgress(true);
+}
+function refreshProgress(keepFocus) {
+  paint();
+  renderStats();
+  if (fSt.value) applyFilters();
+  if (openT) renderPanel(keepFocus);
+  if (curView === 'route') renderRoute(); else routeDirty = true;
+  if (curView !== 'exam') examDirty = true;
+}
+document.addEventListener('click', function (e) {
+  var b = e.target.closest ? e.target.closest('[data-act]') : null;
+  if (!b) return;
+  var act = b.getAttribute('data-act');
+  if (act === 'ck') return;
+  if (act === 'theme') { e.preventDefault(); selectTheme(b.getAttribute('data-id'), b.getAttribute('data-zoom') || curView !== 'map' ? { zoom: true } : { center: true }); }
+  else if (act === 'openq' || act === 'opena') { e.preventDefault(); openExam(b.getAttribute('data-ex'), act === 'opena' ? 'a' : 'q'); }
+  else if (act === 'sv') { e.preventDefault(); toggleSolved(b.getAttribute('data-ex')); }
+  else if (act === 'close') { e.preventDefault(); closeOverlay('t'); }
+  else if (act === 'rev' && openT) {
+    var k = openT.id + ':' + b.getAttribute('data-i');
+    if (REV.has(k)) REV.delete(k); else REV.add(k);
+    renderPanel(true);
+  }
+});
+document.addEventListener('keydown', function (e) {
+  if (e.key !== 'Escape') return;
+  if (!modal.hidden) { closeOverlay('q'); e.preventDefault(); }
+  else if (!panel.hidden && curView === 'map') { closeOverlay('t'); e.preventDefault(); }
+});
+
+/* ---------- navigation (hash + history; Android back closes overlays) ---------- */
+var VIEWS = ['map', 'route', 'trend', 'exam'];
+var curView = null;
+function parseHash() {
+  var h = (location.hash || '').replace(/^#/, ''), qi = h.indexOf('?');
+  var v = qi >= 0 ? h.slice(0, qi) : h, qs = qi >= 0 ? h.slice(qi + 1) : '', o = { v: VIEWS.indexOf(v) >= 0 ? v : 'map', t: null, q: null };
+  qs.split('&').forEach(function (kv) {
+    var i = kv.indexOf('='); if (i < 0) return;
+    var k = kv.slice(0, i), val = '';
+    try { val = decodeURIComponent(kv.slice(i + 1)); } catch (err) { val = ''; }
+    if (k === 't' || k === 'q') o[k] = val;
+  });
+  return o;
+}
+function buildHash(o) {
+  var p = [];
+  if (o.t) p.push('t=' + encodeURIComponent(o.t));
+  if (o.q) p.push('q=' + encodeURIComponent(o.q));
+  return '#' + o.v + (p.length ? '?' + p.join('&') : '');
+}
+function go(o, push, kind) {
+  var url = buildHash(o), cur = history.state;
+  var st = push ? { app: 1, push: kind || '', from: curView } : (cur && cur.app ? cur : { app: 1, push: '' });
+  try {
+    if (push) history.pushState(st, '', url); else history.replaceState(st, '', url);
+  } catch (err) {
+    if (push) location.hash = url; else location.replace(url);
+    return;
+  }
+  route();
+}
+function closeOverlay(kind) {
+  var st = history.state;
+  if (st && st.app && st.push === kind && (kind === 'q' || st.from === 'map')) { history.back(); return; }
+  var o = parseHash();
+  o.q = null; if (kind === 't') o.t = null;
+  go(o, false);
+}
+function selectTheme(id, opts) {
+  if (!NB.has(id)) return;
+  pendingFocus = opts || {};
+  var o = parseHash(), wasOpen = o.v === 'map' && o.t && NB.has(o.t) && !panel.hidden;
+  if (wasOpen && o.t === id) { pendingFocus = null; var n = NB.get(id); if (opts && opts.zoom) centerOn(n, 0.9); else if (opts && opts.center) centerOn(n); return; }
+  go({ v: 'map', t: id, q: null }, !wasOpen, 't');
+}
+function openExam(id, mode) {
+  if (!EB.has(id)) return;
+  var o = parseHash();
+  pendingMode = mode;
+  if (o.q === id && !modal.hidden) { setMode(mode); pendingMode = null; return; }
+  o.q = id;
+  if (o.v !== 'map') o.t = null;
+  go(o, modal.hidden, 'q');
+}
+function showView(v) {
+  if (v === curView) return;
+  curView = v;
+  VIEWS.forEach(function (x) { $('v-' + x).hidden = x !== v; });
+  Array.prototype.forEach.call(document.querySelectorAll('#tabs a'), function (a) {
+    var on = a.getAttribute('data-v') === v;
+    if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  });
+  if (v === 'route' && routeDirty) renderRoute();
+  if (v === 'trend' && !trendDone) renderTrend();
+  if (v === 'exam' && (!examDone || examDirty)) renderExamList();
+  if (v === 'map') { sizeMap(); requestAnimationFrame(onResize); }
+}
+var lastRouted = null;
+function route() {
+  var o = parseHash(), key = buildHash(o);
+  showView(o.v);
+  if (o.v === 'map' && o.t && NB.has(o.t)) openPanel(NB.get(o.t)); else closePanelUI();
+  if (o.q && EB.has(o.q)) openModal(EB.get(o.q)); else closeModalUI();
+  lastRouted = key;
+}
+$('tabs').addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a[data-v]') : null;
+  if (!a) return;
+  e.preventDefault();
+  var v = a.getAttribute('data-v'), o = parseHash();
+  if (o.v === v && !o.t && !o.q) { window.scrollTo(0, 0); return; }
+  go({ v: v, t: null, q: null }, true, '');
+  window.scrollTo(0, 0);
+});
+window.addEventListener('popstate', route);
+window.addEventListener('hashchange', function () { if (buildHash(parseHash()) !== lastRouted) route(); });
+window.addEventListener('storage', function (e) {
+  if (e.key === KEY) { load(); refreshProgress(false); if (examDone) renderExamList(); }
+});
+
+/* ---------- start ---------- */
+load();
+buildMap();
+setColorMode(colorMode, false);
+paint();
+applyFilters();
+renderStats();
+if (!location.hash || location.hash === '#') { try { history.replaceState({ app: 1, push: '' }, '', '#map'); } catch (err) { /* ignore */ } }
+route();
+})();
+</script>
+<script>
+// 公開版のWebページでは Service Worker を登録し、ホーム画面に追加したときやオフラインでも開けるようにする
+// （Android アプリの中では登録しない）
+if ('serviceWorker' in navigator && location.hostname !== 'appassets.androidplatform.net' &&
+    (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  navigator.serviceWorker.register('../sw.js', { scope: '../' }).catch(function () {});
+  // 端末の空きが少なくなっても学習記録や保存した画像を消さないよう頼む（対応するブラウザだけ）
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
+}
+</script>
+</body>
+</html>
