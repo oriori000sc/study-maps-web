@@ -340,6 +340,10 @@ h3.tt{font-size:16px;margin:22px 0 8px}
 .mhint{margin:6px 12px 10px;font-size:12px;color:var(--ink2)}
 .noimg{padding:32px 20px;text-align:center}
 .noimg p{margin:0 0 14px}
+.lkform{max-width:420px;margin:0 auto 18px}
+.lkrow{display:flex;gap:8px;justify-content:center}
+.lkrow input{flex:1 1 auto;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--line2);border-radius:10px;background:var(--sf);color:var(--ink);font-size:16px}
+.lkx{border:0;background:none;padding:4px 2px;margin-left:6px;color:var(--ink2);font-size:inherit;text-decoration:underline;cursor:pointer}
 .ansbox{padding:36px 20px;text-align:center}
 .anv{font-size:40px;font-weight:700;margin:0 0 18px;line-height:1.3}
 .anote{font-size:13px;color:var(--ink2);margin:16px auto 0;max-width:34em}
@@ -1420,9 +1424,81 @@ function noImg(e, msg) {
   if (M.imgNote && !e.img) {
     msg = M.imgNote;
     if (M.localImport) imp = '<p><a class="btn" href="' + esc(M.localImport) + '">公式PDFをこの端末に取り込む</a></p><p class="muted">取り込むと、この端末の中で切り出した問題の画像と正答肢をここに表示します。</p>';
+    if (LK && e.enc && !lkKey) {
+      return '<div class="noimg"><form class="lkform" autocomplete="on"><p>問題の画像と正答は暗号化して置いてあります。パスワードを入れると、この端末で開きます。</p>' +
+        '<input type="text" name="username" autocomplete="username" value="' + esc(M.title || '知識マップ') + '" tabindex="-1" aria-hidden="true" style="display:none">' +
+        '<p class="lkrow"><input type="password" id="lkPw" name="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" placeholder="パスワード" aria-label="パスワード" required>' +
+        '<button class="btn pri" type="submit">開く</button></p><p id="lkMsg" class="muted" role="status">一度開くと、この端末では次から入力しなくて済みます。</p></form>' +
+        (imp ? '<p class="muted">パスワードがないときは、公式PDFをこの端末に取り込んで見ることもできます。</p>' + imp : '') + (q || '') + '</div>';
+    }
   }
   return '<div class="noimg"><p>' + esc(msg) + '</p>' + imp + (q || '<p class="muted">公式PDFのリンクがありません。</p>') + '</div>';
 }
+/* 公開版：暗号化して置いた問題の画像と正答（meta.locked、enc/<id>.bin。common/tools/web_lock.py が作る）。
+   パスワード → PBKDF2-SHA256 → AES-GCM で鍵を取り出し、鍵だけをこの端末の localStorage に記憶する。 */
+var LK = M.locked || null, lkKey = null, lkUrls = [];
+var LKS = (M.key || 'studymaps') + '-unlock';
+function u8(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+function utf8(s) { return new TextEncoder().encode(s); }
+function lkOpen(key, buf, aad) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: buf.slice(0, 12), additionalData: utf8(aad) }, key, buf.slice(12)); }
+function lkUse(raw) {
+  return crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']).then(function (k) {
+    return lkOpen(k, u8(LK.ans), 'answers').then(function (p) {
+      var a = JSON.parse(new TextDecoder().decode(p));
+      EXAM.forEach(function (e) { if (a[e.id] != null) e.ans = a[e.id]; });
+      lkKey = k;
+    });
+  });
+}
+function lkUnlock(pw) {
+  pw = String(pw).replace(/[\s\-\u3000]/g, '').toLowerCase();
+  return crypto.subtle.importKey('raw', utf8(pw), 'PBKDF2', false, ['deriveKey'])
+    .then(function (b) { return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: u8(LK.salt), iterations: LK.iter, hash: 'SHA-256' }, b, { name: 'AES-GCM', length: 256 }, false, ['decrypt']); })
+    .then(function (kek) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: u8(LK.nonce), additionalData: utf8('studymaps-key') }, kek, u8(LK.wrapped)); })
+    .then(function (raw) {
+      raw = new Uint8Array(raw);
+      return lkUse(raw).then(function () { lsSet(LKS, btoa(String.fromCharCode.apply(null, raw))); });
+    });
+}
+function lkImg(e) {
+  return fetch(LK.dir + encodeURIComponent(e.id) + '.bin')
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+    .then(function (b) { return lkOpen(lkKey, new Uint8Array(b), e.id); })
+    .then(function (p) { var u = URL.createObjectURL(new Blob([p], { type: 'image/png' })); lkUrls.push(u); return u; });
+}
+function lkShow(e) {
+  lkUrls.forEach(function (u) { URL.revokeObjectURL(u); });
+  lkUrls = [];
+  mQ.innerHTML = '<div class="noimg"><p class="muted">問題の画像を開いています…</p></div>';
+  lkImg(e).then(function (u) {
+    if (openQ !== e) return;
+    mQ.innerHTML = '<img class="mimg" alt="' + esc(exLabel(e)) + 'の問題" src="' + esc(u) + '"><p class="mhint">画像をタップすると2倍に拡大します（もう一度で戻ります）。' +
+      '<button type="button" class="lkx" data-act="lkforget">この端末からパスワードを消す</button></p>';
+  }, function () {
+    if (openQ === e) mQ.innerHTML = noImg(e, '問題の画像を読み込めませんでした。通信できる場所でもう一度開いてください。');
+  });
+}
+function lkRefresh() {
+  refreshProgress(true);
+  if (examDone) renderExamList();
+  if (openQ && !modal.hidden) { var e = openQ, m = mMode; openQ = null; pendingMode = m; openModal(e); }
+}
+if (LK && window.crypto && crypto.subtle && lsGet(LKS)) {
+  lkUse(u8(lsGet(LKS))).then(lkRefresh, function () { try { localStorage.removeItem(LKS); } catch (err) { /* ignore */ } });
+}
+mQ.addEventListener('submit', function (ev) {
+  var f = ev.target;
+  if (!f.classList || !f.classList.contains('lkform')) return;
+  ev.preventDefault();
+  var b = f.querySelector('button'), msg = $('lkMsg');
+  if (!window.crypto || !crypto.subtle) { msg.textContent = 'このブラウザでは開けません（https のページで開いてください）。'; return; }
+  b.disabled = true; msg.textContent = '確かめています…';
+  lkUnlock($('lkPw').value).then(function () { toast('この端末で問題と正答を開けるようになりました'); lkRefresh(); }, function () {
+    b.disabled = false; msg.textContent = 'パスワードが違います。';
+    $('lkPw').select();
+  });
+});
+
 /* 公開版：この端末に取り込んだ問題の画像・正答肢（import.html が Cache Storage の local-images に保存する） */
 var localUrls = [];
 function localImg(e, kind) {
@@ -1462,7 +1538,8 @@ function openModal(e) {
   mA.innerHTML = e.ans != null ? '<div class="ansbox"><p class="anv">正解：' + esc(e.ans) + '</p>' +
     (extLink(e.a, '公式の解答PDFで確かめる', 'btn') || '') + '<p class="anote">正解は公式の解答から転記しています。</p></div>' : '';
   $('mbA').hidden = e.ans == null;
-  if (!src && e.ans == null) showLocal(e);
+  if (!src && e.enc && lkKey) lkShow(e);
+  else if (!src && e.ans == null) showLocal(e);
   var cite = [];
   if (e.cite) cite.push(esc(e.cite));
   if (M.sourceNote) cite.push(esc(M.sourceNote));
@@ -1544,6 +1621,12 @@ document.addEventListener('click', function (e) {
   if (act === 'theme') { e.preventDefault(); selectTheme(b.getAttribute('data-id'), b.getAttribute('data-zoom') || curView !== 'map' ? { zoom: true } : { center: true }); }
   else if (act === 'openq' || act === 'opena') { e.preventDefault(); openExam(b.getAttribute('data-ex'), act === 'opena' ? 'a' : 'q'); }
   else if (act === 'sv') { e.preventDefault(); toggleSolved(b.getAttribute('data-ex')); }
+  else if (act === 'lkforget') {
+    e.preventDefault();
+    if (!confirm('この端末に記憶したパスワード（鍵）を消します。次に問題を開くときは、もう一度パスワードを入れます。')) return;
+    try { localStorage.removeItem(LKS); } catch (err) { /* ignore */ }
+    location.reload();
+  }
   else if (act === 'close') { e.preventDefault(); closeOverlay('t'); }
   else if (act === 'rev' && openT) {
     var k = openT.id + ':' + b.getAttribute('data-i');
