@@ -334,8 +334,12 @@ h3.tt{font-size:16px;margin:22px 0 8px}
 .mid{font-size:12.5px;color:var(--ink2)}
 .mbody{position:relative;flex:1 1 auto;overflow:auto;background:var(--sf2);overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .mimg{display:block;width:100%;height:auto;background:#fff;cursor:zoom-in}
-:root[data-theme="dark"] .mimg,:root[data-theme="dark"] .ansimg{filter:invert(.88) hue-rotate(180deg)}
-.ansimg{height:2.4em;width:auto;vertical-align:middle;background:#fff;border-radius:4px}
+:root[data-theme="dark"] .mimg,:root[data-theme="dark"] .aimg,:root[data-theme="dark"] .anoteimg{filter:invert(.88) hue-rotate(180deg)}
+.anl{margin:0 0 8px;font-weight:700;font-size:20px}
+.aimg{display:block;height:9.5em;width:auto;max-width:100%;margin:0 auto 14px;background:#fff}
+.anotewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 6px;padding-bottom:4px;text-align:left}
+.anoteimg{display:block;height:auto;max-width:none;background:#fff}
+.anotehint{margin:0 0 14px;font-size:12px;color:var(--ink2)}
 .mimg.z{width:200%;max-width:none;cursor:zoom-out}
 .mhint{margin:6px 12px 10px;font-size:12px;color:var(--ink2)}
 .noimg{padding:32px 20px;text-align:center}
@@ -1418,6 +1422,19 @@ eQ.addEventListener('input', renderExamList);
 /* ---------- image modal (spec 13.3) ---------- */
 var modal = $('modal'), mBody = $('mBody'), mQ = $('mQ'), mA = $('mA');
 var openQ = null, mMode = 'q', mScroll = { t: 0, l: 0 }, pendingMode = null, lastFocus = null;
+/* 解答の画面。正答肢の表から切り抜いた画像（aUrl、注記 nUrl）があればそれを、なければ文字の正解を出す */
+var CUT_NOTE = '公式の合格基準点等のPDFにある正答肢の表から、この問題の科目の行と No. の列を切り抜いたものです（間の行と列は省いています）。';
+function ansHTML(e, aUrl, nUrl, note) {
+  var h = '<div class="ansbox">';
+  if (aUrl) {
+    h += '<p class="anl">正解</p><img class="aimg" alt="正答肢の表の切り抜き' + (e.ans != null ? '（' + esc(e.ans) + '）' : '') + '" src="' + esc(aUrl) + '">';
+    // 注記は表の幅いっぱいの長い行なので、字が読める大きさ（300dpi の画像の 0.37 倍）で出し、はみ出す分は横にスクロールする
+    if (nUrl) h += '<div class="anotewrap"><img class="anoteimg" alt="正答肢の注記の切り抜き" src="' + esc(nUrl) + '"></div><p class="anotehint">注記（横にスクロールできます）</p>';
+  } else {
+    h += '<p class="anv">正解：' + esc(e.ans) + '</p>';
+  }
+  return h + (extLink(e.a, '公式の解答PDFで確かめる', 'btn') || '') + '<p class="anote">' + esc(note || (aUrl ? CUT_NOTE : '正解は公式の解答から転記しています。')) + '</p></div>';
+}
 function noImg(e, msg) {
   var q = extLink(e.q, '公式の問題PDFを開く', 'btn');
   var imp = '';
@@ -1460,17 +1477,23 @@ function lkUnlock(pw) {
       return lkUse(raw).then(function () { lsSet(LKS, btoa(String.fromCharCode.apply(null, raw))); });
     });
 }
-function lkImg(e) {
-  return fetch(LK.dir + encodeURIComponent(e.id) + '.bin')
+/* pre：'' は問題、'a' は正答肢、'n' は注記（ファイルは enc/[a-|n-]<id>.bin、追加データは id か a:id、n:id） */
+function lkImg(e, pre) {
+  return fetch(LK.dir + (pre ? pre + '-' : '') + encodeURIComponent(e.id) + '.bin')
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
-    .then(function (b) { return lkOpen(lkKey, new Uint8Array(b), e.id); })
+    .then(function (b) { return lkOpen(lkKey, new Uint8Array(b), (pre ? pre + ':' : '') + e.id); })
     .then(function (p) { var u = URL.createObjectURL(new Blob([p], { type: 'image/png' })); lkUrls.push(u); return u; });
 }
 function lkShow(e) {
   lkUrls.forEach(function (u) { URL.revokeObjectURL(u); });
   lkUrls = [];
   mQ.innerHTML = '<div class="noimg"><p class="muted">問題の画像を開いています…</p></div>';
-  lkImg(e).then(function (u) {
+  if (e.ea) {
+    Promise.all([lkImg(e, 'a'), e.en ? lkImg(e, 'n') : null]).then(function (u) {
+      if (openQ === e) mA.innerHTML = ansHTML(e, u[0], u[1]);
+    }, function () { /* 文字の正解のまま */ });
+  }
+  lkImg(e, '').then(function (u) {
     if (openQ !== e) return;
     mQ.innerHTML = '<img class="mimg" alt="' + esc(exLabel(e)) + 'の問題" src="' + esc(u) + '"><p class="mhint">画像をタップすると2倍に拡大します（もう一度で戻ります）。' +
       '<button type="button" class="lkx" data-act="lkforget">この端末からパスワードを消す</button></p>';
@@ -1517,11 +1540,10 @@ function showLocal(e) {
     mQ.innerHTML = '<img class="mimg" alt="' + esc(exLabel(e)) + 'の問題" src="' + esc(u) + '"><p class="mhint">画像をタップすると2倍に拡大します（もう一度で戻ります）。この端末に取り込んだ公式PDFから切り出したものです。</p>';
   });
   e.localAns = false;
-  localImg(e, 'a').then(function (u) {
-    if (!u || openQ !== e) return;
+  Promise.all([localImg(e, 'a'), localImg(e, 'n')]).then(function (u) {
+    if (!u[0] || openQ !== e) return;
     e.localAns = true;
-    mA.innerHTML = '<div class="ansbox"><p class="anv">正解：<img class="ansimg" alt="正答肢" src="' + esc(u) + '"></p>' +
-      (extLink(e.a, '公式の解答PDFで確かめる', 'btn') || '') + '<p class="anote">正答肢は、この端末に取り込んだ公式PDF（合格基準点等）の表から切り出しています。注記のある問題は公式PDFで確かめてください。</p></div>';
+    mA.innerHTML = ansHTML(e, u[0], u[1], 'この端末に取り込んだ公式PDF（合格基準点等）の正答肢の表から、この問題の科目の行と No. の列を切り抜いたものです（間の行と列は省いています）。');
     $('mbA').hidden = false;
   });
 }
@@ -1535,8 +1557,7 @@ function openModal(e) {
   mQ.innerHTML = src ? '<img class="mimg" alt="' + esc(exLabel(e)) + 'の問題" src="' + esc(src) + '"><p class="mhint">画像をタップすると2倍に拡大します（もう一度で戻ります）</p>' : noImg(e, 'この問題の画像はありません。');
   var img = mQ.querySelector('img');
   if (img) img.addEventListener('error', function () { mQ.innerHTML = noImg(e, '問題の画像を読み込めませんでした。'); });
-  mA.innerHTML = e.ans != null ? '<div class="ansbox"><p class="anv">正解：' + esc(e.ans) + '</p>' +
-    (extLink(e.a, '公式の解答PDFで確かめる', 'btn') || '') + '<p class="anote">正解は公式の解答から転記しています。</p></div>' : '';
+  mA.innerHTML = e.ans != null ? ansHTML(e, safeUrl(e.aimg), safeUrl(e.anote)) : '';
   $('mbA').hidden = e.ans == null;
   if (!src && e.enc && lkKey) lkShow(e);
   else if (!src && e.ans == null) showLocal(e);
@@ -1578,6 +1599,10 @@ $('mbQ').addEventListener('click', function () { setMode('q'); });
 $('mbA').addEventListener('click', function () { setMode('a'); });
 $('mX').addEventListener('click', function () { closeOverlay('q'); });
 modal.addEventListener('click', function (e) { if (e.target === modal) closeOverlay('q'); });
+mA.addEventListener('load', function (ev) {
+  var t = ev.target;
+  if (t.classList && t.classList.contains('anoteimg')) t.style.width = Math.round(t.naturalWidth * 0.37) + 'px';
+}, true);
 mQ.addEventListener('click', function (e) {
   var img = e.target.closest ? e.target.closest('.mimg') : null;
   if (!img) return;
