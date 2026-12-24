@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>請負・準委任と労働者派遣の指揮命令関係</title>
+<defs>
+<marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#1a7f37"/></marker>
+</defs>
+<line x1="240" y1="8" x2="240" y2="186" stroke="#222" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g fill="#222" font-size="17" font-weight="bold" text-anchor="middle">
+<text x="120" y="22">請負・準委任</text>
+<text x="360" y="22">労働者派遣</text>
+</g>
+<!-- 線 -->
+<g stroke="#222" stroke-width="2">
+<line x1="94" y1="57" x2="140" y2="57"/>
+<line x1="334" y1="57" x2="386" y2="57"/>
+<line x1="294" y1="74" x2="340" y2="150"/>
+</g>
+<line x1="56" y1="76" x2="136" y2="158" stroke="#cf222e" stroke-width="2" stroke-dasharray="6 4"/>
+<g stroke="#1a7f37" stroke-width="2.5">
+<line x1="183" y1="74" x2="183" y2="148" marker-end="url(#ahg)"/>
+<line x1="426" y1="74" x2="381" y2="148" marker-end="url(#ahg)"/>
+</g>
+<!-- 箱 -->
+<g stroke="#222" stroke-width="2" fill="#f6f8fa">
+<rect x="14" y="40" width="80" height="34" rx="4"/>
+<rect x="140" y="40" width="86" height="34" rx="4"/>
+<rect x="140" y="150" width="86" height="34" rx="4" fill="#dafbe1"/>
+<rect x="254" y="40" width="80" height="34" rx="4"/>
+<rect x="386" y="40" width="80" height="34" rx="4"/>
+<rect x="320" y="150" width="80" height="34" rx="4" fill="#dafbe1"/>
+</g>
+<g fill="#222" font-size="16" text-anchor="middle">
+<text x="54" y="63">発注者</text>
+<text x="183" y="63">受注者</text>
+<text x="183" y="173">作業者</text>
+<text x="294" y="63">派遣元</text>
+<text x="426" y="63">派遣先</text>
+<text x="360" y="173">労働者</text>
+</g>
+<g fill="#222" font-size="15" text-anchor="middle">
+<text x="117" y="50">契約</text>
+<text x="360" y="50">契約</text>
+<text x="290" y="118">雇用</text>
+</g>
+<g fill="#1a7f37" font-size="15" font-weight="bold">
+<text x="176" y="118" text-anchor="end">指揮命令</text>
+<text x="410" y="118">指揮命令</text>
+</g>
+<g stroke="#cf222e" stroke-width="2.5"><line x1="88" y1="109" x2="104" y2="125"/><line x1="104" y1="109" x2="88" y2="125"/></g>
+<text x="14" y="150" fill="#cf222e" font-size="15">直接は不可</text>
+<text x="240" y="208" fill="#222" font-size="15" text-anchor="middle">請負・準委任で発注者が直接指示すると偽装請負になる</text>
+</svg>

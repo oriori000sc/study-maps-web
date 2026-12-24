@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>複素平面上のインピーダンス（誘導性と容量性）</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<line x1="112" y1="145" x2="458" y2="145" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="130" y1="268" x2="130" y2="22" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<text x="456" y="135" font-size="16" text-anchor="end" fill="#222">実部</text>
+<text x="140" y="32" font-size="16" fill="#222">虚部</text>
+<line x1="330" y1="55" x2="330" y2="145" fill="none" stroke="#1f6feb" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="130" y1="145" x2="330" y2="55" fill="none" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)"/>
+<text x="338" y="55" font-size="16" fill="#1f6feb" font-weight="bold">R＋jωL</text>
+<text x="338" y="106" font-size="16" fill="#1f6feb">ωL</text>
+<path d="M176,145 A46,46 0 0 0 171.9,126.1" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="188" y="137" font-size="16" fill="#222">θ</text>
+<line x1="290" y1="145" x2="290" y2="235" fill="none" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="130" y1="145" x2="290" y2="235" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="298" y="253" font-size="16" fill="#cf222e" font-weight="bold">R−j/(ωC)</text>
+<text x="298" y="196" font-size="16" fill="#cf222e">1/(ωC)</text>
+<text x="225" y="165" font-size="17" text-anchor="middle" fill="#222">R</text>
+<text x="65" y="70" font-size="17" text-anchor="middle" fill="#1f6feb" font-weight="bold">誘導性</text>
+<text x="65" y="92" font-size="15" text-anchor="middle" fill="#1f6feb">電流が遅れる</text>
+<text x="65" y="205" font-size="17" text-anchor="middle" fill="#cf222e" font-weight="bold">容量性</text>
+<text x="65" y="227" font-size="15" text-anchor="middle" fill="#cf222e">電流が進む</text>
+<text x="458" y="167" font-size="15" text-anchor="end" fill="#222">虚部＝0なら同相</text>
+</svg>

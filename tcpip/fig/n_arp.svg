@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>ARP：要求はブロードキャスト、応答はユニキャスト</title>
+<defs>
+<marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1f6feb"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1a7f37"/></marker>
+</defs>
+<g stroke="#222" stroke-width="1.5">
+<rect x="15" y="8" width="110" height="48" rx="4" fill="#f6f8fa"/>
+<rect x="215" y="8" width="110" height="48" rx="4" fill="#f6f8fa"/>
+<rect x="365" y="8" width="110" height="48" rx="4" fill="#f6f8fa"/>
+<g stroke-dasharray="5 4">
+<line x1="70" y1="56" x2="70" y2="292"/>
+<line x1="270" y1="56" x2="270" y2="292"/>
+<line x1="420" y1="56" x2="420" y2="292"/>
+</g>
+</g>
+<g font-size="16" fill="#222" text-anchor="middle">
+<text x="70" y="28" font-weight="bold">A</text>
+<text x="270" y="28" font-weight="bold">B</text>
+<text x="420" y="28" font-weight="bold">C</text>
+<text x="70" y="48">10.0.0.1</text>
+<text x="270" y="48">10.0.0.2</text>
+<text x="420" y="48">10.0.0.3</text>
+</g>
+<g fill="#fff"><rect x="124" y="79" width="242" height="41"/><rect x="128" y="133" width="234" height="22"/></g>
+<g stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)">
+<line x1="70" y1="126" x2="268" y2="126"/>
+<line x1="270" y1="126" x2="418" y2="126"/>
+</g>
+<g font-size="15" text-anchor="middle">
+<text x="245" y="94" font-weight="bold" fill="#1f6feb">① ARP要求（ブロードキャスト）</text>
+<text x="245" y="114" fill="#222">「10.0.0.2のMACアドレスは？」</text>
+<text x="245" y="148" fill="#222">宛先MAC：FF-FF-FF-FF-FF-FF</text>
+<text x="412" y="180" fill="#222" text-anchor="end">無視</text>
+</g>
+<rect x="64" y="195" width="214" height="20" fill="#fff"/>
+<line x1="270" y1="222" x2="72" y2="222" stroke="#1a7f37" stroke-width="2.5" marker-end="url(#ahg)"/>
+<g font-size="15" text-anchor="middle">
+<text x="170" y="210" font-weight="bold" fill="#1a7f37">② ARP応答（ユニキャスト）</text>
+<text x="170" y="244" fill="#222">自分のMACアドレスを返す</text>
+</g>
+<rect x="4" y="258" width="172" height="30" rx="4" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+<text x="90" y="279" font-size="15" fill="#222" text-anchor="middle">③ ARPテーブルに保存</text>
+</svg>

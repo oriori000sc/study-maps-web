@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 245" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>8ビットの2の補数の作り方</title>
+<rect x="160" y="24" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="175" y="47" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="190" y="24" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="205" y="47" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="220" y="24" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="235" y="47" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="250" y="24" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="265" y="47" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="280" y="24" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="295" y="47" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="310" y="24" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="325" y="47" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="340" y="24" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="355" y="47" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="370" y="24" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="385" y="47" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="160" y="72" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="175" y="95" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="190" y="72" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="205" y="95" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="220" y="72" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="235" y="95" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="250" y="72" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="265" y="95" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="280" y="72" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="295" y="95" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="310" y="72" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="325" y="95" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="340" y="72" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="355" y="95" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="370" y="72" width="30" height="32" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="385" y="95" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="160" y="120" width="30" height="32" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="175" y="143" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="190" y="120" width="30" height="32" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="205" y="143" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="220" y="120" width="30" height="32" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="235" y="143" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="250" y="120" width="30" height="32" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="265" y="143" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="280" y="120" width="30" height="32" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="295" y="143" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="310" y="120" width="30" height="32" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="325" y="143" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="340" y="120" width="30" height="32" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="355" y="143" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="370" y="120" width="30" height="32" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="385" y="143" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="160" y="184" width="30" height="32" fill="#dafbe1" stroke="#222" stroke-width="1.5"/>
+<text x="175" y="207" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="190" y="184" width="30" height="32" fill="#dafbe1" stroke="#222" stroke-width="1.5"/>
+<text x="205" y="207" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="220" y="184" width="30" height="32" fill="#dafbe1" stroke="#222" stroke-width="1.5"/>
+<text x="235" y="207" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="250" y="184" width="30" height="32" fill="#dafbe1" stroke="#222" stroke-width="1.5"/>
+<text x="265" y="207" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="280" y="184" width="30" height="32" fill="#dafbe1" stroke="#222" stroke-width="1.5"/>
+<text x="295" y="207" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="310" y="184" width="30" height="32" fill="#dafbe1" stroke="#222" stroke-width="1.5"/>
+<text x="325" y="207" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="340" y="184" width="30" height="32" fill="#dafbe1" stroke="#222" stroke-width="1.5"/>
+<text x="355" y="207" font-size="18" text-anchor="middle" fill="#222">0</text>
+<rect x="370" y="184" width="30" height="32" fill="#dafbe1" stroke="#222" stroke-width="1.5"/>
+<text x="385" y="207" font-size="18" text-anchor="middle" fill="#222">0</text>
+<g fill="#222" font-size="16" text-anchor="end">
+<text x="150" y="46">元の数（6）</text>
+<text x="150" y="94">全ビット反転</text>
+<text x="150" y="142">＋1</text>
+<text x="120" y="206" font-size="15">6＋2の補数</text>
+</g>
+<g fill="#222" font-size="16">
+<text x="410" y="94">1の補数</text>
+<text x="410" y="134" fill="#1f6feb" font-weight="bold">2の補数</text>
+<text x="410" y="156" fill="#1f6feb">（−6）</text>
+<text x="410" y="207" font-size="18" font-weight="bold">＝ 0</text>
+</g>
+<line x1="124" y1="170" x2="400" y2="170" stroke="#222" stroke-width="2"/>
+<rect x="126" y="184" width="30" height="32" fill="#ffebe9" stroke="#cf222e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="141" y="207" font-size="18" text-anchor="middle" fill="#cf222e">1</text>
+<text x="141" y="238" font-size="15" text-anchor="middle" fill="#cf222e">あふれは捨てる</text>
+</svg>

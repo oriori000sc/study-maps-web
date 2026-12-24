@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>バランススコアカードの4つの視点と戦略マップ</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+</defs>
+<rect x="8" y="8" width="464" height="46" rx="6" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<text x="22" y="37" fill="#222" font-size="17" font-weight="bold">財務</text>
+<rect x="196" y="15" width="260" height="32" rx="4" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="326" y="37" fill="#222" font-size="16" text-anchor="middle">売上・利益の増加</text>
+<rect x="8" y="80" width="464" height="46" rx="6" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="22" y="109" fill="#222" font-size="17" font-weight="bold">顧客</text>
+<rect x="196" y="87" width="260" height="32" rx="4" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="326" y="109" fill="#222" font-size="16" text-anchor="middle">顧客満足の向上</text>
+<line x1="326" y1="87" x2="326" y2="48" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="336" y="72" fill="#222" font-size="15">支える</text>
+<rect x="8" y="152" width="464" height="46" rx="6" fill="#dafbe1" stroke="#222" stroke-width="1.5"/>
+<text x="22" y="181" fill="#222" font-size="17" font-weight="bold">業務プロセス</text>
+<rect x="196" y="159" width="260" height="32" rx="4" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="326" y="181" fill="#222" font-size="16" text-anchor="middle">納期の短縮</text>
+<line x1="326" y1="159" x2="326" y2="120" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="336" y="144" fill="#222" font-size="15">支える</text>
+<rect x="8" y="224" width="464" height="46" rx="6" fill="#fbefff" stroke="#222" stroke-width="1.5"/>
+<text x="22" y="253" fill="#222" font-size="17" font-weight="bold">学習と成長</text>
+<rect x="196" y="231" width="260" height="32" rx="4" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="326" y="253" fill="#222" font-size="16" text-anchor="middle">社員のスキル向上</text>
+<line x1="326" y1="231" x2="326" y2="192" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="336" y="216" fill="#222" font-size="15">支える</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 284" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>BGP：AS間のeBGPとAS内のiBGP、AS_PATHによる経路の伝達</title>
+<defs><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1a7f37"/></marker></defs>
+<g fill="#f6f8fa" stroke="#222" stroke-width="1.5">
+<rect x="4" y="30" width="120" height="124" rx="14"/>
+<rect x="180" y="30" width="120" height="124" rx="14"/>
+<rect x="356" y="30" width="120" height="124" rx="14"/>
+</g>
+<g font-size="17" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="64" y="58">AS 100</text>
+<text x="240" y="58">AS 200</text>
+<text x="416" y="58">AS 300</text>
+</g>
+<g stroke="#bc4c00" stroke-width="2.5">
+<line x1="96" y1="96" x2="208" y2="96"/>
+<line x1="272" y1="96" x2="384" y2="96"/>
+</g>
+<g stroke="#1f6feb" stroke-width="2.5" stroke-dasharray="6 4">
+<line x1="32" y1="96" x2="96" y2="96"/>
+<line x1="208" y1="96" x2="272" y2="96"/>
+<line x1="384" y1="96" x2="448" y2="96"/>
+</g>
+<g fill="#fff" stroke="#222" stroke-width="2">
+<circle cx="32" cy="96" r="11"/><circle cx="96" cy="96" r="11"/>
+<circle cx="208" cy="96" r="11"/><circle cx="272" cy="96" r="11"/>
+<circle cx="384" cy="96" r="11"/><circle cx="448" cy="96" r="11"/>
+</g>
+<g font-size="15" font-weight="bold" text-anchor="middle">
+<text x="152" y="86" fill="#bc4c00">eBGP</text>
+<text x="328" y="86" fill="#bc4c00">eBGP</text>
+<text x="64" y="130" fill="#1f6feb">iBGP</text>
+<text x="240" y="130" fill="#1f6feb">iBGP</text>
+<text x="416" y="130" fill="#1f6feb">iBGP</text>
+</g>
+<text x="476" y="176" font-size="15" fill="#222" text-anchor="end">203.0.113.0/24</text>
+<g stroke="#1a7f37" stroke-width="2.5" marker-end="url(#ahg)">
+<line x1="400" y1="196" x2="264" y2="196"/>
+<line x1="218" y1="196" x2="88" y2="196"/>
+</g>
+<g font-size="15" fill="#1a7f37" text-anchor="middle">
+<text x="332" y="220">AS_PATH：300</text>
+<text x="153" y="220" font-weight="bold">AS_PATH：200 300</text>
+</g>
+<text x="240" y="250" font-size="15" fill="#222" text-anchor="middle">経路を伝えるときに自分のAS番号を先頭に足す</text>
+<text x="240" y="274" font-size="15" fill="#222" text-anchor="middle">BGPのピアはTCP 179番で接続する</text>
+</svg>

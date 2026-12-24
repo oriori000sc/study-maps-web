@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>割当・基準周波数と、中央・特性周波数の関係</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<line x1="30" y1="70" x2="462" y2="70" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<text x="462" y="60" font-size="15" text-anchor="end" fill="#222">周波数</text>
+<line x1="150" y1="62" x2="150" y2="78" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="150" y="52" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">割当周波数</text>
+<line x1="300" y1="62" x2="300" y2="78" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="300" y="52" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">基準周波数</text>
+<line x1="150" y1="90" x2="300" y2="90" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="225" y="110" font-size="16" text-anchor="middle" fill="#222">d（固定）</text>
+<path d="M40,240 C70,240 70,200 110,200 L290,200 C330,200 330,240 360,240 Z" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="150" y1="78" x2="150" y2="240" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="300" y1="78" x2="300" y2="240" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="350" y1="240" x2="350" y2="150" fill="none" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="30" y1="240" x2="462" y2="240" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="200" y1="168" x2="200" y2="240" fill="none" stroke="#1f6feb" stroke-width="2"/>
+<text x="200" y="142" font-size="15" text-anchor="middle" fill="#1f6feb">占有周波数帯</text>
+<text x="200" y="161" font-size="15" text-anchor="middle" fill="#1f6feb">の中央</text>
+<text x="356" y="144" font-size="15" text-anchor="middle" fill="#1f6feb">特性周波数</text>
+<line x1="200" y1="186" x2="350" y2="186" fill="none" stroke="#1f6feb" stroke-width="1.5" marker-end="url(#ahb)" marker-start="url(#ahb)"/>
+<text x="250" y="181" font-size="15" text-anchor="middle" fill="#1f6feb">d（同じ）</text>
+<line x1="150" y1="256" x2="200" y2="256" fill="none" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)"/>
+<text x="175" y="278" font-size="15" text-anchor="middle" fill="#cf222e" font-weight="bold">偏差</text>
+<line x1="300" y1="256" x2="350" y2="256" fill="none" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)"/>
+<text x="325" y="278" font-size="15" text-anchor="middle" fill="#cf222e" font-weight="bold">偏差</text>
+<text x="462" y="278" font-size="15" text-anchor="end" fill="#cf222e">（同じ大きさ）</text>
+</svg>

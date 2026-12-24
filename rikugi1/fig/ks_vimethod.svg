@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>電位降下法の2つの接続と誤差</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<line x1="23" y1="55" x2="23" y2="107.5" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="23" y1="117.5" x2="23" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="10" y1="107.5" x2="36" y2="107.5" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="16" y="115.5" width="14" height="4" fill="#222" stroke="none" stroke-width="0"/>
+<line x1="23" y1="55" x2="68" y2="55" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="84" cy="55" r="15" fill="none" stroke="#222" stroke-width="2"/>
+<text x="84" y="61.1" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">A</text>
+<line x1="99" y1="55" x2="208" y2="55" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="138" y1="55" x2="138" y2="97" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="138" cy="112" r="15" fill="none" stroke="#222" stroke-width="2"/>
+<text x="138" y="118.1" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">V</text>
+<line x1="138" y1="127" x2="138" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="208" y1="55" x2="208" y2="92.5" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="208" y1="132.5" x2="208" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="188" y="105" width="40" height="15" fill="none" stroke="#222" stroke-width="2" transform="rotate(90 208 112.5)"/>
+<text x="220" y="118" font-size="17" fill="#222">R</text>
+<line x1="23" y1="170" x2="208" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="138" cy="55" r="3.5" fill="#222"/>
+<circle cx="138" cy="170" r="3.5" fill="#222"/>
+<line x1="263" y1="55" x2="263" y2="107.5" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="263" y1="117.5" x2="263" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="250" y1="107.5" x2="276" y2="107.5" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="256" y="115.5" width="14" height="4" fill="#222" stroke="none" stroke-width="0"/>
+<line x1="263" y1="55" x2="383" y2="55" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="399" cy="55" r="15" fill="none" stroke="#222" stroke-width="2"/>
+<text x="399" y="61.1" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">A</text>
+<line x1="414" y1="55" x2="448" y2="55" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="353" y1="55" x2="353" y2="97" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="353" cy="112" r="15" fill="none" stroke="#222" stroke-width="2"/>
+<text x="353" y="118.1" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">V</text>
+<line x1="353" y1="127" x2="353" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="448" y1="55" x2="448" y2="92.5" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="448" y1="132.5" x2="448" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="428" y="105" width="40" height="15" fill="none" stroke="#222" stroke-width="2" transform="rotate(90 448 112.5)"/>
+<text x="460" y="118" font-size="17" fill="#222">R</text>
+<line x1="263" y1="170" x2="448" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="353" cy="55" r="3.5" fill="#222"/>
+<circle cx="353" cy="170" r="3.5" fill="#222"/>
+<text x="115" y="26" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">(a) 電流計が外側</text>
+<text x="360" y="26" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">(b) 電圧計が外側</text>
+<text x="115" y="200" font-size="16" text-anchor="middle" fill="#cf222e">V/I は真値より小</text>
+<text x="115" y="222" font-size="16" text-anchor="middle" fill="#222">低抵抗の測定向き</text>
+<text x="115" y="252" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">R＝V/(I−V/R<tspan baseline-shift="sub" font-size="12">V</tspan>)</text>
+<text x="360" y="200" font-size="16" text-anchor="middle" fill="#cf222e">V/I は真値より大</text>
+<text x="360" y="222" font-size="16" text-anchor="middle" fill="#222">高抵抗の測定向き</text>
+<text x="360" y="252" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">R＝V/I−R<tspan baseline-shift="sub" font-size="12">A</tspan></text>
+</svg>

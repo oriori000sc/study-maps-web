@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 232" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>主な論理ゲートの記号</title>
+<path d="M46,22 H76 A22,22 0 0 1 76,66 H46 Z" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="20" y1="33" x2="46" y2="33" stroke="#222" stroke-width="2"/>
+<line x1="20" y1="55" x2="46" y2="55" stroke="#222" stroke-width="2"/>
+<line x1="98" y1="44" x2="138" y2="44" stroke="#222" stroke-width="2"/>
+<text x="80" y="94" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">AND</text>
+<path d="M46,122 H76 A22,22 0 0 1 76,166 H46 Z" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="20" y1="133" x2="46" y2="133" stroke="#222" stroke-width="2"/>
+<line x1="20" y1="155" x2="46" y2="155" stroke="#222" stroke-width="2"/>
+<circle cx="103" cy="144" r="5" fill="none" stroke="#cf222e" stroke-width="2"/>
+<line x1="108" y1="144" x2="138" y2="144" stroke="#222" stroke-width="2"/>
+<text x="80" y="194" font-size="18" font-weight="bold" text-anchor="middle" fill="#cf222e">NAND</text>
+<path d="M206,22 Q240,22 262,44 Q240,66 206,66 Q218,44 206,22 Z" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="180" y1="33" x2="210.5" y2="33" stroke="#222" stroke-width="2"/>
+<line x1="180" y1="55" x2="210.5" y2="55" stroke="#222" stroke-width="2"/>
+<line x1="262" y1="44" x2="298" y2="44" stroke="#222" stroke-width="2"/>
+<text x="240" y="94" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">OR</text>
+<path d="M206,122 Q240,122 262,144 Q240,166 206,166 Q218,144 206,122 Z" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="180" y1="133" x2="210.5" y2="133" stroke="#222" stroke-width="2"/>
+<line x1="180" y1="155" x2="210.5" y2="155" stroke="#222" stroke-width="2"/>
+<circle cx="267" cy="144" r="5" fill="none" stroke="#cf222e" stroke-width="2"/>
+<line x1="272" y1="144" x2="298" y2="144" stroke="#222" stroke-width="2"/>
+<text x="240" y="194" font-size="18" font-weight="bold" text-anchor="middle" fill="#cf222e">NOR</text>
+<path d="M374,22 Q408,22 430,44 Q408,66 374,66 Q386,44 374,22 Z" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<path d="M366,22 Q378,44 366,66" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="340" y1="33" x2="370.5" y2="33" stroke="#222" stroke-width="2"/>
+<line x1="340" y1="55" x2="370.5" y2="55" stroke="#222" stroke-width="2"/>
+<line x1="430" y1="44" x2="458" y2="44" stroke="#222" stroke-width="2"/>
+<text x="400" y="94" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">XOR</text>
+<path d="M374,122 Q408,122 430,144 Q408,166 374,166 Q386,144 374,122 Z" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<path d="M366,122 Q378,144 366,166" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="340" y1="133" x2="370.5" y2="133" stroke="#222" stroke-width="2"/>
+<line x1="340" y1="155" x2="370.5" y2="155" stroke="#222" stroke-width="2"/>
+<circle cx="435" cy="144" r="5" fill="none" stroke="#cf222e" stroke-width="2"/>
+<line x1="440" y1="144" x2="458" y2="144" stroke="#222" stroke-width="2"/>
+<text x="400" y="194" font-size="18" font-weight="bold" text-anchor="middle" fill="#cf222e">XNOR</text>
+<line x1="12" y1="106" x2="468" y2="106" stroke="#222" stroke-width="1.5" stroke-dasharray="2 4"/>
+<text x="240" y="224" font-size="16" text-anchor="middle" fill="#222">出口の小さな<tspan fill="#cf222e" font-weight="bold">丸</tspan>は否定（下の段＝上の段の否定）</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 188" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>イーサネットのMTUとTCPのMSSの関係</title>
+<text x="261" y="28" font-size="17" font-weight="bold" fill="#1f6feb" text-anchor="middle">MTU＝1,500</text>
+<path d="M100,48 V40 H422 V48" fill="none" stroke="#1f6feb" stroke-width="2"/>
+<g stroke="#222" stroke-width="1.5">
+<rect x="10" y="52" width="90" height="54" fill="#f6f8fa" stroke-dasharray="4 3"/>
+<rect x="100" y="52" width="76" height="54" fill="#fff1e5"/>
+<rect x="176" y="52" width="86" height="54" fill="#dafbe1"/>
+<rect x="262" y="52" width="160" height="54" fill="#ddf4ff"/>
+<rect x="422" y="52" width="50" height="54" fill="#f6f8fa" stroke-dasharray="4 3"/>
+</g>
+<g font-size="15" fill="#222" text-anchor="middle">
+<text x="55" y="74">MACヘッダ</text>
+<text x="138" y="74">IPヘッダ</text>
+<text x="219" y="74">TCPヘッダ</text>
+<text x="342" y="74" font-weight="bold">データ</text>
+<text x="447" y="74">FCS</text>
+<text x="55" y="96">14</text>
+<text x="138" y="96">20</text>
+<text x="219" y="96">20</text>
+<text x="342" y="96" font-weight="bold">1,460</text>
+<text x="447" y="96">4</text>
+</g>
+<path d="M262,110 V118 H422 V110" fill="none" stroke="#1a7f37" stroke-width="2"/>
+<text x="342" y="140" font-size="16" font-weight="bold" fill="#1a7f37" text-anchor="middle">MSS＝1,500−20−20＝1,460</text>
+<text x="240" y="176" font-size="15" fill="#222" text-anchor="middle">点線の部分はMTUに含まない（数字はオクテット数）</text>
+</svg>

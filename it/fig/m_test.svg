@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 232" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>結合テストのスタブとドライバ</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+</defs>
+<line x1="240" y1="8" x2="240" y2="194" stroke="#222" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g fill="#222" font-size="17" font-weight="bold" text-anchor="middle">
+<text x="120" y="24">トップダウンテスト</text>
+<text x="360" y="24">ボトムアップテスト</text>
+</g>
+<!-- 実物（テスト対象） -->
+<g fill="#ddf4ff" stroke="#1f6feb" stroke-width="2.5">
+<rect x="45" y="40" width="150" height="50" rx="4"/>
+<rect x="285" y="140" width="150" height="50" rx="4"/>
+</g>
+<!-- 代わりのプログラム -->
+<g fill="#fff1e5" stroke="#bc4c00" stroke-width="2.5" stroke-dasharray="7 4">
+<rect x="45" y="140" width="150" height="50" rx="4"/>
+<rect x="285" y="40" width="150" height="50" rx="4"/>
+</g>
+<g stroke="#222" stroke-width="2">
+<line x1="120" y1="90" x2="120" y2="138" marker-end="url(#ah)"/>
+<line x1="360" y1="90" x2="360" y2="138" marker-end="url(#ah)"/>
+</g>
+<g fill="#222" font-size="16" text-anchor="middle">
+<text x="120" y="62">上位モジュール</text>
+<text x="120" y="82" font-size="15">（テスト対象）</text>
+<text x="120" y="162" font-weight="bold" fill="#bc4c00">スタブ</text>
+<text x="120" y="182" font-size="15">（下位の代わり）</text>
+<text x="360" y="62" font-weight="bold" fill="#bc4c00">ドライバ</text>
+<text x="360" y="82" font-size="15">（上位の代わり）</text>
+<text x="360" y="162">下位モジュール</text>
+<text x="360" y="182" font-size="15">（テスト対象）</text>
+</g>
+<g fill="#222" font-size="15">
+<text x="128" y="120">呼ぶ</text>
+<text x="368" y="120">呼ぶ</text>
+</g>
+<text x="240" y="222" fill="#222" font-size="15" text-anchor="middle">スタブは呼ばれる側、ドライバは呼ぶ側の代わり</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 262" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>タスクの3つの状態と遷移</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+</defs>
+<rect x="24" y="64" width="140" height="48" rx="24" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="94" y="94" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">実行可能</text>
+<rect x="316" y="64" width="140" height="48" rx="24" fill="#dafbe1" stroke="#1a7f37" stroke-width="2.5"/>
+<text x="386" y="94" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">実行</text>
+<rect x="170" y="196" width="140" height="48" rx="24" fill="#fff1e5" stroke="#bc4c00" stroke-width="2.5"/>
+<text x="240" y="226" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">待ち</text>
+<line x1="166" y1="76" x2="312" y2="76" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<text x="240" y="64" font-size="16" text-anchor="middle" fill="#222">CPUを割り当てる</text>
+<line x1="314" y1="100" x2="168" y2="100" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="240" y="124" font-size="16" text-anchor="middle" fill="#cf222e" font-weight="bold">プリエンプション</text>
+<text x="240" y="144" font-size="15" text-anchor="middle" fill="#cf222e">（CPUを取り上げる）</text>
+<line x1="392" y1="114" x2="300" y2="194" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<text x="360" y="174" font-size="16" fill="#222">入出力などを</text>
+<text x="360" y="194" font-size="16" fill="#222">待つ</text>
+<line x1="180" y1="194" x2="90" y2="116" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<text x="120" y="174" font-size="16" text-anchor="end" fill="#222">待っていた</text>
+<text x="120" y="194" font-size="16" text-anchor="end" fill="#222">事象が起こる</text>
+<text x="12" y="28" font-size="15" fill="#222">待ち → 実行 へは直接移らない（必ず実行可能を経る）</text>
+</svg>

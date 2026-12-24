@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 252" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>クラッシングとファストトラッキングによる期間の短縮</title>
+<defs>
+<marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#cf222e"/></marker>
+</defs>
+<g fill="#222" font-size="16" font-weight="bold">
+<text x="8" y="44">元の計画</text>
+<text x="8" y="96">クラッシング</text>
+<text x="8" y="168">ファスト</text>
+<text x="8" y="187">トラッキング</text>
+</g>
+<g fill="#222" font-size="15">
+<text x="8" y="116">資源を追加</text>
+<text x="8" y="207">作業を重ねる</text>
+</g>
+<line x1="436" y1="16" x2="436" y2="220" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="436" y="240" fill="#222" font-size="15" text-anchor="middle">元の終了</text>
+<g stroke-width="2">
+<!-- 元の計画 -->
+<rect x="136" y="24" width="160" height="28" fill="#ddf4ff" stroke="#1f6feb"/>
+<rect x="296" y="24" width="140" height="28" fill="#dafbe1" stroke="#1a7f37"/>
+<!-- クラッシング -->
+<rect x="136" y="84" width="100" height="28" fill="#fff1e5" stroke="#bc4c00"/>
+<rect x="236" y="84" width="140" height="28" fill="#dafbe1" stroke="#1a7f37"/>
+<!-- ファストトラッキング -->
+<rect x="136" y="150" width="160" height="28" fill="#ddf4ff" stroke="#1f6feb"/>
+<rect x="256" y="184" width="140" height="28" fill="#dafbe1" stroke="#1a7f37"/>
+</g>
+<g fill="#222" font-size="16" text-anchor="middle">
+<text x="216" y="44">作業A</text>
+<text x="366" y="44">作業B</text>
+<text x="186" y="104">A＋人員</text>
+<text x="306" y="104">作業B</text>
+<text x="216" y="170">作業A</text>
+<text x="326" y="204">作業B</text>
+</g>
+<g stroke="#cf222e" stroke-width="2">
+<line x1="433" y1="98" x2="380" y2="98" marker-end="url(#ahr)"/>
+<line x1="433" y1="198" x2="400" y2="198" marker-end="url(#ahr)"/>
+</g>
+<g fill="#cf222e" font-size="15" font-weight="bold" text-anchor="middle">
+<text x="406" y="86">短縮</text>
+<text x="416" y="184">短縮</text>
+</g>
+</svg>

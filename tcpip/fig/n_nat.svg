@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>NAPT：アドレスとポート番号の組を変換表で対応づける</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0L10,5L0,10z" fill="#222"/></marker></defs>
+<g font-size="15" font-weight="bold" text-anchor="middle">
+<text x="80" y="20" fill="#1a7f37">内側（プライベート）</text>
+<text x="404" y="20" fill="#1f6feb">外側（グローバル）</text>
+</g>
+<g stroke="#222" stroke-width="1.5">
+<rect x="8" y="30" width="128" height="44" rx="4" fill="#dafbe1"/>
+<rect x="8" y="86" width="128" height="44" rx="4" fill="#dafbe1"/>
+<rect x="186" y="46" width="116" height="66" rx="4" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<rect x="352" y="56" width="120" height="44" rx="4" fill="#ddf4ff"/>
+</g>
+<g stroke="#222" stroke-width="2" marker-end="url(#ah)">
+<line x1="136" y1="52" x2="184" y2="70"/>
+<line x1="136" y1="108" x2="184" y2="90"/>
+<line x1="302" y1="79" x2="350" y2="79"/>
+</g>
+<g font-size="15" fill="#222" text-anchor="middle">
+<text x="72" y="48" font-weight="bold">PC-A</text>
+<text x="72" y="67">192.168.0.10</text>
+<text x="72" y="104" font-weight="bold">PC-B</text>
+<text x="72" y="123">192.168.0.11</text>
+<text x="244" y="72" font-weight="bold" fill="#bc4c00">NAPT</text>
+<text x="244" y="96">203.0.113.1</text>
+<text x="412" y="84">Webサーバ</text>
+</g>
+<text x="240" y="152" font-size="16" font-weight="bold" fill="#bc4c00" text-anchor="middle">NAPTの変換表</text>
+<g stroke="#222" stroke-width="1.5">
+<rect x="36" y="162" width="204" height="30" fill="#dafbe1"/>
+<rect x="240" y="162" width="204" height="30" fill="#ddf4ff"/>
+<rect x="36" y="192" width="204" height="30" fill="#fff"/>
+<rect x="240" y="192" width="204" height="30" fill="#fff"/>
+<rect x="36" y="222" width="204" height="30" fill="#fff"/>
+<rect x="240" y="222" width="204" height="30" fill="#fff"/>
+</g>
+<g font-size="15" fill="#222" text-anchor="middle">
+<text x="138" y="182" font-weight="bold">内側 アドレス:ポート</text>
+<text x="342" y="182" font-weight="bold">外側 アドレス:ポート</text>
+<text x="138" y="212">192.168.0.10:50000</text>
+<text x="342" y="212">203.0.113.1:<tspan font-weight="bold" fill="#bc4c00">60001</tspan></text>
+<text x="138" y="242">192.168.0.11:50000</text>
+<text x="342" y="242">203.0.113.1:<tspan font-weight="bold" fill="#bc4c00">60002</tspan></text>
+<text x="240" y="276">戻りのパケットは表を逆に引いて内側へ届ける</text>
+</g>
+</svg>

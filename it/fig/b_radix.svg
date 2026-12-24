@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 255" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>2進数と16進数の各桁の重み</title>
+<g fill="#222">
+<text x="12" y="76" font-size="17" font-weight="bold">2進数</text>
+<text x="12" y="201" font-size="17" font-weight="bold">16進数</text>
+<text x="12" y="228" font-size="15">A＝10、C＝12</text>
+</g>
+<g fill="#f6f8fa" stroke="#222" stroke-width="2">
+<rect x="80" y="50" width="48" height="40"/>
+<rect x="128" y="50" width="48" height="40"/>
+<rect x="176" y="50" width="48" height="40"/>
+<rect x="224" y="50" width="48" height="40"/>
+<rect x="296" y="50" width="48" height="40"/>
+<rect x="176" y="175" width="48" height="40"/>
+<rect x="224" y="175" width="48" height="40"/>
+<rect x="296" y="175" width="48" height="40"/>
+</g>
+<g fill="#222" font-size="20" font-weight="bold" text-anchor="middle">
+<text x="104" y="78">1</text>
+<text x="152" y="78">1</text>
+<text x="200" y="78">0</text>
+<text x="248" y="78">1</text>
+<text x="284" y="84">.</text>
+<text x="320" y="78">1</text>
+<text x="200" y="203">2</text>
+<text x="248" y="203">A</text>
+<text x="284" y="209">.</text>
+<text x="320" y="203">C</text>
+</g>
+<g fill="#1f6feb" font-size="16" text-anchor="middle">
+<text x="104" y="40">2<tspan baseline-shift="super" font-size="12">3</tspan></text>
+<text x="152" y="40">2<tspan baseline-shift="super" font-size="12">2</tspan></text>
+<text x="200" y="40">2<tspan baseline-shift="super" font-size="12">1</tspan></text>
+<text x="248" y="40">2<tspan baseline-shift="super" font-size="12">0</tspan></text>
+<text x="320" y="40">2<tspan baseline-shift="super" font-size="12">−1</tspan></text>
+<text x="200" y="165">16<tspan baseline-shift="super" font-size="12">1</tspan></text>
+<text x="248" y="165">16<tspan baseline-shift="super" font-size="12">0</tspan></text>
+<text x="320" y="165">16<tspan baseline-shift="super" font-size="12">−1</tspan></text>
+</g>
+<g fill="#222" font-size="16" text-anchor="middle">
+<text x="104" y="114">8</text>
+<text x="152" y="114">4</text>
+<text x="200" y="114">0</text>
+<text x="248" y="114">1</text>
+<text x="320" y="114">0.5</text>
+<text x="128" y="114">＋</text>
+<text x="176" y="114">＋</text>
+<text x="224" y="114">＋</text>
+<text x="284" y="114">＋</text>
+<text x="200" y="239">32</text>
+<text x="248" y="239">10</text>
+<text x="320" y="239">0.75</text>
+<text x="224" y="239">＋</text>
+<text x="284" y="239">＋</text>
+</g>
+<g fill="#222" font-size="18" font-weight="bold">
+<text x="356" y="114">＝ 13.5</text>
+<text x="356" y="239">＝ 42.75</text>
+</g>
+<text x="356" y="40" font-size="16" fill="#1f6feb">← 桁の重み</text>
+</svg>

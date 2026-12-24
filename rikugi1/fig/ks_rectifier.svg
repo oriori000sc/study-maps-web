@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 225" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>倍電圧整流回路の各コンデンサの電圧</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<circle cx="45" cy="115" r="18" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M35.1,115 q5,-9.9 9.9,0 t9.9,0" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<line x1="45" y1="97" x2="45" y2="60" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="45" y1="133" x2="45" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="45" y1="60" x2="100" y2="60" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="60" x2="116" y2="60" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="124" y1="60" x2="140" y2="60" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="116" y1="47" x2="116" y2="73" fill="none" stroke="#222" stroke-width="2.5"/>
+<line x1="124" y1="47" x2="124" y2="73" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="120" y="38" font-size="17" text-anchor="middle" fill="#222">C<tspan baseline-shift="sub" font-size="12">1</tspan></text>
+<text x="131" y="46" font-size="15" fill="#cf222e">+</text>
+<text x="120" y="96" font-size="17" text-anchor="middle" fill="#cf222e" font-weight="bold">V<tspan baseline-shift="sub" font-size="12">m</tspan></text>
+<line x1="140" y1="60" x2="200" y2="60" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="200" y1="170" x2="200" y2="124" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="200" y1="106" x2="200" y2="60" fill="none" stroke="#222" stroke-width="2"/>
+<polygon points="210.8,124 189.2,124 200,106" fill="#222" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<line x1="210.8" y1="106" x2="189.2" y2="106" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="186" y="121" font-size="17" text-anchor="end" fill="#222">D<tspan baseline-shift="sub" font-size="12">1</tspan></text>
+<line x1="200" y1="60" x2="251" y2="60" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="269" y1="60" x2="320" y2="60" fill="none" stroke="#222" stroke-width="2"/>
+<polygon points="251,70.8 251,49.2 269,60" fill="#222" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<line x1="269" y1="70.8" x2="269" y2="49.2" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="260" y="40" font-size="17" text-anchor="middle" fill="#222">D<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+<line x1="320" y1="60" x2="320" y2="111" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="320" y1="119" x2="320" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="306" y1="111" x2="334" y2="111" fill="none" stroke="#222" stroke-width="2.5"/>
+<line x1="306" y1="119" x2="334" y2="119" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="336" y="108" font-size="17" fill="#222">C<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+<text x="336" y="134" font-size="17" fill="#cf222e" font-weight="bold">2V<tspan baseline-shift="sub" font-size="12">m</tspan></text>
+<text x="304" y="108" font-size="15" text-anchor="end" fill="#cf222e">+</text>
+<line x1="320" y1="60" x2="420" y2="60" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="320" y1="170" x2="420" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="424" cy="60" r="4" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="424" cy="170" r="4" fill="none" stroke="#222" stroke-width="2"/>
+<text x="424" y="121" font-size="16" text-anchor="middle" fill="#222">出力</text>
+<line x1="45" y1="170" x2="320" y2="170" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="200" cy="60" r="3.5" fill="#222"/>
+<circle cx="200" cy="170" r="3.5" fill="#222"/>
+<circle cx="320" cy="60" r="3.5" fill="#222"/>
+<circle cx="320" cy="170" r="3.5" fill="#222"/>
+<text x="20" y="202" font-size="16" fill="#222">交流（最大値 V<tspan baseline-shift="sub" font-size="12">m</tspan>）</text>
+</svg>

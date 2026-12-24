@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 222" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>半波長ダイポールと折返しダイポールの比較</title>
+<defs><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<line x1="30.0" y1="96.0" x2="114.0" y2="96.0" stroke="#222" stroke-width="2.5"/>
+<line x1="126.0" y1="96.0" x2="210.0" y2="96.0" stroke="#222" stroke-width="2.5"/>
+<circle cx="114.0" cy="96.0" r="3.5" fill="#222"/>
+<circle cx="126.0" cy="96.0" r="3.5" fill="#222"/>
+<line x1="50.0" y1="82.0" x2="90.0" y2="82.0" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)"/>
+<line x1="150.0" y1="82.0" x2="190.0" y2="82.0" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)"/>
+<text x="120.0" y="44.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">半波長ダイポール</text>
+<text x="120.0" y="160.0" font-size="15" text-anchor="middle" fill="#222">実効長 λ/π</text>
+<text x="120.0" y="186.0" font-size="15" text-anchor="middle" fill="#222">入力 約73Ω</text>
+<line x1="270.0" y1="84.0" x2="354.0" y2="84.0" stroke="#222" stroke-width="2.5"/>
+<line x1="366.0" y1="84.0" x2="450.0" y2="84.0" stroke="#222" stroke-width="2.5"/>
+<line x1="270.0" y1="112.0" x2="450.0" y2="112.0" stroke="#222" stroke-width="2.5"/>
+<path d="M270,84 A14,14 0 0 0 270,112" fill="none" stroke="#222" stroke-width="2.5"/>
+<path d="M450,84 A14,14 0 0 1 450,112" fill="none" stroke="#222" stroke-width="2.5"/>
+<circle cx="354.0" cy="84.0" r="3.5" fill="#222"/>
+<circle cx="366.0" cy="84.0" r="3.5" fill="#222"/>
+<line x1="290.0" y1="70.0" x2="330.0" y2="70.0" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)"/>
+<line x1="390.0" y1="70.0" x2="430.0" y2="70.0" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)"/>
+<line x1="290.0" y1="126.0" x2="330.0" y2="126.0" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)"/>
+<line x1="390.0" y1="126.0" x2="430.0" y2="126.0" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)"/>
+<text x="360.0" y="44.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">二線式折返しダイポール</text>
+<text x="360.0" y="160.0" font-size="15" text-anchor="middle" fill="#222">実効長 2λ/π（2倍）</text>
+<text x="360.0" y="186.0" font-size="15" text-anchor="middle" fill="#222">入力 約292Ω（4倍）</text>
+<text x="240.0" y="214.0" font-size="15" text-anchor="middle" fill="#cf222e">矢印：電流（2本の素子で同じ向き）</text>
+<line x1="240.0" y1="30.0" x2="240.0" y2="196.0" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="2 4"/>
+</svg>

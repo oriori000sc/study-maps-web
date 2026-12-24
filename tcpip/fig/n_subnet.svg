@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 254" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>192.168.10.77/27 のネットワークアドレスをマスクとの論理積で求める</title>
+<g font-size="15" font-weight="bold" text-anchor="middle">
+<text x="224" y="26" fill="#1f6feb">ネットワーク部 27</text>
+<text x="358" y="26" fill="#bc4c00">ホスト部 5</text>
+</g>
+<g fill="none" stroke-width="2">
+<path d="M140,40 V34 H306 V40" stroke="#1f6feb"/>
+<path d="M318,40 V34 H400 V40" stroke="#bc4c00"/>
+</g>
+<line x1="312" y1="44" x2="312" y2="204" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<g font-size="15" fill="#222">
+<text x="8" y="70">アドレス</text>
+<text x="8" y="104">マスク /27</text>
+<text x="8" y="150" fill="#1f6feb" font-weight="bold">ネットワーク</text>
+<text x="8" y="194" fill="#bc4c00" font-weight="bold">ブロードキャスト</text>
+</g>
+<line x1="60" y1="120" x2="460" y2="120" stroke="#222" stroke-width="2"/>
+<text x="8" y="126" font-size="15" font-weight="bold" fill="#222">AND</text>
+<g font-family="'Menlo','Consolas','DejaVu Sans Mono',monospace" font-size="18" fill="#222">
+<g text-anchor="end">
+<text x="262" y="70">192.168.10.</text>
+<text x="262" y="104">255.255.255.</text>
+<text x="262" y="150" fill="#1f6feb">192.168.10.</text>
+<text x="262" y="194" fill="#bc4c00">192.168.10.</text>
+</g>
+<g letter-spacing="5">
+<text x="266" y="70">010</text>
+<text x="320" y="70">01101</text>
+<text x="266" y="104">111</text>
+<text x="320" y="104">00000</text>
+<text x="266" y="150" fill="#1f6feb" font-weight="bold">010</text>
+<text x="320" y="150" fill="#1f6feb" font-weight="bold">00000</text>
+<text x="266" y="194" fill="#bc4c00" font-weight="bold">010</text>
+<text x="320" y="194" fill="#bc4c00" font-weight="bold">11111</text>
+</g>
+</g>
+<g font-size="15" fill="#222">
+<text x="412" y="70">（77）</text>
+<text x="412" y="104">（224）</text>
+<text x="412" y="150" fill="#1f6feb" font-weight="bold">（64）</text>
+<text x="412" y="194" fill="#bc4c00" font-weight="bold">（95）</text>
+</g>
+<text x="240" y="238" font-size="15" fill="#222" text-anchor="middle">ホストに使えるのは .65〜.94 の 2<tspan baseline-shift="super" font-size="12">5</tspan>−2＝30個</text>
+</svg>

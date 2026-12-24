@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 292" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>電波の型式の3文字の意味（例 J3E）</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<text x="98" y="18" font-size="15" text-anchor="middle" fill="#222">1文字目</text>
+<rect x="78" y="26" width="40" height="40" rx="4" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="98" y="53" font-size="20" text-anchor="middle" fill="#1f6feb" font-weight="bold">J</text>
+<text x="98" y="90" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">変調の型式</text>
+<line x1="10" y1="100" x2="186" y2="100" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="16" y="122" font-size="15" fill="#222">A 両側波帯</text>
+<text x="16" y="144" font-size="15" fill="#222">H 単側波帯・全搬送波</text>
+<text x="16" y="166" font-size="15" fill="#222">R 単側波帯・低減搬送波</text>
+<rect x="10" y="172" width="176" height="21" fill="#ddf4ff" stroke="none" stroke-width="0"/>
+<text x="16" y="188" font-size="15" fill="#1f6feb" font-weight="bold">J 単側波帯・抑圧搬送波</text>
+<text x="16" y="210" font-size="15" fill="#222">F 周波数変調</text>
+<text x="16" y="232" font-size="15" fill="#222">G 位相変調</text>
+<text x="16" y="254" font-size="15" fill="#222">D 振幅変調と角度変調</text>
+<text x="16" y="276" font-size="15" fill="#222">N 無変調</text>
+<text x="260.5" y="18" font-size="15" text-anchor="middle" fill="#222">2文字目</text>
+<rect x="240.5" y="26" width="40" height="40" rx="4" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="260.5" y="53" font-size="20" text-anchor="middle" fill="#1f6feb" font-weight="bold">3</text>
+<text x="260.5" y="90" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">信号の性質</text>
+<line x1="194" y1="100" x2="327" y2="100" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="200" y="122" font-size="15" fill="#222">0 変調信号なし</text>
+<text x="200" y="144" font-size="15" fill="#222">1 デジタル単一</text>
+<rect x="194" y="150" width="133" height="21" fill="#ddf4ff" stroke="none" stroke-width="0"/>
+<text x="200" y="166" font-size="15" fill="#1f6feb" font-weight="bold">3 アナログ単一</text>
+<text x="200" y="188" font-size="15" fill="#222">7 デジタル複数</text>
+<text x="200" y="210" font-size="15" fill="#222">8 アナログ複数</text>
+<text x="200" y="232" font-size="15" fill="#222">9 両者の複合</text>
+<text x="402.5" y="18" font-size="15" text-anchor="middle" fill="#222">3文字目</text>
+<rect x="382.5" y="26" width="40" height="40" rx="4" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="402.5" y="53" font-size="20" text-anchor="middle" fill="#1f6feb" font-weight="bold">E</text>
+<text x="402.5" y="90" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">伝送情報</text>
+<line x1="335" y1="100" x2="470" y2="100" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="341" y="122" font-size="15" fill="#222">N 無情報</text>
+<text x="341" y="144" font-size="15" fill="#222">A 電信（聴覚）</text>
+<text x="341" y="166" font-size="15" fill="#222">B 電信（自動）</text>
+<text x="341" y="188" font-size="15" fill="#222">C ファクシミリ</text>
+<text x="341" y="210" font-size="15" fill="#222">D データ伝送</text>
+<rect x="335" y="216" width="135" height="21" fill="#ddf4ff" stroke="none" stroke-width="0"/>
+<text x="341" y="232" font-size="15" fill="#1f6feb" font-weight="bold">E 電話</text>
+<text x="341" y="254" font-size="15" fill="#222">F テレビジョン</text>
+<text x="341" y="276" font-size="15" fill="#222">W 組合せ</text>
+</svg>

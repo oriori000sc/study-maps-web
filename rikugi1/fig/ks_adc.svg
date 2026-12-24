@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>二重積分形A-D変換の積分器出力</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<line x1="50" y1="50" x2="50" y2="212" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="44" y1="60" x2="470" y2="60" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<text x="470" y="52" font-size="17" text-anchor="end" fill="#222">t</text>
+<text x="42" y="56" font-size="15" text-anchor="end" fill="#222">0</text>
+<polyline points="50,60 210,210 410,60" fill="none" stroke="#bc4c00" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="50,60 210,180 370,60" fill="none" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="50" y1="180" x2="210" y2="180" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="44" y="185" font-size="16" text-anchor="end" fill="#222">V<tspan baseline-shift="sub" font-size="12">ox</tspan></text>
+<line x1="210" y1="34" x2="210" y2="60" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="370" y1="34" x2="370" y2="60" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="50" y1="40" x2="210" y2="40" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<line x1="210" y1="40" x2="370" y2="40" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="130" y="30" font-size="16" text-anchor="middle" fill="#222">N<tspan baseline-shift="sub" font-size="12">o</tspan>/f<tspan baseline-shift="sub" font-size="12">c</tspan>（一定）</text>
+<text x="290" y="30" font-size="16" text-anchor="middle" fill="#222">N<tspan baseline-shift="sub" font-size="12">x</tspan>/f<tspan baseline-shift="sub" font-size="12">c</tspan></text>
+<text x="60" y="166" font-size="16" fill="#1f6feb">V<tspan baseline-shift="sub" font-size="12">x</tspan>を積分</text>
+<text x="318" y="150" font-size="16" fill="#1f6feb">V<tspan baseline-shift="sub" font-size="12">s</tspan>で戻す</text>
+<text x="470" y="206" font-size="16" text-anchor="end" fill="#bc4c00" font-weight="bold">V<tspan baseline-shift="sub" font-size="12">x</tspan>大→N<tspan baseline-shift="sub" font-size="12">x</tspan>大</text>
+<text x="60" y="230" font-size="17" fill="#222" font-weight="bold">V<tspan baseline-shift="sub" font-size="12">x</tspan>＝(N<tspan baseline-shift="sub" font-size="12">x</tspan>/N<tspan baseline-shift="sub" font-size="12">o</tspan>)V<tspan baseline-shift="sub" font-size="12">s</tspan></text>
+</svg>

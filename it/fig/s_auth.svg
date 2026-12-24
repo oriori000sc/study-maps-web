@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>認証の3要素と2要素認証</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+</defs>
+<g stroke-width="2">
+<rect x="8" y="8" width="144" height="96" rx="6" fill="#ddf4ff" stroke="#1f6feb"/>
+<rect x="168" y="8" width="144" height="96" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+<rect x="328" y="8" width="144" height="96" rx="6" fill="#fff1e5" stroke="#bc4c00"/>
+</g>
+<g font-size="18" font-weight="bold" text-anchor="middle">
+<text x="80" y="36" fill="#1f6feb">知識</text>
+<text x="240" y="36" fill="#1a7f37">所持</text>
+<text x="400" y="36" fill="#bc4c00">生体</text>
+</g>
+<g fill="#222" font-size="15" text-anchor="middle">
+<text x="80" y="66">パスワード</text>
+<text x="80" y="90">秘密の質問</text>
+<text x="240" y="66">ICカード</text>
+<text x="240" y="90">スマホ</text>
+<text x="400" y="66">指紋・静脈</text>
+<text x="400" y="90">顔</text>
+</g>
+<g stroke="#222" stroke-width="2">
+<line x1="190" y1="146" x2="210" y2="146" marker-end="url(#ah)"/>
+<line x1="300" y1="146" x2="320" y2="146" marker-end="url(#ah)"/>
+<line x1="190" y1="194" x2="210" y2="194" marker-end="url(#ah)"/>
+<line x1="300" y1="194" x2="320" y2="194" marker-end="url(#ah)"/>
+</g>
+<g fill="#222" font-size="16">
+<text x="8" y="152">パスワード＋秘密の質問</text>
+<text x="216" y="152"><tspan fill="#1f6feb">知識</tspan>＋<tspan fill="#1f6feb">知識</tspan></text>
+<text x="8" y="200">パスワード＋静脈</text>
+<text x="216" y="200"><tspan fill="#1f6feb">知識</tspan>＋<tspan fill="#bc4c00">生体</tspan></text>
+</g>
+<g font-size="16" font-weight="bold">
+<text x="328" y="152" fill="#cf222e">× 2要素にならない</text>
+<text x="328" y="200" fill="#1a7f37">○ 2要素認証</text>
+</g>
+</svg>

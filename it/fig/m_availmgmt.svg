@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 248" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>FTAのANDゲートとORゲートの発生確率</title>
+<line x1="240" y1="10" x2="240" y2="240" stroke="#222" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g stroke="#222" stroke-width="2">
+<!-- AND -->
+<line x1="120" y1="46" x2="120" y2="66"/>
+<line x1="110" y1="114" x2="80" y2="150"/>
+<line x1="130" y1="114" x2="160" y2="150"/>
+<path d="M94,114 L94,92 A26,26 0 0 1 146,92 L146,114 Z" fill="#ddf4ff"/>
+<!-- OR -->
+<line x1="360" y1="46" x2="360" y2="66"/>
+<line x1="352" y1="108" x2="320" y2="150"/>
+<line x1="368" y1="108" x2="400" y2="150"/>
+<path d="M336,114 Q360,100 384,114 Q384,84 360,66 Q336,84 336,114 Z" fill="#fff1e5"/>
+<!-- 箱 -->
+<rect x="70" y="14" width="100" height="32" rx="3" fill="#ffebe9"/>
+<rect x="310" y="14" width="100" height="32" rx="3" fill="#ffebe9"/>
+<rect x="44" y="150" width="72" height="32" rx="3" fill="#ffffff"/>
+<rect x="124" y="150" width="72" height="32" rx="3" fill="#ffffff"/>
+<rect x="284" y="150" width="72" height="32" rx="3" fill="#ffffff"/>
+<rect x="364" y="150" width="72" height="32" rx="3" fill="#ffffff"/>
+</g>
+<g fill="#222" font-size="16" text-anchor="middle">
+<text x="120" y="36">頂上事象</text>
+<text x="360" y="36">頂上事象</text>
+<text x="120" y="107" font-size="15" font-weight="bold">AND</text>
+<text x="360" y="104" font-size="15" font-weight="bold">OR</text>
+<text x="80" y="172">A 0.2</text>
+<text x="160" y="172">B 0.3</text>
+<text x="320" y="172">A 0.2</text>
+<text x="400" y="172">B 0.3</text>
+</g>
+<g fill="#1f6feb" font-size="16" font-weight="bold" text-anchor="middle">
+<text x="120" y="210">0.2×0.3＝0.06</text>
+<text x="360" y="210">1−0.8×0.7＝0.44</text>
+</g>
+<g fill="#222" font-size="15" text-anchor="middle">
+<text x="120" y="236">両方起きると発生</text>
+<text x="360" y="236">どちらかで発生</text>
+</g>
+</svg>

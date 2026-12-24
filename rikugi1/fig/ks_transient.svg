@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 232" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>RL直列回路の電流の立ち上がりと時定数</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<line x1="45" y1="55" x2="45" y2="117.5" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="45" y1="127.5" x2="45" y2="190" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="32" y1="117.5" x2="58" y2="117.5" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="38" y="125.5" width="14" height="4" fill="#222" stroke="none" stroke-width="0"/>
+<text x="23" y="128" font-size="17" text-anchor="middle" fill="#222">V</text>
+<line x1="45" y1="55" x2="70" y2="55" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="70" cy="55" r="3" fill="#222"/>
+<line x1="70" y1="55" x2="96" y2="41" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="98" cy="55" r="3" fill="#222"/>
+<text x="84" y="35" font-size="16" text-anchor="middle" fill="#222">S</text>
+<line x1="98" y1="55" x2="105" y2="55" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="105" y1="55" x2="116" y2="55" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="154" y1="55" x2="165" y2="55" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="116" y="47.5" width="38" height="15" fill="none" stroke="#222" stroke-width="2" transform="rotate(0 135 55)"/>
+<text x="135" y="39" font-size="17" text-anchor="middle" fill="#222">R</text>
+<line x1="165" y1="55" x2="165" y2="90.5" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M165,90.5 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16 a8,8 0 0 1 0,16" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<line x1="165" y1="154.5" x2="165" y2="190" fill="none" stroke="#222" stroke-width="2"/>
+<text x="179" y="128" font-size="17" fill="#222">L</text>
+<line x1="165" y1="190" x2="45" y2="190" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="235" y1="201" x2="235" y2="28" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="229" y1="195" x2="470" y2="195" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<text x="245" y="36" font-size="17" fill="#222">i</text>
+<text x="470" y="185" font-size="17" text-anchor="end" fill="#222">t</text>
+<line x1="235" y1="65" x2="465" y2="65" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="229" y="70" font-size="16" text-anchor="end" fill="#222">V/R</text>
+<line x1="235" y1="195" x2="303" y2="65" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="303" y1="65" x2="303" y2="195" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="235" y1="112.8" x2="303" y2="112.8" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="235,195 238.4,188.7 241.8,182.6 245.2,176.9 248.6,171.4 252,166.2 255.4,161.3 258.8,156.6 262.2,152.1 265.6,147.9 269,143.8 272.4,140 275.8,136.3 279.2,132.9 282.6,129.6 286,126.4 289.4,123.4 292.8,120.6 296.2,117.9 299.6,115.3 303,112.8 306.4,110.5 309.8,108.3 313.2,106.2 316.6,104.2 320,102.2 323.4,100.4 326.8,98.7 330.2,97.1 333.6,95.5 337,94 340.4,92.6 343.8,91.2 347.2,90 350.6,88.7 354,87.6 357.4,86.5 360.8,85.4 364.2,84.4 367.6,83.5 371,82.6 374.4,81.7 377.8,80.9 381.2,80.1 384.6,79.4 388,78.7 391.4,78 394.8,77.4 398.2,76.8 401.6,76.2 405,75.7 408.4,75.2 411.8,74.7 415.2,74.2 418.6,73.7 422,73.3 425.4,72.9 428.8,72.5 432.2,72.2 435.6,71.8 439,71.5 442.4,71.2 445.8,70.9 449.2,70.6 452.6,70.3 456,70 459.4,69.8 462.8,69.6 466.2,69.3" fill="none" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="303" cy="112.8" r="4" fill="#1f6feb"/>
+<text x="313" y="138.8" font-size="16" fill="#1f6feb" font-weight="bold">約63%</text>
+<text x="303" y="217" font-size="17" text-anchor="middle" fill="#222">τ＝L/R</text>
+</svg>

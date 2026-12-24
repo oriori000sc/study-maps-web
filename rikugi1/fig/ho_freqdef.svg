@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 296" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>指定周波数帯の幅＝占有周波数帯幅の許容値＋2×許容偏差</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<text x="240" y="36" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">割当周波数</text>
+<line x1="240" y1="44" x2="240" y2="178" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="120" y="82" width="180" height="24" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="210" y="100" font-size="17" text-anchor="middle" fill="#1f6feb" font-weight="bold">B</text>
+<line x1="240" y1="72" x2="212" y2="72" fill="none" stroke="#1f6feb" stroke-width="2" marker-end="url(#ahb)"/>
+<text x="226" y="66" font-size="16" text-anchor="middle" fill="#1f6feb">Δ</text>
+<text x="112" y="100" font-size="15" text-anchor="end" fill="#1f6feb">下にずれたとき</text>
+<rect x="180" y="140" width="180" height="24" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="270" y="158" font-size="17" text-anchor="middle" fill="#bc4c00" font-weight="bold">B</text>
+<line x1="240" y1="130" x2="268" y2="130" fill="none" stroke="#bc4c00" stroke-width="2" marker-end="url(#aho)"/>
+<text x="254" y="125" font-size="16" text-anchor="middle" fill="#bc4c00">Δ</text>
+<text x="368" y="158" font-size="15" fill="#bc4c00">上にずれたとき</text>
+<line x1="120" y1="106" x2="120" y2="190" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="360" y1="164" x2="360" y2="190" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="120" y="190" width="240" height="26" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="240" y="209" font-size="16" text-anchor="middle" fill="#1a7f37" font-weight="bold">指定周波数帯</text>
+<line x1="120" y1="232" x2="360" y2="232" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="240" y="254" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">幅＝B＋2Δ</text>
+<text x="240" y="286" font-size="15" text-anchor="middle" fill="#222">B：占有周波数帯幅の許容値　Δ：周波数の許容偏差</text>
+</svg>

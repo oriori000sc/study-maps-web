@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>ファイアウォール、DMZ、SSLアクセラレータとWAFの配置</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+</defs>
+<!-- 暗号化の区間 -->
+<path d="M61,42 L61,32 L243,32 L243,42" fill="none" stroke="#cf222e" stroke-width="2"/>
+<path d="M247,42 L247,32 L429,32 L429,42" fill="none" stroke="#1a7f37" stroke-width="2"/>
+<text x="154" y="24" fill="#cf222e" font-size="15" text-anchor="middle" font-weight="bold">暗号化されたまま</text>
+<text x="340" y="24" fill="#1a7f37" font-size="15" text-anchor="middle" font-weight="bold">復号後（中身を見られる）</text>
+<!-- DMZ -->
+<rect x="178" y="48" width="298" height="84" rx="6" fill="#f6f8fa" stroke="#222" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="186" y="126" fill="#222" font-size="15" font-weight="bold">DMZ</text>
+<g stroke="#222" stroke-width="2">
+<rect x="2" y="62" width="118" height="44" rx="20" fill="#ffffff"/>
+<rect x="130" y="62" width="42" height="44" rx="4" fill="#fff1e5"/>
+<rect x="184" y="62" width="122" height="44" rx="4" fill="#ffffff"/>
+<rect x="322" y="62" width="50" height="44" rx="4" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2.5"/>
+<rect x="388" y="62" width="82" height="44" rx="4" fill="#ffffff"/>
+<line x1="120" y1="84" x2="129" y2="84" marker-end="url(#ah)"/>
+<line x1="172" y1="84" x2="183" y2="84" marker-end="url(#ah)"/>
+<line x1="306" y1="84" x2="321" y2="84" marker-end="url(#ah)"/>
+<line x1="372" y1="84" x2="387" y2="84" marker-end="url(#ah)"/>
+<line x1="151" y1="106" x2="151" y2="160"/>
+<rect x="81" y="160" width="140" height="34" rx="4" fill="#dafbe1"/>
+</g>
+<g fill="#222" font-size="15" text-anchor="middle">
+<text x="61" y="89" font-size="15">インターネット</text>
+<text x="151" y="90" font-size="16" font-weight="bold">FW</text>
+<text x="245" y="80">SSL</text>
+<text x="245" y="99">アクセラレータ</text>
+<text x="347" y="90" font-size="16" font-weight="bold" fill="#1f6feb">WAF</text>
+<text x="429" y="80">Web</text>
+<text x="429" y="99">サーバ</text>
+<text x="151" y="182">内部ネットワーク</text>
+</g>
+<g fill="#222" font-size="15">
+<text x="240" y="172">FW：IPアドレスとポートで判断</text>
+<text x="240" y="196">WAF：通信の中身を検査</text>
+</g>
+</svg>

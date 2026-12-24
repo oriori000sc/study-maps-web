@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 206" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>クワドラチャ検波器の構成</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="10.0" y="64.0" font-size="16" fill="#222">FM波 e<tspan dy="5" font-size="12">1</tspan></text>
+<line x1="10.0" y1="76.0" x2="260.0" y2="76.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<circle cx="92.0" cy="76.0" r="3.5" fill="#222"/>
+<polyline points="92.0,76.0 92.0,150.0 128.0,150.0" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="128.0" y="128.0" width="92.0" height="44.0" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/><text x="174.0" y="155.8" font-size="16" text-anchor="middle" fill="#222">移相器</text>
+<polyline points="220.0,150.0 280.0,150.0 280.0,96.0" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ah)" stroke-linejoin="round"/>
+<text x="288.0" y="128.0" font-size="16" fill="#222">e<tspan dy="5" font-size="12">2</tspan></text>
+<text x="174.0" y="194.0" font-size="15" text-anchor="middle" fill="#222">f<tspan dy="5" font-size="12">c</tspan><tspan dy="-5"> で π/2 ずらす</tspan></text>
+<circle cx="280.0" cy="76.0" r="18.0" fill="#f6f8fa" stroke="#222" stroke-width="1.8"/>
+<text x="280.0" y="83.0" font-size="20" text-anchor="middle" fill="#222">×</text>
+<text x="280.0" y="48.0" font-size="15" text-anchor="middle" fill="#222">乗算器</text>
+<line x1="298.0" y1="76.0" x2="326.0" y2="76.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="326.0" y="56.0" width="58.0" height="40.0" fill="#dafbe1" stroke="#222" stroke-width="1.5"/><text x="355.0" y="81.8" font-size="16" text-anchor="middle" fill="#222">LPF</text>
+<line x1="384.0" y1="76.0" x2="468.0" y2="76.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="426.0" y="64.0" font-size="15" text-anchor="middle" fill="#222">復調出力</text>
+</svg>

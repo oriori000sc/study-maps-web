@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>損益分岐点図</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+</defs>
+<!-- 利益と損失の領域 -->
+<polygon points="230,140 400,30 400,85" fill="#dafbe1"/>
+<polygon points="60,250 60,195 230,140" fill="#ffebe9"/>
+<!-- 軸 -->
+<g stroke="#222" stroke-width="2">
+<line x1="60" y1="250" x2="454" y2="250" marker-end="url(#ah)"/>
+<line x1="60" y1="250" x2="60" y2="12" marker-end="url(#ah)"/>
+</g>
+<line x1="230" y1="140" x2="230" y2="250" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4"/>
+<!-- 線 -->
+<g stroke-width="2.5">
+<line x1="60" y1="250" x2="400" y2="30" stroke="#1f6feb"/>
+<line x1="60" y1="195" x2="400" y2="195" stroke="#222"/>
+<line x1="60" y1="195" x2="400" y2="85" stroke="#cf222e"/>
+</g>
+<circle cx="230" cy="140" r="5" fill="#222"/>
+<g font-size="15" font-weight="bold">
+<text x="406" y="36" fill="#1f6feb">売上高線</text>
+<text x="406" y="91" fill="#cf222e">総費用線</text>
+</g>
+<g fill="#222" font-size="15" text-anchor="middle">
+<text x="68" y="22" text-anchor="start">金額</text>
+<text x="454" y="272" text-anchor="end">売上高</text>
+<text x="230" y="272">損益分岐点売上高</text>
+<text x="330" y="164">変動費</text>
+<text x="330" y="228">固定費</text>
+<text x="94" y="215" fill="#cf222e" font-weight="bold">損失</text>
+<text x="372" y="77" fill="#1a7f37" font-weight="bold">利益</text>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 272" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>パイプラインで命令の段階を重ねる</title>
+<text x="12" y="38" font-size="15" fill="#222">時間 →</text>
+<text x="124" y="38" font-size="15" text-anchor="middle" fill="#222">1</text>
+<text x="188" y="38" font-size="15" text-anchor="middle" fill="#222">2</text>
+<text x="252" y="38" font-size="15" text-anchor="middle" fill="#222">3</text>
+<text x="316" y="38" font-size="15" text-anchor="middle" fill="#222">4</text>
+<text x="380" y="38" font-size="15" text-anchor="middle" fill="#222">5</text>
+<text x="444" y="38" font-size="15" text-anchor="middle" fill="#222">6</text>
+<text x="12" y="73" font-size="16" fill="#222">命令1</text>
+<line x1="92" y1="67" x2="476" y2="67" stroke="#222" stroke-width="1.5" stroke-dasharray="2 5"/>
+<rect x="94" y="50" width="60" height="34" rx="4" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="124" y="73" font-size="15" text-anchor="middle" fill="#222">取出し</text>
+<rect x="158" y="50" width="60" height="34" rx="4" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="188" y="73" font-size="15" text-anchor="middle" fill="#222">解読</text>
+<rect x="222" y="50" width="60" height="34" rx="4" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="252" y="73" font-size="15" text-anchor="middle" fill="#222">実行</text>
+<text x="12" y="115" font-size="16" fill="#222">命令2</text>
+<line x1="92" y1="109" x2="476" y2="109" stroke="#222" stroke-width="1.5" stroke-dasharray="2 5"/>
+<rect x="158" y="92" width="60" height="34" rx="4" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="188" y="115" font-size="15" text-anchor="middle" fill="#222">取出し</text>
+<rect x="222" y="92" width="60" height="34" rx="4" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="252" y="115" font-size="15" text-anchor="middle" fill="#222">解読</text>
+<rect x="286" y="92" width="60" height="34" rx="4" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="316" y="115" font-size="15" text-anchor="middle" fill="#222">実行</text>
+<text x="12" y="157" font-size="16" fill="#222">命令3</text>
+<line x1="92" y1="151" x2="476" y2="151" stroke="#222" stroke-width="1.5" stroke-dasharray="2 5"/>
+<rect x="222" y="134" width="60" height="34" rx="4" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="252" y="157" font-size="15" text-anchor="middle" fill="#222">取出し</text>
+<rect x="286" y="134" width="60" height="34" rx="4" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="316" y="157" font-size="15" text-anchor="middle" fill="#222">解読</text>
+<rect x="350" y="134" width="60" height="34" rx="4" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="380" y="157" font-size="15" text-anchor="middle" fill="#222">実行</text>
+<text x="12" y="199" font-size="16" fill="#222">命令4</text>
+<line x1="92" y1="193" x2="476" y2="193" stroke="#222" stroke-width="1.5" stroke-dasharray="2 5"/>
+<rect x="286" y="176" width="60" height="34" rx="4" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="316" y="199" font-size="15" text-anchor="middle" fill="#222">取出し</text>
+<rect x="350" y="176" width="60" height="34" rx="4" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="380" y="199" font-size="15" text-anchor="middle" fill="#222">解読</text>
+<rect x="414" y="176" width="60" height="34" rx="4" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="444" y="199" font-size="15" text-anchor="middle" fill="#222">実行</text>
+<rect x="218" y="44" width="68" height="172" rx="6" fill="none" stroke="#cf222e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="252" y="238" font-size="15" text-anchor="middle" fill="#cf222e">同時に3段階が進む</text>
+<text x="240" y="262" font-size="16" text-anchor="middle" fill="#222">4命令が <tspan font-weight="bold">6</tspan> サイクルで終わる（重ねないと 12）</text>
+</svg>

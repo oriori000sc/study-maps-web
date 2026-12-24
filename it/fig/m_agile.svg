@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 244" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>スクラムのスプリントで行うイベントの流れ</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+</defs>
+<g stroke="#222" stroke-width="2">
+<rect x="6" y="16" width="106" height="74" rx="4" fill="#fff1e5"/>
+<rect x="142" y="16" width="150" height="50" rx="6" fill="#ddf4ff"/>
+<rect x="322" y="16" width="150" height="50" rx="6" fill="#ddf4ff"/>
+<rect x="322" y="150" width="150" height="50" rx="6" fill="#ddf4ff"/>
+<rect x="142" y="150" width="150" height="50" rx="6" fill="#ddf4ff"/>
+<line x1="112" y1="41" x2="140" y2="41" marker-end="url(#ah)"/>
+<line x1="292" y1="41" x2="320" y2="41" marker-end="url(#ah)"/>
+<line x1="397" y1="66" x2="397" y2="148" marker-end="url(#ah)"/>
+<line x1="322" y1="175" x2="294" y2="175" marker-end="url(#ah)"/>
+<line x1="217" y1="150" x2="217" y2="68" marker-end="url(#ah)"/>
+<polyline points="397,200 397,234 59,234 59,92" fill="none" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+</g>
+<g fill="#222" font-size="16" text-anchor="middle">
+<text x="59" y="38">プロダクト</text>
+<text x="59" y="59">バックログ</text>
+<text x="59" y="81" font-size="15" fill="#bc4c00">並び順はPO</text>
+<text x="217" y="37">スプリント</text>
+<text x="217" y="58">プランニング</text>
+<text x="397" y="37" font-size="15">デイリースクラム</text>
+<text x="397" y="58" font-size="15">（毎日）</text>
+<text x="397" y="171">スプリント</text>
+<text x="397" y="192">レビュー</text>
+<text x="217" y="171">スプリント</text>
+<text x="217" y="192" font-size="15">レトロスペクティブ</text>
+<text x="307" y="102" font-size="17" font-weight="bold">スプリント</text>
+<text x="307" y="124" font-size="15">一定の期間で繰り返す</text>
+<text x="228" y="226" font-size="15">バックログを調整</text>
+</g>
+</svg>

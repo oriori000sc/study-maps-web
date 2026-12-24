@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>ダイオードの電圧電流特性と折れ線近似</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<line x1="30" y1="170" x2="468" y2="170" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="230" y1="272" x2="230" y2="22" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<text x="240" y="32" font-size="17" fill="#222">I<tspan baseline-shift="sub" font-size="12">D</tspan></text>
+<text x="466" y="154" font-size="17" text-anchor="end" fill="#222">V<tspan baseline-shift="sub" font-size="12">D</tspan></text>
+<path d="M230,170 C285,170 300,166 316,132 L351,60" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<path d="M230,170 L102,171 Q92,172 90,188 L88,268" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="230,170 300,170 370,40" fill="none" stroke="#1f6feb" stroke-width="2.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<line x1="300" y1="164" x2="300" y2="176" fill="none" stroke="#222" stroke-width="2"/>
+<text x="300" y="192" font-size="17" text-anchor="middle" fill="#1f6feb">V<tspan baseline-shift="sub" font-size="12">0</tspan></text>
+<text x="326" y="96" font-size="16" text-anchor="end" fill="#1f6feb">傾き 1/r<tspan baseline-shift="sub" font-size="12">d</tspan></text>
+<text x="400" y="124" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">順方向</text>
+<text x="150" y="140" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">逆方向</text>
+<line x1="90" y1="164" x2="90" y2="176" fill="none" stroke="#222" stroke-width="2"/>
+<text x="90" y="158" font-size="17" text-anchor="middle" fill="#cf222e">−V<tspan baseline-shift="sub" font-size="12">Z</tspan></text>
+<text x="100" y="238" font-size="16" fill="#cf222e">ツェナー降伏</text>
+<text x="468" y="218" font-size="17" text-anchor="end" fill="#222">V<tspan baseline-shift="sub" font-size="12">D</tspan>＝V<tspan baseline-shift="sub" font-size="12">0</tspan>＋r<tspan baseline-shift="sub" font-size="12">d</tspan>I<tspan baseline-shift="sub" font-size="12">D</tspan></text>
+<text x="468" y="244" font-size="15" text-anchor="end" fill="#1f6feb">点線：折れ線近似</text>
+</svg>

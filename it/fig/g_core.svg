@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>PPMの4つの分類と資金の流れ</title>
+<defs>
+<marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#1a7f37"/></marker>
+</defs>
+<g stroke="#222" stroke-width="2">
+<rect x="96" y="16" width="180" height="115" fill="#ddf4ff"/>
+<rect x="276" y="16" width="180" height="115" fill="#fff1e5"/>
+<rect x="96" y="131" width="180" height="115" fill="#dafbe1"/>
+<rect x="276" y="131" width="180" height="115" fill="#f6f8fa"/>
+</g>
+<g fill="#222" font-size="18" font-weight="bold" text-anchor="middle">
+<text x="186" y="86">花形</text>
+<text x="366" y="86">問題児</text>
+<text x="186" y="201">金のなる木</text>
+<text x="366" y="201">負け犬</text>
+</g>
+<g stroke="#1a7f37" stroke-width="2.5">
+<line x1="186" y1="180" x2="186" y2="96" marker-end="url(#ahg)"/>
+<line x1="232" y1="180" x2="330" y2="98" marker-end="url(#ahg)"/>
+</g>
+<text x="194" y="146" fill="#1a7f37" font-size="16" font-weight="bold">資金</text>
+<g fill="#222" font-size="16">
+<text x="46" y="126" text-anchor="middle">市場</text>
+<text x="46" y="146" text-anchor="middle">成長率</text>
+<text x="88" y="36" text-anchor="end">高</text>
+<text x="88" y="244" text-anchor="end">低</text>
+<text x="100" y="266">高</text>
+<text x="452" y="266" text-anchor="end">低</text>
+<text x="276" y="268" text-anchor="middle">相対的市場シェア</text>
+</g>
+</svg>

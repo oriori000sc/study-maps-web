@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 238" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>マーケティングの4Pと4Cの対応</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+<marker id="ahs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#222"/></marker>
+</defs>
+<g font-size="17" font-weight="bold" text-anchor="middle">
+<text x="108" y="22" fill="#bc4c00">4P（売手側）</text>
+<text x="372" y="22" fill="#1f6feb">4C（買手側）</text>
+</g>
+<rect x="12" y="34" width="192" height="44" rx="5" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<rect x="276" y="34" width="192" height="44" rx="5" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="108" y="53" fill="#222" font-size="16" font-weight="bold" text-anchor="middle">製品</text>
+<text x="108" y="72" fill="#222" font-size="15" text-anchor="middle">Product</text>
+<text x="372" y="53" fill="#222" font-size="16" font-weight="bold" text-anchor="middle">顧客価値</text>
+<text x="372" y="72" fill="#222" font-size="15" text-anchor="middle">Customer Value</text>
+<line x1="207" y1="56" x2="273" y2="56" stroke="#222" stroke-width="2" marker-start="url(#ahs)" marker-end="url(#ah)"/>
+<rect x="12" y="84" width="192" height="44" rx="5" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<rect x="276" y="84" width="192" height="44" rx="5" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="108" y="103" fill="#222" font-size="16" font-weight="bold" text-anchor="middle">価格</text>
+<text x="108" y="122" fill="#222" font-size="15" text-anchor="middle">Price</text>
+<text x="372" y="103" fill="#222" font-size="16" font-weight="bold" text-anchor="middle">顧客コスト</text>
+<text x="372" y="122" fill="#222" font-size="15" text-anchor="middle">Cost</text>
+<line x1="207" y1="106" x2="273" y2="106" stroke="#222" stroke-width="2" marker-start="url(#ahs)" marker-end="url(#ah)"/>
+<rect x="12" y="134" width="192" height="44" rx="5" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<rect x="276" y="134" width="192" height="44" rx="5" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="108" y="153" fill="#222" font-size="16" font-weight="bold" text-anchor="middle">流通</text>
+<text x="108" y="172" fill="#222" font-size="15" text-anchor="middle">Place</text>
+<text x="372" y="153" fill="#222" font-size="16" font-weight="bold" text-anchor="middle">利便性</text>
+<text x="372" y="172" fill="#222" font-size="15" text-anchor="middle">Convenience</text>
+<line x1="207" y1="156" x2="273" y2="156" stroke="#222" stroke-width="2" marker-start="url(#ahs)" marker-end="url(#ah)"/>
+<rect x="12" y="184" width="192" height="44" rx="5" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<rect x="276" y="184" width="192" height="44" rx="5" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="108" y="203" fill="#222" font-size="16" font-weight="bold" text-anchor="middle">販売促進</text>
+<text x="108" y="222" fill="#222" font-size="15" text-anchor="middle">Promotion</text>
+<text x="372" y="203" fill="#222" font-size="16" font-weight="bold" text-anchor="middle">コミュニケーション</text>
+<text x="372" y="222" fill="#222" font-size="15" text-anchor="middle">Communication</text>
+<line x1="207" y1="206" x2="273" y2="206" stroke="#222" stroke-width="2" marker-start="url(#ahs)" marker-end="url(#ah)"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 312" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>デジタル署名の作成と検証</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+</defs>
+<g fill="#222" font-size="16" font-weight="bold" text-anchor="middle">
+<text x="240" y="20">送信者（署名を作る）</text>
+<text x="240" y="150">受信者（署名を検証する）</text>
+</g>
+<g stroke="#222" stroke-width="2">
+<!-- 送信者 -->
+<rect x="10" y="30" width="60" height="40" rx="4" fill="#f6f8fa"/>
+<rect x="164" y="30" width="104" height="40" rx="4" fill="#ddf4ff"/>
+<rect x="392" y="30" width="78" height="40" rx="4" fill="#fff1e5"/>
+<line x1="72" y1="54" x2="161" y2="54" marker-end="url(#ah)"/>
+<line x1="270" y1="54" x2="389" y2="54" marker-end="url(#ah)"/>
+<!-- 送る -->
+<line x1="40" y1="72" x2="40" y2="157" marker-end="url(#ah)"/>
+<line x1="431" y1="72" x2="431" y2="157" marker-end="url(#ah)"/>
+<!-- 受信者 -->
+<rect x="10" y="160" width="60" height="40" rx="4" fill="#f6f8fa"/>
+<rect x="164" y="160" width="104" height="40" rx="4" fill="#ddf4ff"/>
+<rect x="392" y="160" width="78" height="40" rx="4" fill="#fff1e5"/>
+<rect x="164" y="232" width="104" height="40" rx="4" fill="#ddf4ff"/>
+<line x1="72" y1="184" x2="161" y2="184" marker-end="url(#ah)"/>
+<polyline points="431,202 431,252 271,252" fill="none" marker-end="url(#ah)"/>
+<line x1="216" y1="203" x2="216" y2="229" stroke="#1f6feb" stroke-dasharray="4 3"/>
+</g>
+<g fill="#222" font-size="16" text-anchor="middle">
+<text x="40" y="56">文書</text>
+<text x="216" y="56">ハッシュ値</text>
+<text x="431" y="56">署名</text>
+<text x="40" y="186">文書</text>
+<text x="216" y="186">ハッシュ値</text>
+<text x="431" y="186">署名</text>
+<text x="216" y="258">ハッシュ値</text>
+</g>
+<g fill="#222" font-size="15" text-anchor="middle">
+<text x="117" y="46">ハッシュ化</text>
+<text x="117" y="176">ハッシュ化</text>
+<text x="236" y="112">文書と署名を送る</text>
+<text x="240" y="300">一致すれば、本人が作成し改ざんもないと分かる</text>
+</g>
+<text x="330" y="46" fill="#cf222e" font-size="15" text-anchor="middle" font-weight="bold">送信者の秘密鍵</text>
+<text x="346" y="244" fill="#1a7f37" font-size="15" text-anchor="middle" font-weight="bold">送信者の公開鍵</text>
+<text x="226" y="221" fill="#1f6feb" font-size="15" font-weight="bold">比べる</text>
+</svg>

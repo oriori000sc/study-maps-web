@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 226" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>ESPのトンネルモードで暗号化と認証の対象になる範囲</title>
+<text x="14" y="22" font-size="17" font-weight="bold" fill="#222">ESPのトンネルモード</text>
+<text x="259" y="48" font-size="16" font-weight="bold" fill="#1f6feb" text-anchor="middle">暗号化の範囲</text>
+<path d="M138,62 V55 H380 V62" fill="none" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="224" y="82" font-size="15" fill="#222" text-anchor="middle">元のIPパケット</text>
+<path d="M140,92 V86 H308 V92" fill="none" stroke="#222" stroke-width="1.5"/>
+<g stroke="#222" stroke-width="1.5">
+<rect x="14" y="96" width="62" height="54" fill="#f6f8fa"/>
+<rect x="76" y="96" width="62" height="54" fill="#dafbe1"/>
+<rect x="138" y="96" width="62" height="54" fill="#ddf4ff"/>
+<rect x="200" y="96" width="110" height="54" fill="#ddf4ff"/>
+<rect x="310" y="96" width="70" height="54" fill="#ddf4ff"/>
+<rect x="380" y="96" width="86" height="54" fill="#fff1e5"/>
+</g>
+<g font-size="15" fill="#222" text-anchor="middle">
+<text x="45" y="119" font-weight="bold">新IP</text>
+<text x="45" y="139" font-weight="bold">ヘッダ</text>
+<text x="107" y="119">ESP</text>
+<text x="107" y="139">ヘッダ</text>
+<text x="169" y="119">元IP</text>
+<text x="169" y="139">ヘッダ</text>
+<text x="255" y="129">TCP・データ</text>
+<text x="345" y="119">ESP</text>
+<text x="345" y="139">トレーラ</text>
+<text x="423" y="119">ESP</text>
+<text x="423" y="139">認証データ</text>
+</g>
+<path d="M76,154 V161 H380 V154" fill="none" stroke="#1a7f37" stroke-width="2.5"/>
+<text x="228" y="182" font-size="16" font-weight="bold" fill="#1a7f37" text-anchor="middle">認証の範囲</text>
+<text x="240" y="214" font-size="15" fill="#222" text-anchor="middle">新IPヘッダは途中のルータが読むので暗号化しない</text>
+</svg>

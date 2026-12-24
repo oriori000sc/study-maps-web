@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 246" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>M曲線（修正屈折示数の高さ分布）</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<line x1="50.0" y1="200.0" x2="218.0" y2="200.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="50.0" y1="200.0" x2="50.0" y2="40.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="58.0" y="46.0" font-size="15" fill="#222">高さ</text>
+<text x="222.0" y="206.0" font-size="16" fill="#222">M</text>
+<text x="134.0" y="24.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">標準大気（標準形）</text>
+<line x1="282.0" y1="200.0" x2="450.0" y2="200.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="282.0" y1="200.0" x2="282.0" y2="40.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="290.0" y="46.0" font-size="15" fill="#222">高さ</text>
+<text x="454.0" y="206.0" font-size="16" fill="#222">M</text>
+<text x="366.0" y="24.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">逆転層があるとき</text>
+<line x1="66.0" y1="196.0" x2="196.0" y2="58.0" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="150.0" y="150.0" font-size="15" fill="#1f6feb">勾配一定</text>
+<rect x="283.0" y="112.0" width="166.0" height="34.0" fill="#fff1e5" stroke="none"/>
+<polyline points="296.0,196.0 344.0,146.0" fill="none" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="344.0,146.0 318.0,112.0" fill="none" stroke="#cf222e" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="318.0,112.0 394.0,50.0" fill="none" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="358.0" y="134.0" font-size="15" fill="#bc4c00">ラジオダクト</text>
+<text x="328.0" y="236.0" font-size="15" text-anchor="middle" fill="#cf222e">赤：上ほど M が小さい</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 248" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>第1フレネルゾーンと半径</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<path d="M60,124 A180.0,62 0 0 1 420,124 A180.0,62 0 0 1 60,124 Z" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<line x1="60.0" y1="124.0" x2="420.0" y2="124.0" stroke="#222" stroke-width="2"/>
+<line x1="60.0" y1="124.0" x2="168.0" y2="67.2" stroke="#bc4c00" stroke-width="1.8" stroke-dasharray="5 3"/>
+<line x1="168.0" y1="67.2" x2="420.0" y2="124.0" stroke="#bc4c00" stroke-width="1.8" stroke-dasharray="5 3"/>
+<line x1="168.0" y1="122.0" x2="168.0" y2="69.2" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)" marker-start="url(#ahr)"/>
+<text x="160.0" y="103.6" font-size="16" text-anchor="end" fill="#cf222e">r</text>
+<circle cx="60.0" cy="124.0" r="4.5" fill="#222"/>
+<circle cx="420.0" cy="124.0" r="4.5" fill="#222"/>
+<text x="52.0" y="129.0" font-size="16" text-anchor="end" fill="#222">T</text>
+<text x="428.0" y="129.0" font-size="16" fill="#222">R</text>
+<text x="300.0" y="154.0" font-size="15" text-anchor="middle" fill="#1f6feb">第1フレネルゾーン</text>
+<text x="330.0" y="44.0" font-size="15" text-anchor="middle" fill="#bc4c00">T→P→R が TR より λ/2 長い</text>
+<text x="168.0" y="59.2" font-size="15" text-anchor="middle" fill="#bc4c00">P</text>
+<line x1="168.0" y1="128.0" x2="168.0" y2="206.0" stroke="#222" stroke-width="1.5" stroke-dasharray="2 2"/>
+<line x1="60.0" y1="198.0" x2="168.0" y2="198.0" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="114.0" y="192.0" font-size="16" text-anchor="middle" fill="#222">d</text>
+<line x1="60.0" y1="130.0" x2="60.0" y2="226.0" stroke="#222" stroke-width="1.5" stroke-dasharray="2 2"/>
+<line x1="420.0" y1="130.0" x2="420.0" y2="226.0" stroke="#222" stroke-width="1.5" stroke-dasharray="2 2"/>
+<line x1="60.0" y1="220.0" x2="420.0" y2="220.0" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="240.0" y="240.0" font-size="16" text-anchor="middle" fill="#222">D</text>
+<text x="14.0" y="30.0" font-size="15" fill="#222">r＝√(λd(1−d/D))</text>
+</svg>

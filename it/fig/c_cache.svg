@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 248" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>キャッシュのヒット・ミスと実効アクセス時間</title>
+<defs>
+<marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+</defs>
+<rect x="16" y="54" width="84" height="66" rx="6" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<text x="58" y="94" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">CPU</text>
+<rect x="178" y="54" width="124" height="66" rx="6" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="240" y="82" font-size="17" text-anchor="middle" fill="#222">キャッシュ</text>
+<text x="240" y="106" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f6feb">10ns</text>
+<rect x="368" y="54" width="100" height="66" rx="6" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<text x="418" y="82" font-size="17" text-anchor="middle" fill="#222">主記憶</text>
+<text x="418" y="106" font-size="17" font-weight="bold" text-anchor="middle" fill="#cf222e">100ns</text>
+<line x1="100" y1="80" x2="174" y2="80" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)"/>
+<text x="138" y="44" font-size="16" text-anchor="middle" fill="#1f6feb">ヒット</text>
+<text x="138" y="70" font-size="16" text-anchor="middle" fill="#1f6feb" font-weight="bold">0.9</text>
+<path d="M58,120 V160 H418 V124" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="240" y="184" font-size="16" text-anchor="middle" fill="#cf222e">ミス <tspan font-weight="bold">0.1</tspan>：主記憶から読む</text>
+<text x="240" y="230" font-size="16" text-anchor="middle" fill="#222">実効アクセス時間 ＝ <tspan fill="#1f6feb">0.9×10</tspan> ＋ <tspan fill="#cf222e">0.1×100</tspan> ＝ <tspan font-weight="bold">19ns</tspan></text>
+</svg>

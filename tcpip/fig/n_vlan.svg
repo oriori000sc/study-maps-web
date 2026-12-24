@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 272" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>802.1Qタグの挿入位置と中身</title>
+<g font-size="16" font-weight="bold" fill="#222">
+<text x="20" y="22">タグなし</text>
+<text x="20" y="92">802.1Qタグ付き</text>
+</g>
+<g stroke="#222" stroke-width="1.5">
+<rect x="20" y="30" width="76" height="32" fill="#fbefff"/>
+<rect x="96" y="30" width="90" height="32" fill="#fbefff"/>
+<rect x="186" y="30" width="58" height="32" fill="#fbefff"/>
+<rect x="244" y="30" width="70" height="32" fill="#ddf4ff"/>
+<rect x="314" y="30" width="54" height="32" fill="#fbefff"/>
+<rect x="20" y="100" width="76" height="32" fill="#fbefff"/>
+<rect x="96" y="100" width="90" height="32" fill="#fbefff"/>
+<rect x="278" y="100" width="58" height="32" fill="#fbefff"/>
+<rect x="336" y="100" width="70" height="32" fill="#ddf4ff"/>
+<rect x="406" y="100" width="54" height="32" fill="#fbefff"/>
+</g>
+<rect x="186" y="100" width="92" height="32" fill="#fff1e5" stroke="#bc4c00" stroke-width="2.5"/>
+<g font-size="15" fill="#222" text-anchor="middle">
+<text x="58" y="51">宛先MAC</text>
+<text x="141" y="51">送信元MAC</text>
+<text x="215" y="51">タイプ</text>
+<text x="279" y="51">データ</text>
+<text x="341" y="51">FCS</text>
+<text x="58" y="121">宛先MAC</text>
+<text x="141" y="121">送信元MAC</text>
+<text x="232" y="121" font-weight="bold" fill="#bc4c00">VLANタグ</text>
+<text x="307" y="121">タイプ</text>
+<text x="371" y="121">データ</text>
+<text x="433" y="121">FCS</text>
+<text x="433" y="152" fill="#cf222e">計算し直す</text>
+</g>
+<g stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="4 3">
+<line x1="186" y1="132" x2="60" y2="186"/>
+<line x1="278" y1="132" x2="420" y2="186"/>
+</g>
+<g stroke="#222" stroke-width="1.5" fill="#fff1e5">
+<rect x="60" y="186" width="150" height="50"/>
+<rect x="210" y="186" width="60" height="50"/>
+<rect x="270" y="186" width="50" height="50"/>
+<rect x="320" y="186" width="100" height="50" fill="#ffebe9"/>
+</g>
+<g font-size="15" fill="#222" text-anchor="middle">
+<text x="135" y="206">TPID＝0x8100</text>
+<text x="240" y="206">PCP</text>
+<text x="295" y="206">DEI</text>
+<text x="370" y="206" font-weight="bold">VID</text>
+<text x="135" y="227">16</text>
+<text x="240" y="227">3</text>
+<text x="295" y="227">1</text>
+<text x="370" y="227" font-weight="bold">12</text>
+<text x="240" y="262">4オクテット（数字はビット数）</text>
+</g>
+</svg>

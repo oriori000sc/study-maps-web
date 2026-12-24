@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 246" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>フラクショナルN型PLL周波数シンセサイザ</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect x="10.0" y="38.0" width="64.0" height="44.0" fill="#fff1e5" stroke="#222" stroke-width="1.5"/><text x="42.0" y="56.4" font-size="15" text-anchor="middle" fill="#222">基準</text><text x="42.0" y="74.4" font-size="15" text-anchor="middle" fill="#222">発振器</text>
+<line x1="74.0" y1="60.0" x2="100.0" y2="60.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="87.0" y="30.0" font-size="15" text-anchor="middle" fill="#222">f<tspan dy="5" font-size="12">ref</tspan></text>
+<rect x="100.0" y="38.0" width="64.0" height="44.0" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/><text x="132.0" y="56.4" font-size="15" text-anchor="middle" fill="#222">位相</text><text x="132.0" y="74.4" font-size="15" text-anchor="middle" fill="#222">比較器</text>
+<line x1="164.0" y1="60.0" x2="188.0" y2="60.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="188.0" y="40.0" width="52.0" height="40.0" fill="#dafbe1" stroke="#222" stroke-width="1.5"/><text x="214.0" y="65.8" font-size="16" text-anchor="middle" fill="#222">LPF</text>
+<line x1="240.0" y1="60.0" x2="264.0" y2="60.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="264.0" y="40.0" width="54.0" height="40.0" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/><text x="291.0" y="65.8" font-size="16" text-anchor="middle" fill="#222">VCO</text>
+<line x1="318.0" y1="60.0" x2="468.0" y2="60.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<circle cx="362.0" cy="60.0" r="3.5" fill="#222"/>
+<text x="440.0" y="48.0" font-size="16" text-anchor="middle" fill="#222">f<tspan dy="5" font-size="12">O</tspan></text>
+<polyline points="362.0,60.0 362.0,150.0 332.0,150.0" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="172.0" y="128.0" width="160.0" height="44.0" fill="#fbefff" stroke="#222" stroke-width="1.5"/><text x="252.0" y="146.4" font-size="15" text-anchor="middle" fill="#222">分周器</text><text x="252.0" y="164.4" font-size="15" text-anchor="middle" fill="#222">1/N または 1/(N＋1)</text>
+<polyline points="172.0,150.0 132.0,150.0 132.0,84.0" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="192.0" y="202.0" width="120.0" height="34.0" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/><text x="252.0" y="224.4" font-size="15" text-anchor="middle" fill="#222">アキュムレータ</text>
+<line x1="252.0" y1="202.0" x2="252.0" y2="174.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="260.0" y="194.0" font-size="15" fill="#222">切替</text>
+<polyline points="42.0,82.0 42.0,219.0 190.0,219.0" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ah)" stroke-linejoin="round"/>
+</svg>

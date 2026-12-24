@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>ブリッジの平衡条件（向かい合う辺の積）</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<line x1="220" y1="40" x2="179.5" y2="78.7" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="150.5" y1="106.3" x2="110" y2="145" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="145" y="85" width="40" height="15" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2" transform="rotate(136.3 165 92.5)"/>
+<text x="150" y="82" font-size="18" text-anchor="middle" fill="#1f6feb">P</text>
+<line x1="220" y1="40" x2="260.5" y2="78.7" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="289.5" y1="106.3" x2="330" y2="145" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="255" y="85" width="40" height="15" fill="#fff1e5" stroke="#bc4c00" stroke-width="2" transform="rotate(43.7 275 92.5)"/>
+<text x="290" y="82" font-size="18" text-anchor="middle" fill="#bc4c00">Q</text>
+<line x1="110" y1="145" x2="150.5" y2="183.7" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="179.5" y1="211.3" x2="220" y2="250" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="145" y="190" width="40" height="15" fill="#fff1e5" stroke="#bc4c00" stroke-width="2" transform="rotate(43.7 165 197.5)"/>
+<text x="150" y="222" font-size="18" text-anchor="middle" fill="#bc4c00">R</text>
+<line x1="330" y1="145" x2="289.5" y2="183.7" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="260.5" y1="211.3" x2="220" y2="250" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="255" y="190" width="40" height="15" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2" transform="rotate(136.3 275 197.5)"/>
+<text x="290" y="222" font-size="18" text-anchor="middle" fill="#1f6feb">X</text>
+<line x1="110" y1="145" x2="202" y2="145" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="220" cy="145" r="18" fill="none" stroke="#222" stroke-width="2"/>
+<text x="220" y="151.1" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">G</text>
+<line x1="238" y1="145" x2="330" y2="145" fill="none" stroke="#222" stroke-width="2"/>
+<text x="220" y="186" font-size="15" text-anchor="middle" fill="#222">電流0</text>
+<line x1="220" y1="40" x2="420" y2="40" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="420" y1="40" x2="420" y2="140" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="420" y1="150" x2="420" y2="250" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="407" y1="140" x2="433" y2="140" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="413" y="148" width="14" height="4" fill="#222" stroke="none" stroke-width="0"/>
+<line x1="420" y1="250" x2="220" y2="250" fill="none" stroke="#222" stroke-width="2"/>
+<text x="440" y="150" font-size="17" fill="#222">E</text>
+<circle cx="220" cy="40" r="3.5" fill="#222"/>
+<circle cx="110" cy="145" r="3.5" fill="#222"/>
+<circle cx="330" cy="145" r="3.5" fill="#222"/>
+<circle cx="220" cy="250" r="3.5" fill="#222"/>
+<text x="220" y="282" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">平衡：<tspan fill="#1f6feb">P×X</tspan>＝<tspan fill="#bc4c00">Q×R</tspan></text>
+</svg>

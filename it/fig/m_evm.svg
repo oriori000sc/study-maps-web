@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 294" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>EVMのPV・EV・ACとCV・SV</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+<marker id="ahs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#222"/></marker>
+</defs>
+<!-- 軸 -->
+<g stroke="#222" stroke-width="2">
+<line x1="56" y1="240" x2="468" y2="240" marker-end="url(#ah)"/>
+<line x1="56" y1="240" x2="56" y2="16" marker-end="url(#ah)"/>
+</g>
+<g fill="#222" font-size="15">
+<text x="64" y="24">金額</text>
+<text x="468" y="262" text-anchor="end">時間</text>
+<text x="290" y="262" text-anchor="middle">現在</text>
+<text x="50" y="67" text-anchor="end">BAC</text>
+</g>
+<!-- BAC と現在 -->
+<g stroke="#222" stroke-width="1.5" stroke-dasharray="5 4" fill="none">
+<line x1="56" y1="62" x2="440" y2="62"/>
+<line x1="290" y1="240" x2="290" y2="40"/>
+<line x1="290" y1="118" x2="440" y2="118"/>
+<line x1="290" y1="150" x2="440" y2="150"/>
+<line x1="290" y1="185" x2="440" y2="185"/>
+</g>
+<!-- 曲線 -->
+<g fill="none" stroke-width="2.5" stroke-linejoin="round">
+<polyline points="56,240 120,232 180,212 240,180 290,150 340,112 390,80 440,62" stroke="#222"/>
+<polyline points="56,240 120,228 180,200 240,160 290,118" stroke="#cf222e"/>
+<polyline points="56,240 120,236 180,222 240,205 290,185" stroke="#1f6feb"/>
+</g>
+<g font-size="16" font-weight="bold">
+<text x="446" y="62" fill="#222">PV</text>
+<text x="280" y="106" fill="#cf222e" text-anchor="end">AC</text>
+<text x="240" y="224" fill="#1f6feb" text-anchor="middle">EV</text>
+</g>
+<!-- 差 -->
+<g stroke="#222" stroke-width="2">
+<line x1="398" y1="120" x2="398" y2="183" marker-start="url(#ahs)" marker-end="url(#ah)"/>
+<line x1="430" y1="152" x2="430" y2="183" marker-start="url(#ahs)" marker-end="url(#ah)"/>
+</g>
+<g fill="#222" font-size="16" font-weight="bold">
+<text x="404" y="141">CV</text>
+<text x="436" y="175">SV</text>
+</g>
+<text x="240" y="286" fill="#222" font-size="15" text-anchor="middle">CV＝EV−AC＜0：予算超過　SV＝EV−PV＜0：遅れ</text>
+</svg>

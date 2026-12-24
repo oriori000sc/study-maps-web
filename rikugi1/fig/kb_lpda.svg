@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>対数周期ダイポールアレーの構造</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<line x1="404.0" y1="124.0" x2="14.0" y2="26.5" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="404.0" y1="124.0" x2="14.0" y2="221.5" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="24.0" y1="120.0" x2="100.0" y2="128.0" stroke="#222" stroke-width="1.5"/>
+<line x1="24.0" y1="128.0" x2="100.0" y2="120.0" stroke="#222" stroke-width="1.5"/>
+<line x1="100.0" y1="120.0" x2="160.8" y2="128.0" stroke="#222" stroke-width="1.5"/>
+<line x1="100.0" y1="128.0" x2="160.8" y2="120.0" stroke="#222" stroke-width="1.5"/>
+<line x1="160.8" y1="120.0" x2="209.4" y2="128.0" stroke="#222" stroke-width="1.5"/>
+<line x1="160.8" y1="128.0" x2="209.4" y2="120.0" stroke="#222" stroke-width="1.5"/>
+<line x1="209.4" y1="120.0" x2="248.4" y2="128.0" stroke="#222" stroke-width="1.5"/>
+<line x1="209.4" y1="128.0" x2="248.4" y2="120.0" stroke="#222" stroke-width="1.5"/>
+<line x1="248.4" y1="120.0" x2="279.5" y2="128.0" stroke="#222" stroke-width="1.5"/>
+<line x1="248.4" y1="128.0" x2="279.5" y2="120.0" stroke="#222" stroke-width="1.5"/>
+<line x1="279.5" y1="120.0" x2="304.4" y2="128.0" stroke="#222" stroke-width="1.5"/>
+<line x1="279.5" y1="128.0" x2="304.4" y2="120.0" stroke="#222" stroke-width="1.5"/>
+<line x1="24.0" y1="120.0" x2="24.0" y2="29.0" stroke="#222" stroke-width="2.5"/>
+<line x1="24.0" y1="128.0" x2="24.0" y2="219.0" stroke="#222" stroke-width="2.5"/>
+<line x1="100.0" y1="120.0" x2="100.0" y2="48.0" stroke="#222" stroke-width="2.5"/>
+<line x1="100.0" y1="128.0" x2="100.0" y2="200.0" stroke="#222" stroke-width="2.5"/>
+<line x1="160.8" y1="120.0" x2="160.8" y2="63.2" stroke="#222" stroke-width="2.5"/>
+<line x1="160.8" y1="128.0" x2="160.8" y2="184.8" stroke="#222" stroke-width="2.5"/>
+<line x1="209.4" y1="120.0" x2="209.4" y2="75.4" stroke="#222" stroke-width="2.5"/>
+<line x1="209.4" y1="128.0" x2="209.4" y2="172.6" stroke="#222" stroke-width="2.5"/>
+<line x1="248.4" y1="120.0" x2="248.4" y2="85.1" stroke="#222" stroke-width="2.5"/>
+<line x1="248.4" y1="128.0" x2="248.4" y2="162.9" stroke="#222" stroke-width="2.5"/>
+<line x1="279.5" y1="120.0" x2="279.5" y2="92.9" stroke="#222" stroke-width="2.5"/>
+<line x1="279.5" y1="128.0" x2="279.5" y2="155.1" stroke="#222" stroke-width="2.5"/>
+<line x1="304.4" y1="120.0" x2="304.4" y2="99.1" stroke="#222" stroke-width="2.5"/>
+<line x1="304.4" y1="128.0" x2="304.4" y2="148.9" stroke="#222" stroke-width="2.5"/>
+<circle cx="404.0" cy="124.0" r="3.5" fill="#222"/>
+<text x="406.0" y="148.0" font-size="16" fill="#222">O</text>
+<line x1="304.4" y1="124.0" x2="398.0" y2="124.0" stroke="#222" stroke-width="1.5" stroke-dasharray="2 2"/>
+<line x1="414.0" y1="124.0" x2="470.0" y2="124.0" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="440.0" y="112.0" font-size="15" text-anchor="middle" fill="#cf222e">主放射</text>
+<text x="154.8" y="51.2" font-size="16" text-anchor="end" fill="#222">l<tspan dy="5" font-size="12">n</tspan></text>
+<text x="215.4" y="65.4" font-size="16" fill="#222">l<tspan dy="5" font-size="12">n＋1</tspan></text>
+<line x1="209.4" y1="210.0" x2="404.0" y2="210.0" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="203.4" y="215.0" font-size="16" text-anchor="end" fill="#222">x<tspan dy="5" font-size="12">n＋1</tspan></text>
+<line x1="160.8" y1="232.0" x2="404.0" y2="232.0" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="154.8" y="237.0" font-size="16" text-anchor="end" fill="#222">x<tspan dy="5" font-size="12">n</tspan></text>
+<line x1="404.0" y1="154.0" x2="404.0" y2="236.0" stroke="#222" stroke-width="1.5" stroke-dasharray="2 2"/>
+<text x="10.0" y="270.0" font-size="16" fill="#222">τ＝l<tspan dy="5" font-size="12">n＋1</tspan><tspan dy="-5">/l</tspan><tspan dy="5" font-size="12">n</tspan><tspan dy="-5">＝x</tspan><tspan dy="5" font-size="12">n＋1</tspan><tspan dy="-5">/x</tspan><tspan dy="5" font-size="12">n</tspan><tspan dy="-5">（一定）</tspan></text>
+</svg>

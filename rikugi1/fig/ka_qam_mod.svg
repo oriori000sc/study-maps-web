@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 246" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>QAM（直交振幅変調）変調器の構成</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<text x="3.0" y="122.0" font-size="15" fill="#222">入力</text>
+<line x1="3.0" y1="132.0" x2="36.0" y2="132.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="36.0" y="102.0" width="52.0" height="60.0" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/><text x="62.0" y="128.4" font-size="15" text-anchor="middle" fill="#222">直並列</text><text x="62.0" y="146.4" font-size="15" text-anchor="middle" fill="#222">変換</text>
+<polyline points="88.0,118.0 100.0,118.0 100.0,62.0 118.0,62.0" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="118.0" y="44.0" width="50.0" height="36.0" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/><text x="143.0" y="67.4" font-size="15" text-anchor="middle" fill="#222">D-A</text>
+<line x1="168.0" y1="62.0" x2="184.0" y2="62.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="184.0" y="44.0" width="72.0" height="36.0" fill="#dafbe1" stroke="#222" stroke-width="1.5"/><text x="220.0" y="67.4" font-size="15" text-anchor="middle" fill="#222">フィルタ</text>
+<line x1="256.0" y1="62.0" x2="274.0" y2="62.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<circle cx="290.0" cy="62.0" r="16.0" fill="#f6f8fa" stroke="#222" stroke-width="1.8"/>
+<text x="290.0" y="69.0" font-size="20" text-anchor="middle" fill="#222">×</text>
+<text x="108.0" y="38.0" font-size="15" text-anchor="middle" fill="#222">I軸</text>
+<polyline points="88.0,146.0 100.0,146.0 100.0,202.0 118.0,202.0" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="118.0" y="184.0" width="50.0" height="36.0" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/><text x="143.0" y="207.4" font-size="15" text-anchor="middle" fill="#222">D-A</text>
+<line x1="168.0" y1="202.0" x2="184.0" y2="202.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="184.0" y="184.0" width="72.0" height="36.0" fill="#dafbe1" stroke="#222" stroke-width="1.5"/><text x="220.0" y="207.4" font-size="15" text-anchor="middle" fill="#222">フィルタ</text>
+<line x1="256.0" y1="202.0" x2="274.0" y2="202.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<circle cx="290.0" cy="202.0" r="16.0" fill="#f6f8fa" stroke="#222" stroke-width="1.8"/>
+<text x="290.0" y="209.0" font-size="20" text-anchor="middle" fill="#222">×</text>
+<text x="108.0" y="236.0" font-size="15" text-anchor="middle" fill="#222">Q軸</text>
+<text x="220.0" y="36.0" font-size="15" text-anchor="middle" fill="#222">ロールオフ</text>
+<rect x="258.0" y="88.0" width="64.0" height="30.0" fill="#fff1e5" stroke="#222" stroke-width="1.5"/><text x="290.0" y="108.4" font-size="15" text-anchor="middle" fill="#222">搬送波</text>
+<rect x="262.0" y="144.0" width="56.0" height="30.0" fill="#fff1e5" stroke="#222" stroke-width="1.5"/><text x="290.0" y="164.4" font-size="15" text-anchor="middle" fill="#222">π/2</text>
+<line x1="290.0" y1="88.0" x2="290.0" y2="78.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="290.0" y1="118.0" x2="290.0" y2="144.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="290.0" y1="174.0" x2="290.0" y2="186.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<polyline points="306.0,62.0 405.0,62.0 405.0,116.0" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ah)" stroke-linejoin="round"/>
+<polyline points="306.0,202.0 405.0,202.0 405.0,148.0" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="405.0" cy="132.0" r="16.0" fill="#f6f8fa" stroke="#222" stroke-width="1.8"/>
+<text x="405.0" y="139.0" font-size="18" text-anchor="middle" fill="#222">＋</text>
+<line x1="421.0" y1="132.0" x2="474.0" y2="132.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="476.0" y="122.0" font-size="15" text-anchor="end" fill="#222">QAM波</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>平行電流に働く力と正三角形配置の合力</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<line x1="40" y1="165" x2="40" y2="45" fill="none" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="105" y1="165" x2="105" y2="45" fill="none" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="40" y="36" font-size="17" text-anchor="middle" fill="#222">I<tspan baseline-shift="sub" font-size="12">1</tspan></text>
+<text x="105" y="36" font-size="17" text-anchor="middle" fill="#222">I<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+<line x1="44" y1="105" x2="66" y2="105" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<line x1="101" y1="105" x2="79" y2="105" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="72" y="96" font-size="16" text-anchor="middle" fill="#cf222e" font-weight="bold">F</text>
+<line x1="42" y1="150" x2="103" y2="150" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="72" y="143" font-size="16" text-anchor="middle" fill="#222">r</text>
+<text x="72" y="192" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">同じ向き</text>
+<text x="72" y="213" font-size="16" text-anchor="middle" fill="#cf222e">引き合う</text>
+<line x1="165" y1="165" x2="165" y2="45" fill="none" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="225" y1="45" x2="225" y2="165" fill="none" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="161" y1="105" x2="139" y2="105" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<line x1="229" y1="105" x2="251" y2="105" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="195" y="192" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">逆向き</text>
+<text x="195" y="213" font-size="16" text-anchor="middle" fill="#cf222e">反発する</text>
+<text x="140" y="243" font-size="16" text-anchor="middle" fill="#222">F＝2×10<tspan baseline-shift="super" font-size="12">−7</tspan>I<tspan baseline-shift="sub" font-size="12">1</tspan>I<tspan baseline-shift="sub" font-size="12">2</tspan>/r〔N/m〕</text>
+<polygon points="375,62 315,166 435,166" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<circle cx="375" cy="62" r="10" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="375" cy="62" r="3.5" fill="#222"/>
+<circle cx="315" cy="166" r="10" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="315" cy="166" r="3.5" fill="#222"/>
+<circle cx="435" cy="166" r="10" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="435" cy="166" r="3.5" fill="#222"/>
+<line x1="369.5" y1="71.5" x2="344" y2="115.7" fill="none" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)"/>
+<text x="344" y="104" font-size="16" text-anchor="end" fill="#1f6feb" font-weight="bold">F</text>
+<line x1="380.5" y1="71.5" x2="406" y2="115.7" fill="none" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)"/>
+<text x="406" y="104" font-size="16" fill="#1f6feb" font-weight="bold">F</text>
+<line x1="375" y1="73" x2="375" y2="169" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="383" y="150" font-size="16" fill="#cf222e" font-weight="bold">√3F</text>
+<text x="375" y="198" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">同じ向きの電流</text>
+<text x="375" y="219" font-size="16" text-anchor="middle" fill="#cf222e">合力は1本分の√3倍</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>正弦波の最大値・実効値・平均値</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8250df"/></marker></defs>
+<line x1="50" y1="236" x2="50" y2="26" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="44" y1="230" x2="300" y2="230" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="50,230 52.4,224 54.8,218.1 57.2,212.1 59.6,206.2 62,200.3 64.4,194.4 66.8,188.6 69.2,182.7 71.6,177 74,171.3 76.4,165.6 78.8,160.1 81.2,154.5 83.6,149.1 86,143.7 88.4,138.5 90.8,133.3 93.2,128.2 95.6,123.2 98,118.3 100.4,113.5 102.8,108.9 105.2,104.4 107.6,99.9 110,95.6 112.4,91.5 114.8,87.5 117.2,83.6 119.6,79.9 122,76.3 124.4,72.9 126.8,69.6 129.2,66.5 131.6,63.5 134,60.7 136.4,58.1 138.8,55.6 141.2,53.3 143.6,51.2 146,49.3 148.4,47.5 150.8,46 153.2,44.6 155.6,43.4 158,42.3 160.4,41.5 162.8,40.8 165.2,40.4 167.6,40.1 170,40 172.4,40.1 174.8,40.4 177.2,40.8 179.6,41.5 182,42.3 184.4,43.4 186.8,44.6 189.2,46 191.6,47.5 194,49.3 196.4,51.2 198.8,53.3 201.2,55.6 203.6,58.1 206,60.7 208.4,63.5 210.8,66.5 213.2,69.6 215.6,72.9 218,76.3 220.4,79.9 222.8,83.6 225.2,87.5 227.6,91.5 230,95.6 232.4,99.9 234.8,104.4 237.2,108.9 239.6,113.5 242,118.3 244.4,123.2 246.8,128.2 249.2,133.3 251.6,138.5 254,143.7 256.4,149.1 258.8,154.5 261.2,160.1 263.6,165.6 266,171.3 268.4,177 270.8,182.7 273.2,188.6 275.6,194.4 278,200.3 280.4,206.2 282.8,212.1 285.2,218.1 287.6,224 290,230" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="50" y1="40" x2="315" y2="40" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="50" y1="95.6" x2="300" y2="95.6" fill="none" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="50" y1="109" x2="300" y2="109" fill="none" stroke="#bc4c00" stroke-width="2.5"/>
+<text x="322" y="46" font-size="17" fill="#222">最大値 V<tspan baseline-shift="sub" font-size="12">m</tspan></text>
+<line x1="300" y1="95.6" x2="318" y2="80" fill="none" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="322" y="80" font-size="16" fill="#1f6feb" font-weight="bold">実効値 V<tspan baseline-shift="sub" font-size="12">m</tspan>/√2</text>
+<text x="322" y="100" font-size="15" fill="#1f6feb">熱電対形の指示</text>
+<line x1="300" y1="109" x2="318" y2="140" fill="none" stroke="#bc4c00" stroke-width="1.5"/>
+<text x="322" y="146" font-size="16" fill="#bc4c00" font-weight="bold">平均値 2V<tspan baseline-shift="sub" font-size="12">m</tspan>/π</text>
+<text x="322" y="166" font-size="15" fill="#bc4c00">整流形の振れ</text>
+<text x="170" y="250" font-size="15" text-anchor="middle" fill="#222">半周期</text>
+<text x="20" y="274" font-size="17" fill="#222">波形率＝実効値/平均値≒1.11</text>
+<text x="20" y="296" font-size="17" fill="#222">波高率＝最大値/実効値＝√2</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 318" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>IPv4ヘッダの項目（オプションなしで20オクテット）</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#222"/></marker></defs>
+<g stroke="#222" stroke-width="2" marker-end="url(#ah)">
+<line x1="196" y1="20" x2="10" y2="20"/>
+<line x1="284" y1="20" x2="470" y2="20"/>
+</g>
+<text x="240" y="26" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">32ビット</text>
+<g stroke="#222" stroke-width="1.5">
+<rect x="8" y="40" width="90" height="44" fill="#f6f8fa"/>
+<rect x="98" y="40" width="76" height="44" fill="#f6f8fa"/>
+<rect x="174" y="40" width="110" height="44" fill="#f6f8fa"/>
+<rect x="284" y="40" width="188" height="44" fill="#f6f8fa"/>
+<rect x="8" y="84" width="200" height="44" fill="#fff1e5"/>
+<rect x="208" y="84" width="72" height="44" fill="#fff1e5"/>
+<rect x="280" y="84" width="192" height="44" fill="#fff1e5"/>
+<rect x="8" y="128" width="110" height="44" fill="#ddf4ff"/>
+<rect x="118" y="128" width="110" height="44" fill="#ddf4ff"/>
+<rect x="228" y="128" width="244" height="44" fill="#f6f8fa"/>
+<rect x="8" y="172" width="464" height="44" fill="#dafbe1"/>
+<rect x="8" y="216" width="464" height="44" fill="#dafbe1"/>
+</g>
+<g font-size="15" fill="#222" text-anchor="middle">
+<text x="53" y="59">バージョン</text>
+<text x="136" y="59">ヘッダ長</text>
+<text x="229" y="59">ToS（DSCP）</text>
+<text x="378" y="59">全長</text>
+<text x="108" y="103">識別子</text>
+<text x="244" y="103">フラグ</text>
+<text x="376" y="103">フラグメントオフセット</text>
+<text x="63" y="147" font-weight="bold">TTL</text>
+<text x="173" y="147" font-weight="bold">プロトコル</text>
+<text x="350" y="147">ヘッダチェックサム</text>
+<text x="240" y="191">送信元IPアドレス</text>
+<text x="240" y="235">宛先IPアドレス</text>
+<text x="53" y="78">4</text>
+<text x="136" y="78">4</text>
+<text x="229" y="78">8</text>
+<text x="378" y="78">16</text>
+<text x="108" y="122">16</text>
+<text x="244" y="122">3</text>
+<text x="376" y="122">13</text>
+<text x="63" y="166">8</text>
+<text x="173" y="166">8</text>
+<text x="350" y="166">16</text>
+<text x="240" y="210">32</text>
+<text x="240" y="254">32</text>
+</g>
+<text x="240" y="284" font-size="15" fill="#222" text-anchor="middle">5行×32ビット＝20オクテット（数字はビット数）</text>
+<text x="240" y="308" font-size="15" fill="#1f6feb" text-anchor="middle">プロトコル番号：ICMP 1／TCP 6／UDP 17</text>
+</svg>

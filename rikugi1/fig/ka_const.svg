@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 272" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>BPSKと16QAMの信号点配置</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<line x1="30.0" y1="136.0" x2="212.0" y2="136.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="120.0" y1="226.0" x2="120.0" y2="46.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="214.0" y="156.0" font-size="15" text-anchor="end" fill="#222">I</text>
+<text x="128.0" y="52.0" font-size="15" fill="#222">Q</text>
+<circle cx="75.0" cy="136.0" r="6" fill="#1f6feb"/>
+<circle cx="165.0" cy="136.0" r="6" fill="#1f6feb"/>
+<line x1="75.0" y1="110.0" x2="165.0" y2="110.0" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="130.0" y="102.0" font-size="16" fill="#222">a</text>
+<line x1="120.0" y1="136.0" x2="159.0" y2="136.0" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="142.0" y="158.0" font-size="16" text-anchor="middle" fill="#cf222e">a/2</text>
+<text x="120.0" y="26.0" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">BPSK</text>
+<text x="120.0" y="262.0" font-size="16" text-anchor="middle" fill="#222">ピーク電力 a<tspan dy="-7" font-size="12">2</tspan><tspan dy="7">/8</tspan></text>
+<line x1="250.0" y1="136.0" x2="456.0" y2="136.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="352.0" y1="232.0" x2="352.0" y2="40.0" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="458.0" y="156.0" font-size="15" text-anchor="end" fill="#222">I</text>
+<text x="360.0" y="46.0" font-size="15" fill="#222">Q</text>
+<circle cx="286.0" cy="202.0" r="5" fill="#1f6feb"/>
+<circle cx="286.0" cy="158.0" r="5" fill="#1f6feb"/>
+<circle cx="286.0" cy="114.0" r="5" fill="#1f6feb"/>
+<circle cx="286.0" cy="70.0" r="5" fill="#1f6feb"/>
+<circle cx="330.0" cy="202.0" r="5" fill="#1f6feb"/>
+<circle cx="330.0" cy="158.0" r="5" fill="#1f6feb"/>
+<circle cx="330.0" cy="114.0" r="5" fill="#1f6feb"/>
+<circle cx="330.0" cy="70.0" r="5" fill="#1f6feb"/>
+<circle cx="374.0" cy="202.0" r="5" fill="#1f6feb"/>
+<circle cx="374.0" cy="158.0" r="5" fill="#1f6feb"/>
+<circle cx="374.0" cy="114.0" r="5" fill="#1f6feb"/>
+<circle cx="374.0" cy="70.0" r="5" fill="#1f6feb"/>
+<circle cx="418.0" cy="202.0" r="5" fill="#1f6feb"/>
+<circle cx="418.0" cy="158.0" r="5" fill="#1f6feb"/>
+<circle cx="418.0" cy="114.0" r="5" fill="#1f6feb"/>
+<circle cx="418.0" cy="70.0" r="5" fill="#1f6feb"/>
+<line x1="352.0" y1="136.0" x2="413.0" y2="75.0" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="418.0" y="58.0" font-size="15" text-anchor="middle" fill="#cf222e">(3b/2, 3b/2)</text>
+<line x1="374.0" y1="210.0" x2="374.0" y2="224.0" stroke="#222" stroke-width="1.5"/>
+<line x1="418.0" y1="210.0" x2="418.0" y2="224.0" stroke="#222" stroke-width="1.5"/>
+<line x1="374.0" y1="218.0" x2="418.0" y2="218.0" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="396.0" y="238.0" font-size="15" text-anchor="middle" fill="#222">b</text>
+<text x="352.0" y="22.0" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">16QAM</text>
+<text x="352.0" y="262.0" font-size="16" text-anchor="middle" fill="#222">ピーク電力 9b<tspan dy="-7" font-size="12">2</tspan><tspan dy="7">/4</tspan></text>
+</svg>

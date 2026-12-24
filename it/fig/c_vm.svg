@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 268" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>ページング方式の仮想記憶</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker>
+</defs>
+<text x="70" y="28" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">仮想アドレス空間</text>
+<text x="216" y="28" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">主記憶</text>
+<text x="420" y="28" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">補助記憶</text>
+<rect x="16" y="42" width="108" height="30" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="70" y="63" font-size="16" text-anchor="middle" fill="#222">ページ0</text>
+<rect x="16" y="72" width="108" height="30" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="70" y="93" font-size="16" text-anchor="middle" fill="#222">ページ1</text>
+<rect x="16" y="102" width="108" height="30" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="70" y="123" font-size="16" text-anchor="middle" fill="#222">ページ2</text>
+<rect x="16" y="132" width="108" height="30" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="70" y="153" font-size="16" text-anchor="middle" fill="#222">ページ3</text>
+<rect x="16" y="162" width="108" height="30" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="70" y="183" font-size="16" text-anchor="middle" fill="#222">ページ4</text>
+<rect x="16" y="192" width="108" height="30" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="70" y="213" font-size="16" text-anchor="middle" fill="#222">ページ5</text>
+<rect x="174" y="66" width="84" height="30" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="216" y="87" font-size="16" text-anchor="middle" fill="#222">ページ0</text>
+<line x1="126" y1="57" x2="170" y2="81" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="174" y="106" width="84" height="30" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="216" y="127" font-size="16" text-anchor="middle" fill="#222">ページ3</text>
+<line x1="126" y1="147" x2="170" y2="121" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="174" y="146" width="84" height="30" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="216" y="167" font-size="16" text-anchor="middle" fill="#222">ページ4</text>
+<line x1="126" y1="177" x2="170" y2="161" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="166" y="56" width="100" height="128" rx="6" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="370" y="42" width="100" height="180" rx="8" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="380" y="62" width="80" height="30" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="420" y="83" font-size="16" text-anchor="middle" fill="#222">ページ1</text>
+<rect x="380" y="106" width="80" height="30" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="420" y="127" font-size="16" text-anchor="middle" fill="#222">ページ2</text>
+<rect x="380" y="150" width="80" height="30" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="420" y="171" font-size="16" text-anchor="middle" fill="#222">ページ5</text>
+<line x1="274" y1="98" x2="364" y2="98" stroke="#bc4c00" stroke-width="2.5" marker-end="url(#aho)"/>
+<text x="318" y="88" font-size="15" text-anchor="middle" fill="#bc4c00">ページアウト</text>
+<line x1="364" y1="146" x2="274" y2="146" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)"/>
+<text x="318" y="136" font-size="15" text-anchor="middle" fill="#1f6feb">ページイン</text>
+<text x="216" y="206" font-size="15" text-anchor="middle" fill="#222">使うページだけ置く</text>
+<text x="240" y="256" font-size="16" text-anchor="middle" fill="#222">入れ替えが多発して処理が進まない ＝ <tspan font-weight="bold" fill="#cf222e">スラッシング</tspan></text>
+</svg>

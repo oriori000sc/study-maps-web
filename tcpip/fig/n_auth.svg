@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>IEEE 802.1Xの3者の構成とEAP・RADIUS</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#222"/></marker></defs>
+<g stroke="#222" stroke-width="1.5">
+<rect x="4" y="16" width="136" height="54" rx="6" fill="#f6f8fa"/>
+<rect x="158" y="16" width="164" height="54" rx="6" fill="#fff1e5"/>
+<rect x="340" y="16" width="136" height="54" rx="6" fill="#ddf4ff"/>
+<g stroke-dasharray="5 4">
+<line x1="72" y1="70" x2="72" y2="196"/>
+<line x1="240" y1="70" x2="240" y2="196"/>
+<line x1="408" y1="70" x2="408" y2="196"/>
+</g>
+</g>
+<g font-size="15" fill="#222" text-anchor="middle">
+<text x="72" y="38" font-weight="bold">サプリカント</text>
+<text x="72" y="59">端末</text>
+<text x="240" y="38" font-weight="bold">オーセンティケータ</text>
+<text x="240" y="59">スイッチ・AP</text>
+<text x="408" y="38" font-weight="bold">認証サーバ</text>
+<text x="408" y="59">RADIUSサーバ</text>
+</g>
+<g stroke="#222" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)">
+<line x1="76" y1="116" x2="236" y2="116"/>
+<line x1="244" y1="116" x2="404" y2="116"/>
+</g>
+<g font-size="16" font-weight="bold" text-anchor="middle">
+<text x="156" y="106" fill="#8250df">EAP</text>
+<text x="324" y="106" fill="#1f6feb">RADIUS</text>
+</g>
+<g font-size="15" fill="#222" text-anchor="middle">
+<text x="156" y="140">EAP-TLS・PEAPなど</text>
+<text x="324" y="140">EAPを入れて運ぶ</text>
+</g>
+<rect x="136" y="158" width="208" height="30" rx="6" fill="#fff" stroke="#bc4c00" stroke-width="2"/>
+<text x="240" y="179" font-size="15" fill="#bc4c00" text-anchor="middle" font-weight="bold">認証が通るとポートを開く</text>
+<text x="240" y="224" font-size="15" fill="#222" text-anchor="middle">RADIUS：UDP 1812（認証）／1813（アカウンティング）</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 268" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>スタックとキューの出し入れ</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker>
+</defs>
+<path d="M56,62 V204 H144 V62" fill="none" stroke="#222" stroke-width="2.5"/>
+<rect x="62" y="160" width="76" height="40" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="100" y="187" font-size="18" text-anchor="middle" fill="#222">1</text>
+<rect x="62" y="116" width="76" height="40" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="100" y="143" font-size="18" text-anchor="middle" fill="#222">2</text>
+<rect x="62" y="72" width="76" height="40" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="100" y="99" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">3</text>
+<line x1="76" y1="18" x2="76" y2="62" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="124" y1="64" x2="124" y2="20" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)"/>
+<text x="68" y="36" font-size="16" text-anchor="end" fill="#222">push</text>
+<text x="132" y="36" font-size="16" fill="#1f6feb">pop</text>
+<text x="100" y="232" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">スタック（LIFO）</text>
+<text x="100" y="256" font-size="15" text-anchor="middle" fill="#222">後に入れた 3 が先に出る</text>
+<line x1="262" y1="96" x2="438" y2="96" stroke="#222" stroke-width="2.5"/>
+<line x1="262" y1="144" x2="438" y2="144" stroke="#222" stroke-width="2.5"/>
+<rect x="286" y="100" width="40" height="40" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<text x="306" y="127" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">1</text>
+<rect x="330" y="100" width="40" height="40" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="350" y="127" font-size="18" text-anchor="middle" fill="#222">2</text>
+<rect x="374" y="100" width="40" height="40" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="394" y="127" font-size="18" text-anchor="middle" fill="#222">3</text>
+<line x1="474" y1="120" x2="436" y2="120" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="270" y1="120" x2="226" y2="120" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)"/>
+<text x="448" y="84" font-size="16" text-anchor="middle" fill="#222">入れる</text>
+<text x="246" y="84" font-size="16" text-anchor="middle" fill="#1f6feb">取り出す</text>
+<text x="350" y="232" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">キュー（FIFO）</text>
+<text x="350" y="256" font-size="15" text-anchor="middle" fill="#222">先に入れた 1 が先に出る</text>
+<line x1="200" y1="20" x2="200" y2="262" stroke="#222" stroke-width="1.5" stroke-dasharray="2 4"/>
+</svg>

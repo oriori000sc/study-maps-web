@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>OSI参照モデルの7層とTCP/IPの4層の対応</title>
+<g font-size="16" font-weight="bold" fill="#222" text-anchor="middle">
+<text x="88" y="24">OSI参照モデル</text>
+<text x="260" y="24">TCP/IP</text>
+<text x="413" y="24">プロトコルの例</text>
+</g>
+<g stroke="#222" stroke-width="1.5">
+<rect x="6" y="36" width="164" height="36" fill="#ddf4ff"/>
+<rect x="6" y="72" width="164" height="36" fill="#ddf4ff"/>
+<rect x="6" y="108" width="164" height="36" fill="#ddf4ff"/>
+<rect x="6" y="144" width="164" height="36" fill="#dafbe1"/>
+<rect x="6" y="180" width="164" height="36" fill="#fff1e5"/>
+<rect x="6" y="216" width="164" height="36" fill="#fbefff"/>
+<rect x="6" y="252" width="164" height="36" fill="#fbefff"/>
+<rect x="182" y="36" width="156" height="108" fill="#ddf4ff"/>
+<rect x="182" y="144" width="156" height="36" fill="#dafbe1"/>
+<rect x="182" y="180" width="156" height="36" fill="#fff1e5"/>
+<rect x="182" y="216" width="156" height="72" fill="#fbefff"/>
+<rect x="350" y="36" width="126" height="108" fill="#f6f8fa"/>
+<rect x="350" y="144" width="126" height="36" fill="#f6f8fa"/>
+<rect x="350" y="180" width="126" height="36" fill="#f6f8fa"/>
+<rect x="350" y="216" width="126" height="72" fill="#f6f8fa"/>
+</g>
+<g font-size="15" fill="#222">
+<text x="12" y="59">7 アプリケーション</text>
+<text x="12" y="95">6 プレゼンテーション</text>
+<text x="12" y="131">5 セション</text>
+<text x="12" y="167">4 トランスポート</text>
+<text x="12" y="203">3 ネットワーク</text>
+<text x="12" y="239">2 データリンク</text>
+<text x="12" y="275">1 物理</text>
+</g>
+<g font-size="15" fill="#222" text-anchor="middle">
+<text x="260" y="95" font-weight="bold">アプリケーション層</text>
+<text x="260" y="167" font-weight="bold">トランスポート層</text>
+<text x="260" y="203" font-weight="bold">インターネット層</text>
+<text x="260" y="247" font-weight="bold">ネットワーク</text>
+<text x="260" y="267" font-weight="bold">インタフェース層</text>
+<text x="413" y="87">HTTP・SMTP</text>
+<text x="413" y="107">DNS</text>
+<text x="413" y="167">TCP・UDP</text>
+<text x="413" y="203">IP・ICMP</text>
+<text x="413" y="247">イーサネット</text>
+<text x="413" y="267">無線LAN</text>
+</g>
+</svg>

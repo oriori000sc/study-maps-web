@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>論理演算が1になる範囲（ベン図）</title>
+<path d="M60.0,27.8 A28,28 0 0 1 60.0,76.2 A28,28 0 0 1 60.0,27.8 Z" fill="#1f6feb" fill-opacity="0.35"/>
+<rect x="6" y="10" width="108" height="84" fill="none" stroke="#222" stroke-width="1.5"/>
+<circle cx="46" cy="52" r="28" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="74" cy="52" r="28" fill="none" stroke="#222" stroke-width="2"/>
+<text x="33" y="58" font-size="16" text-anchor="middle" fill="#222">A</text>
+<text x="87" y="58" font-size="16" text-anchor="middle" fill="#222">B</text>
+<text x="60" y="120" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">AND</text>
+<text x="60" y="144" font-size="15" text-anchor="middle" fill="#222">両方が1</text>
+<path d="M138,52 a28,28 0 1 0 56,0 a28,28 0 1 0 -56,0 Z M166,52 a28,28 0 1 0 56,0 a28,28 0 1 0 -56,0 Z" fill-rule="nonzero" fill="#1f6feb" fill-opacity="0.35"/>
+<rect x="126" y="10" width="108" height="84" fill="none" stroke="#222" stroke-width="1.5"/>
+<circle cx="166" cy="52" r="28" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="194" cy="52" r="28" fill="none" stroke="#222" stroke-width="2"/>
+<text x="153" y="58" font-size="16" text-anchor="middle" fill="#222">A</text>
+<text x="207" y="58" font-size="16" text-anchor="middle" fill="#222">B</text>
+<text x="180" y="120" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">OR</text>
+<text x="180" y="144" font-size="15" text-anchor="middle" fill="#222">どちらかが1</text>
+<path d="M258,52 a28,28 0 1 0 56,0 a28,28 0 1 0 -56,0 Z M286,52 a28,28 0 1 0 56,0 a28,28 0 1 0 -56,0 Z" fill-rule="evenodd" fill="#1f6feb" fill-opacity="0.35"/>
+<rect x="246" y="10" width="108" height="84" fill="none" stroke="#222" stroke-width="1.5"/>
+<circle cx="286" cy="52" r="28" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="314" cy="52" r="28" fill="none" stroke="#222" stroke-width="2"/>
+<text x="273" y="58" font-size="16" text-anchor="middle" fill="#222">A</text>
+<text x="327" y="58" font-size="16" text-anchor="middle" fill="#222">B</text>
+<text x="300" y="120" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">XOR</text>
+<text x="300" y="144" font-size="15" text-anchor="middle" fill="#222">異なるとき1</text>
+<path d="M366,10 H474 V94 H366 Z M378,52 a28,28 0 1 0 56,0 a28,28 0 1 0 -56,0 Z M420.0,27.8 A28,28 0 0 1 420.0,76.2 A28,28 0 0 1 420.0,27.8 Z" fill-rule="evenodd" fill="#1f6feb" fill-opacity="0.35"/>
+<rect x="366" y="10" width="108" height="84" fill="none" stroke="#222" stroke-width="1.5"/>
+<circle cx="406" cy="52" r="28" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="434" cy="52" r="28" fill="none" stroke="#222" stroke-width="2"/>
+<text x="393" y="58" font-size="16" text-anchor="middle" fill="#222">A</text>
+<text x="447" y="58" font-size="16" text-anchor="middle" fill="#222">B</text>
+<text x="420" y="120" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">A→B</text>
+<text x="420" y="144" font-size="15" text-anchor="middle" fill="#222">¬A∨B と同じ</text>
+<rect x="128" y="158" width="22" height="16" fill="#1f6feb" fill-opacity="0.35" stroke="#222" stroke-width="1.5"/>
+<text x="158" y="172" font-size="16" fill="#222">塗った部分で結果が 1（真）</text>
+</svg>
