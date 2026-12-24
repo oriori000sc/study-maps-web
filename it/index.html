@@ -334,7 +334,8 @@ h3.tt{font-size:16px;margin:22px 0 8px}
 .mid{font-size:12.5px;color:var(--ink2)}
 .mbody{position:relative;flex:1 1 auto;overflow:auto;background:var(--sf2);overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .mimg{display:block;width:100%;height:auto;background:#fff;cursor:zoom-in}
-:root[data-theme="dark"] .mimg{filter:invert(.88) hue-rotate(180deg)}
+:root[data-theme="dark"] .mimg,:root[data-theme="dark"] .ansimg{filter:invert(.88) hue-rotate(180deg)}
+.ansimg{height:2.4em;width:auto;vertical-align:middle;background:#fff;border-radius:4px}
 .mimg.z{width:200%;max-width:none;cursor:zoom-out}
 .mhint{margin:6px 12px 10px;font-size:12px;color:var(--ink2)}
 .noimg{padding:32px 20px;text-align:center}
@@ -1415,8 +1416,38 @@ var modal = $('modal'), mBody = $('mBody'), mQ = $('mQ'), mA = $('mA');
 var openQ = null, mMode = 'q', mScroll = { t: 0, l: 0 }, pendingMode = null, lastFocus = null;
 function noImg(e, msg) {
   var q = extLink(e.q, '公式の問題PDFを開く', 'btn');
-  if (M.imgNote && !e.img) msg = M.imgNote;
-  return '<div class="noimg"><p>' + esc(msg) + '</p>' + (q || '<p class="muted">公式PDFのリンクがありません。</p>') + '</div>';
+  var imp = '';
+  if (M.imgNote && !e.img) {
+    msg = M.imgNote;
+    if (M.localImport) imp = '<p><a class="btn" href="' + esc(M.localImport) + '">公式PDFをこの端末に取り込む</a></p><p class="muted">取り込むと、この端末の中で切り出した問題の画像と正答肢をここに表示します。</p>';
+  }
+  return '<div class="noimg"><p>' + esc(msg) + '</p>' + imp + (q || '<p class="muted">公式PDFのリンクがありません。</p>') + '</div>';
+}
+/* 公開版：この端末に取り込んだ問題の画像・正答肢（import.html が Cache Storage の local-images に保存する） */
+var localUrls = [];
+function localImg(e, kind) {
+  if (!M.localImport || !window.caches) return Promise.resolve(null);
+  return caches.open('local-images')
+    .then(function (c) { return c.match(new URL('local/' + kind + '/' + e.id + '.png', location.href).href); })
+    .then(function (r) { return r ? r.blob() : null; })
+    .then(function (b) { if (!b) return null; var u = URL.createObjectURL(b); localUrls.push(u); return u; })
+    .catch(function () { return null; });
+}
+function showLocal(e) {
+  localUrls.forEach(function (u) { URL.revokeObjectURL(u); });
+  localUrls = [];
+  localImg(e, 'q').then(function (u) {
+    if (!u || openQ !== e) return;
+    mQ.innerHTML = '<img class="mimg" alt="' + esc(exLabel(e)) + 'の問題" src="' + esc(u) + '"><p class="mhint">画像をタップすると2倍に拡大します（もう一度で戻ります）。この端末に取り込んだ公式PDFから切り出したものです。</p>';
+  });
+  e.localAns = false;
+  localImg(e, 'a').then(function (u) {
+    if (!u || openQ !== e) return;
+    e.localAns = true;
+    mA.innerHTML = '<div class="ansbox"><p class="anv">正解：<img class="ansimg" alt="正答肢" src="' + esc(u) + '"></p>' +
+      (extLink(e.a, '公式の解答PDFで確かめる', 'btn') || '') + '<p class="anote">正答肢は、この端末に取り込んだ公式PDF（合格基準点等）の表から切り出しています。注記のある問題は公式PDFで確かめてください。</p></div>';
+    $('mbA').hidden = false;
+  });
 }
 function openModal(e) {
   if (openQ === e && !modal.hidden) return;
@@ -1431,6 +1462,7 @@ function openModal(e) {
   mA.innerHTML = e.ans != null ? '<div class="ansbox"><p class="anv">正解：' + esc(e.ans) + '</p>' +
     (extLink(e.a, '公式の解答PDFで確かめる', 'btn') || '') + '<p class="anote">正解は公式の解答から転記しています。</p></div>' : '';
   $('mbA').hidden = e.ans == null;
+  if (!src && e.ans == null) showLocal(e);
   var cite = [];
   if (e.cite) cite.push(esc(e.cite));
   if (M.sourceNote) cite.push(esc(M.sourceNote));
@@ -1448,7 +1480,7 @@ function openModal(e) {
 }
 function setMode(m, init) {
   if (!openQ) return;
-  if (m === 'a' && openQ.ans == null) m = 'q';
+  if (m === 'a' && openQ.ans == null && !openQ.localAns) m = 'q';
   if (!init && m === mMode) return;
   if (!init && mMode === 'q') mScroll = { t: mBody.scrollTop, l: mBody.scrollLeft };
   mMode = m;
