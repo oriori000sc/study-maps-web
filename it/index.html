@@ -6,6 +6,34 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#1a7d55" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141815" media="(prefers-color-scheme: dark)">
+<script>
+/* 画面の色（自動・ライト・ダーク）。資格の一覧と各マップで共通に localStorage['studymaps-theme'] に保存する。
+   描画の前に <html data-theme="light|dark"> を決めて、ちらつきを防ぐ。 */
+(function () {
+  var K = 'studymaps-theme', d = document.documentElement;
+  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function mode() { var m; try { m = localStorage.getItem(K); } catch (e) { m = null; } return m === 'light' || m === 'dark' ? m : 'auto'; }
+  function apply() {
+    var m = mode(), t = m === 'auto' ? (mq && mq.matches ? 'dark' : 'light') : m;
+    d.setAttribute('data-theme', t);
+    d.setAttribute('data-theme-mode', m);
+    var ms = document.querySelectorAll('meta[name="theme-color"]');
+    for (var i = 0; i < ms.length; i++) { ms[i].setAttribute('content', t === 'dark' ? '#141815' : '#1a7d55'); ms[i].removeAttribute('media'); }
+    try { if (window.StudyMapsApp) window.StudyMapsApp.setDark(t === 'dark'); } catch (e) { /* アプリの外 */ }
+    try { document.dispatchEvent(new CustomEvent('studytheme', { detail: { mode: m, theme: t } })); } catch (e) { /* 古いブラウザ */ }
+  }
+  window.studyTheme = {
+    mode: mode,
+    set: function (m) { try { if (m === 'auto') localStorage.removeItem(K); else localStorage.setItem(K, m); } catch (e) { /* 保存できない */ } apply(); },
+    next: function () { var m = mode(); this.set(m === 'auto' ? 'light' : m === 'light' ? 'dark' : 'auto'); },
+    label: function (m) { return { auto: '自動', light: 'ライト', dark: 'ダーク' }[m || mode()]; }
+  };
+  apply();
+  if (mq) { if (mq.addEventListener) mq.addEventListener('change', apply); else if (mq.addListener) mq.addListener(apply); }
+  window.addEventListener('storage', function (e) { if (e.key === K) apply(); });
+  window.addEventListener('pageshow', apply);
+})();
+</script>
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
 <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
@@ -27,20 +55,20 @@
   --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac; --s6:#008a17;
   --halo:rgba(247,248,247,.92); --shadow:0 1px 2px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.06);
 }
-@media (prefers-color-scheme: dark){
-  :root{
-    color-scheme:dark;
-    --bg:#121413; --sf:#1b1e1d; --sf2:#242927; --ink:#e8ebe9; --ink2:#a3aca7;
-    --line:#2e3431; --line2:#4a524e; --mapbg:#101211; --area:#181b1a; --box:#222624;
-    --bd:rgba(232,235,233,.26); --edge:#7c8580;
-    --ac:#7eaaf5; --acink:#0d1626; --acw:rgba(126,170,245,.14); --hit:#fb923c;
-    --l1:#163a2c; --l2:#1f6047; --l3:#45b487; --l4:#a5efcd;
-    --t0:#e8ebe9; --t1:#e8ebe9; --t2:#e8ebe9; --t3:#0b1d15; --t4:#0b1d15;
-    --bar:#45b487; --okbg:#163a2c; --okink:#e8ebe9; --okbd:#1f6047;
-    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#0aac23;
-    --halo:rgba(24,27,26,.92); --shadow:0 1px 2px rgba(0,0,0,.4),0 4px 14px rgba(0,0,0,.3);
-  }
+/* ダーク（<html data-theme="dark">。共通の theme.html が自動・ライト・ダークから決める） */
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#121413; --sf:#1b1e1d; --sf2:#242927; --ink:#e8ebe9; --ink2:#a3aca7;
+  --line:#2e3431; --line2:#4a524e; --mapbg:#101211; --area:#181b1a; --box:#222624;
+  --bd:rgba(232,235,233,.26); --edge:#7c8580;
+  --ac:#7eaaf5; --acink:#0d1626; --acw:rgba(126,170,245,.14); --hit:#fb923c;
+  --l1:#163a2c; --l2:#1f6047; --l3:#45b487; --l4:#a5efcd;
+  --t0:#e8ebe9; --t1:#e8ebe9; --t2:#e8ebe9; --t3:#0b1d15; --t4:#0b1d15;
+  --bar:#45b487; --okbg:#163a2c; --okink:#e8ebe9; --okbd:#1f6047;
+  --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#0aac23;
+  --halo:rgba(24,27,26,.92); --shadow:0 1px 2px rgba(0,0,0,.4),0 4px 14px rgba(0,0,0,.3);
 }
+
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -66,6 +94,8 @@ h1{font-size:20px;line-height:1.3;margin:0}
 .sub{margin:2px 0 0;color:var(--ink2);font-size:13px}
 .back{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line2);border-radius:10px;color:var(--ink);text-decoration:none;font-size:14px;background:var(--sf)}
 .back:hover{background:var(--sf2)}
+.thm{cursor:pointer;font:inherit;font-size:14px;gap:6px}
+.thm::before{content:"◐";font-size:16px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 18px;flex:0 1 620px;min-width:0}
 .st{min-width:0}
 .stl{font-size:12px;color:var(--ink2);line-height:1.3}
@@ -304,6 +334,7 @@ h3.tt{font-size:16px;margin:22px 0 8px}
 .mid{font-size:12.5px;color:var(--ink2)}
 .mbody{position:relative;flex:1 1 auto;overflow:auto;background:var(--sf2);overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .mimg{display:block;width:100%;height:auto;background:#fff;cursor:zoom-in}
+:root[data-theme="dark"] .mimg{filter:invert(.88) hue-rotate(180deg)}
 .mimg.z{width:200%;max-width:none;cursor:zoom-out}
 .mhint{margin:6px 12px 10px;font-size:12px;color:var(--ink2)}
 .noimg{padding:32px 20px;text-align:center}
@@ -361,6 +392,7 @@ h3.tt{font-size:16px;margin:22px 0 8px}
   <div class="hrow">
     <div class="ttl"><h1 id="h1">知識マップ</h1><p class="sub" id="sub"></p></div>
     <div class="stats" id="stats"></div>
+    <button class="back thm" id="thm" type="button" aria-label="画面の色"></button>
     <a class="back" href="../index.html">資格の一覧</a>
   </div>
 </header>
@@ -1383,7 +1415,8 @@ var modal = $('modal'), mBody = $('mBody'), mQ = $('mQ'), mA = $('mA');
 var openQ = null, mMode = 'q', mScroll = { t: 0, l: 0 }, pendingMode = null, lastFocus = null;
 function noImg(e, msg) {
   var q = extLink(e.q, '公式の問題PDFを開く', 'btn');
-  return '<div class="noimg"><p>' + msg + '</p>' + (q || '<p class="muted">公式PDFのリンクがありません。</p>') + '</div>';
+  if (M.imgNote && !e.img) msg = M.imgNote;
+  return '<div class="noimg"><p>' + esc(msg) + '</p>' + (q || '<p class="muted">公式PDFのリンクがありません。</p>') + '</div>';
 }
 function openModal(e) {
   if (openQ === e && !modal.hidden) return;
@@ -1586,6 +1619,18 @@ window.addEventListener('storage', function (e) {
 load();
 buildMap();
 setColorMode(colorMode, false);
+/* 画面の色（自動 → ライト → ダーク） */
+function showTheme() {
+  var b = $('thm'); if (!b || !window.studyTheme) return;
+  var l = studyTheme.label();
+  b.textContent = l;
+  b.setAttribute('aria-label', '画面の色：' + l + '（押すと切り替え）');
+}
+if (window.studyTheme) {
+  $('thm').addEventListener('click', function () { studyTheme.next(); toast('画面の色：' + studyTheme.label()); });
+  document.addEventListener('studytheme', showTheme);
+  showTheme();
+} else { $('thm').hidden = true; }
 paint();
 applyFilters();
 renderStats();
