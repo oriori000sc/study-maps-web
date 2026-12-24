@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>鋼材の応力度−ひずみ曲線（降伏点・引張強さ・降伏比・ヤング係数）</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<line x1="60" y1="240" x2="462" y2="240" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="60" y1="240" x2="60" y2="30" stroke="#222" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="68" y="40" font-size="15" fill="#222">応力度</text>
+<text x="462" y="262" font-size="15" text-anchor="end" fill="#222">ひずみ</text>
+<path d="M60,240 L100,80 L150,80 C190,64 225,56 260,56 C290,56 312,60 330,68" fill="none" stroke="#1f6feb" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="338" y="64" font-size="15" fill="#1f6feb">高強度の鋼材</text>
+<path d="M60,240 L84,144 L150,144 C200,112 245,96 290,96 C325,96 350,104 370,118" fill="none" stroke="#222" stroke-width="2.5"/>
+<line x1="364" y1="112" x2="376" y2="124" stroke="#cf222e" stroke-width="2.5"/>
+<line x1="376" y1="112" x2="364" y2="124" stroke="#cf222e" stroke-width="2.5"/>
+<text x="384" y="126" font-size="15" fill="#cf222e">破断</text>
+<line x1="60" y1="144" x2="84" y2="144" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="60" y1="96" x2="290" y2="96" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="54" y="149" font-size="16" text-anchor="end" fill="#222">σ<tspan baseline-shift="sub" font-size="12">y</tspan></text>
+<text x="54" y="101" font-size="16" text-anchor="end" fill="#222">σ<tspan baseline-shift="sub" font-size="12">u</tspan></text>
+<text x="118" y="166" font-size="15" text-anchor="middle" fill="#222">降伏点</text>
+<text x="300" y="88" font-size="15" text-anchor="middle" fill="#222">引張強さ</text>
+<text x="84" y="206" font-size="15" fill="#222">傾き＝ヤング係数E</text>
+<text x="80" y="226" font-size="15" fill="#222">（鋼種によらず同じ）</text>
+<text x="240" y="280" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">降伏比＝σ<tspan baseline-shift="sub" font-size="12">y</tspan>/σ<tspan baseline-shift="sub" font-size="12">u</tspan>（小さいほど塑性変形能力が高い）</text>
+</svg>

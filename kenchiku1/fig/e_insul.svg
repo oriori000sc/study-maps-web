@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>単層壁の透過損失：質量則とコインシデンス効果</title>
+<line x1="60" y1="228" x2="462" y2="228" stroke="#222" stroke-width="1.5"/>
+<line x1="60" y1="228" x2="60" y2="34" stroke="#222" stroke-width="1.5"/>
+<line x1="80" y1="228" x2="80" y2="234" stroke="#222" stroke-width="1.5"/>
+<text x="80" y="250" font-size="15" text-anchor="middle" fill="#222">125</text>
+<line x1="150" y1="228" x2="150" y2="234" stroke="#222" stroke-width="1.5"/>
+<text x="150" y="250" font-size="15" text-anchor="middle" fill="#222">250</text>
+<line x1="220" y1="228" x2="220" y2="234" stroke="#222" stroke-width="1.5"/>
+<text x="220" y="250" font-size="15" text-anchor="middle" fill="#222">500</text>
+<line x1="290" y1="228" x2="290" y2="234" stroke="#222" stroke-width="1.5"/>
+<text x="290" y="250" font-size="15" text-anchor="middle" fill="#222">1k</text>
+<line x1="360" y1="228" x2="360" y2="234" stroke="#222" stroke-width="1.5"/>
+<text x="360" y="250" font-size="15" text-anchor="middle" fill="#222">2k</text>
+<line x1="430" y1="228" x2="430" y2="234" stroke="#222" stroke-width="1.5"/>
+<text x="430" y="250" font-size="15" text-anchor="middle" fill="#222">4k</text>
+<text x="255" y="274" font-size="15" text-anchor="middle" fill="#222">周波数（Hz）</text>
+<text x="8" y="24" font-size="15" fill="#222">透過損失（dB）</text>
+<line x1="62" y1="206.2" x2="452" y2="72.5" stroke="#1f6feb" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="62,218.2 65,217.1 68,216.1 71,215.1 74,214.1 77,213 80,212 83,211 86,209.9 89,208.9 92,207.9 95,206.9 98,205.8 101,204.8 104,203.8 107,202.7 110,201.7 113,200.7 116,199.7 119,198.6 122,197.6 125,196.6 128,195.5 131,194.5 134,193.5 137,192.5 140,191.4 143,190.4 146,189.4 149,188.3 152,187.3 155,186.3 158,185.3 161,184.2 164,183.2 167,182.2 170,181.1 173,180.1 176,179.1 179,178.1 182,177 185,176 188,175 191,173.9 194,172.9 197,171.9 200,170.9 203,169.8 206,168.8 209,167.8 212,166.7 215,165.7 218,164.7 221,163.7 224,162.6 227,161.6 230,160.6 233,159.5 236,158.5 239,157.5 242,156.5 245,155.4 248,154.4 251,153.4 254,152.3 257,151.3 260,150.3 263,149.3 266,148.2 269,147.2 272,146.2 275,145.2 278,144.1 281,143.1 284,142.1 287,141.1 290,140.2 293,139.3 296,138.4 299,137.7 302,137 305,136.5 308,136.3 311,136.3 314,136.6 317,137.3 320,138.5 323,140.2 326,142.4 329,145.1 332,148.2 335,151.7 338,155.5 341,159.4 344,163.1 347,166.5 350,169.3 353,171.3 356,172.3 359,172.3 362,171.1 365,168.7 368,165.3 371,160.9 374,155.8 377,150.3 380,144.4 383,138.5 386,132.7 389,127.2 392,122.2 395,117.6 398,113.5 401,110 404,106.9 407,104.2 410,102 413,100 416,98.3 419,96.8 422,95.4 425,94.1 428,93 431,91.8 434,90.7 437,89.7 440,88.6 443,87.6 446,86.5 449,85.5 452,84.5" fill="none" stroke="#cf222e" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="150,176 150,152 220,152" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="144" y="170" font-size="15" text-anchor="end" fill="#222">＋6dB</text>
+<text x="185" y="144" font-size="15" text-anchor="middle" fill="#222">2倍</text>
+<text x="226" y="70" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f6feb">質量則（周波数・面密度が2倍で約＋6dB）</text>
+<text x="470" y="128" font-size="15" text-anchor="end" font-weight="bold" fill="#cf222e">実際の壁</text>
+<text x="360" y="196" font-size="15" text-anchor="middle" fill="#cf222e">コインシデンス効果</text>
+</svg>

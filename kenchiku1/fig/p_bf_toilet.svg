@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 284" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>便房の側壁の操作部：紙巻器の直上に洗浄ボタン、同じ高さの後方に呼出しボタン</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect x="60" y="30" width="352" height="220" fill="#f6f8fa"/>
+<text x="76" y="54" font-size="15" fill="#222">便器の横の壁を見た図</text>
+<line x1="412" y1="24" x2="412" y2="250" stroke="#222" stroke-width="2.5"/>
+<text x="420" y="140" font-size="15" fill="#222">背</text>
+<text x="420" y="160" font-size="15" fill="#222">面</text>
+<text x="420" y="180" font-size="15" fill="#222">の</text>
+<text x="420" y="200" font-size="15" fill="#222">壁</text>
+<line x1="40" y1="250" x2="412" y2="250" stroke="#222" stroke-width="2.5"/>
+<path d="M306,182 C306,212 326,220 340,222 L340,250 H392 V182 Z" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="392" y="158" width="20" height="36" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="300" y="174" width="96" height="8" rx="3" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="356" y="210" font-size="15" text-anchor="middle" fill="#222">便器</text>
+<rect x="262" y="142" width="30" height="18" rx="3" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="277" cy="155" r="7" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="254" y="158" font-size="16" font-weight="bold" text-anchor="end" fill="#222">紙巻器</text>
+<line x1="277" y1="102" x2="277" y2="142" stroke="#1f6feb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="269" y="128" font-size="15" text-anchor="end" fill="#1f6feb">直上</text>
+<rect x="269" y="84" width="16" height="16" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="261" y="98" font-size="16" font-weight="bold" text-anchor="end" fill="#1f6feb">洗浄ボタン</text>
+<line x1="287" y1="92" x2="349" y2="92" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="318" y="118" font-size="15" text-anchor="middle" fill="#cf222e">同じ高さ</text>
+<rect x="351" y="84" width="16" height="16" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<text x="359" y="74" font-size="16" font-weight="bold" text-anchor="middle" fill="#cf222e">呼出しボタン</text>
+<line x1="90" y1="268" x2="390" y2="268" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="64" y="274" font-size="15" fill="#222">前</text>
+<text x="394" y="274" font-size="15" fill="#222">後方</text>
+</svg>

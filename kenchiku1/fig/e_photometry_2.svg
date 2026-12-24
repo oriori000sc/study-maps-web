@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>点光源の逆2乗の法則と入射角の余弦則</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker>
+</defs>
+<text x="115" y="24" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">逆2乗の法則</text>
+<path d="M115,52 L65,190 L165,190 Z" fill="#fff1e5" stroke-linejoin="round"/>
+<line x1="115" y1="52" x2="65" y2="190" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="115" y1="52" x2="165" y2="190" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="115" cy="52" r="7" fill="#bc4c00"/>
+<line x1="90" y1="121" x2="140" y2="121" stroke="#222" stroke-width="2.5"/>
+<line x1="65" y1="190" x2="165" y2="190" stroke="#222" stroke-width="2.5"/>
+<line x1="36" y1="52" x2="36" y2="121" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<line x1="16" y1="52" x2="16" y2="190" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="44" y="94" font-size="16" fill="#222">r</text>
+<text x="22" y="160" font-size="16" fill="#222">2r</text>
+<text x="148" y="126" font-size="15" fill="#222">照度 E</text>
+<text x="115" y="214" font-size="15" text-anchor="middle" fill="#222">面積4倍 → 照度 E/4</text>
+<text x="115" y="254" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">E＝I/r<tspan baseline-shift="super" font-size="12">2</tspan></text>
+<line x1="240" y1="20" x2="240" y2="240" stroke="#222" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text x="360" y="24" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">入射角の余弦則</text>
+<line x1="255" y1="190" x2="470" y2="190" stroke="#222" stroke-width="2.5"/>
+<line x1="400" y1="190" x2="400" y2="92" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="300" y1="52" x2="396" y2="184.4" stroke="#bc4c00" stroke-width="2" marker-end="url(#aho)"/>
+<circle cx="300" cy="52" r="7" fill="#bc4c00"/>
+<circle cx="400" cy="190" r="4" fill="#222"/>
+<path d="M400,154 A36,36 0 0 0 378.9,160.8" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="380.6" y="144.4" font-size="16" text-anchor="middle" fill="#222">θ</text>
+<text x="406" y="112" font-size="15" fill="#222">法線</text>
+<text x="336" y="130" font-size="16" text-anchor="end" fill="#222">r</text>
+<text x="400" y="212" font-size="16" text-anchor="middle" fill="#222">P</text>
+<text x="360" y="254" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">E＝I cosθ/r<tspan baseline-shift="super" font-size="12">2</tspan></text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>門形ラーメン（ピン・ローラー支持）に水平力Pが作用するときの反力とM図</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<polyline points="70,210 70,90 200,90 200,210" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="70,210 60.2,224 79.8,224" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="56" y1="224" x2="84" y2="224" stroke="#222" stroke-width="2"/>
+<line x1="59" y1="224" x2="54.1" y2="231" stroke="#222" stroke-width="1.5"/>
+<line x1="67" y1="224" x2="62.1" y2="231" stroke="#222" stroke-width="1.5"/>
+<line x1="75" y1="224" x2="70.1" y2="231" stroke="#222" stroke-width="1.5"/>
+<line x1="83" y1="224" x2="78.1" y2="231" stroke="#222" stroke-width="1.5"/>
+<polygon points="200,210 190.2,224 209.8,224" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="194.4" cy="228" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="205.6" cy="228" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<line x1="186" y1="232" x2="214" y2="232" stroke="#222" stroke-width="2"/>
+<line x1="189" y1="232" x2="184.1" y2="239" stroke="#222" stroke-width="1.5"/>
+<line x1="197" y1="232" x2="192.1" y2="239" stroke="#222" stroke-width="1.5"/>
+<line x1="205" y1="232" x2="200.1" y2="239" stroke="#222" stroke-width="1.5"/>
+<line x1="213" y1="232" x2="208.1" y2="239" stroke="#222" stroke-width="1.5"/>
+<line x1="14" y1="90" x2="66" y2="90" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="34" y="82" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">P</text>
+<line x1="58" y1="217" x2="20" y2="217" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="36" y="208" font-size="16" text-anchor="middle" fill="#cf222e">P</text>
+<line x1="70" y1="236" x2="70" y2="276" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="78" y="268" font-size="16" fill="#cf222e">Ph/l</text>
+<line x1="200" y1="284" x2="200" y2="246" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="208" y="274" font-size="16" fill="#cf222e">Ph/l</text>
+<line x1="70" y1="64" x2="200" y2="64" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="135" y="58" font-size="18" text-anchor="middle" fill="#222" font-style="italic">l</text>
+<line x1="226" y1="90" x2="226" y2="210" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="232" y="156.3" font-size="18" fill="#222" font-style="italic">h</text>
+<text x="130" y="28" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">荷重と反力</text>
+<polygon points="295,210 295,90 347,90" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2" fill-opacity="0.8"/>
+<polygon points="295,90 295,142 425,90" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2" fill-opacity="0.8"/>
+<polyline points="295,210 295,90 425,90 425,210" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="295,210 285.2,224 304.8,224" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="281" y1="224" x2="309" y2="224" stroke="#222" stroke-width="2"/>
+<line x1="284" y1="224" x2="279.1" y2="231" stroke="#222" stroke-width="1.5"/>
+<line x1="292" y1="224" x2="287.1" y2="231" stroke="#222" stroke-width="1.5"/>
+<line x1="300" y1="224" x2="295.1" y2="231" stroke="#222" stroke-width="1.5"/>
+<line x1="308" y1="224" x2="303.1" y2="231" stroke="#222" stroke-width="1.5"/>
+<polygon points="425,210 415.2,224 434.8,224" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="419.4" cy="228" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="430.6" cy="228" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<line x1="411" y1="232" x2="439" y2="232" stroke="#222" stroke-width="2"/>
+<line x1="414" y1="232" x2="409.1" y2="239" stroke="#222" stroke-width="1.5"/>
+<line x1="422" y1="232" x2="417.1" y2="239" stroke="#222" stroke-width="1.5"/>
+<line x1="430" y1="232" x2="425.1" y2="239" stroke="#222" stroke-width="1.5"/>
+<line x1="438" y1="232" x2="433.1" y2="239" stroke="#222" stroke-width="1.5"/>
+<text x="353" y="134" font-size="17" fill="#1f6feb" font-weight="bold">Ph</text>
+<text x="433" y="160" font-size="17" fill="#1f6feb" font-weight="bold">0</text>
+<text x="303" y="206" font-size="17" fill="#1f6feb" font-weight="bold">0</text>
+<text x="360" y="28" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">M図（引張側に描く）</text>
+<text x="360" y="262" font-size="16" text-anchor="middle" fill="#1f6feb">ローラー側の柱はM＝0</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 312" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>地震層せん断力係数の分布A_iと地震層せん断力Q_iの高さ方向の分布</title>
+<rect x="26" y="222" width="74" height="40" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<rect x="26" y="182" width="74" height="40" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<rect x="26" y="142" width="74" height="40" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<rect x="26" y="102" width="74" height="40" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<rect x="26" y="62" width="74" height="40" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<text x="63" y="248" font-size="15" text-anchor="middle" fill="#222">1階</text>
+<text x="63" y="88" font-size="15" text-anchor="middle" fill="#222">最上階</text>
+<line x1="14" y1="262" x2="112" y2="262" stroke="#222" stroke-width="2"/>
+<line x1="17" y1="262" x2="12.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="25" y1="262" x2="20.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="33" y1="262" x2="28.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="41" y1="262" x2="36.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="49" y1="262" x2="44.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="57" y1="262" x2="52.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="65" y1="262" x2="60.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="73" y1="262" x2="68.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="81" y1="262" x2="76.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="89" y1="262" x2="84.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="97" y1="262" x2="92.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="105" y1="262" x2="100.1" y2="269" stroke="#222" stroke-width="1.5"/>
+<line x1="104" y1="222" x2="466" y2="222" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="104" y1="182" x2="466" y2="182" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="104" y1="142" x2="466" y2="142" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="104" y1="102" x2="466" y2="102" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="104" y1="62" x2="466" y2="62" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="150" y1="262" x2="150" y2="52" stroke="#222" stroke-width="1.5"/>
+<line x1="210" y1="266" x2="210" y2="56" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="210" y="280" font-size="15" text-anchor="middle" fill="#222">1.0</text>
+<polyline points="150,262 210,262 210,222 220,222 220,182 231.6,182 231.6,142 247,142 247,102 273.7,102 273.7,62 150,62" fill="none" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="281.7" y="88" font-size="15" fill="#1f6feb" font-weight="bold">T長</text>
+<polyline points="150,262 210,262 210,222 216,222 216,182 223.1,182 223.1,142 232.4,142 232.4,102 248.6,102 248.6,62 150,62" fill="none" stroke="#1f6feb" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="240.6" y="88" font-size="15" text-anchor="end" fill="#1f6feb" font-weight="bold">T短</text>
+<text x="215" y="36" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">A<tspan baseline-shift="sub" font-size="12">i</tspan>（C<tspan baseline-shift="sub" font-size="12">i</tspan>の分布）</text>
+<text x="215" y="302" font-size="15" text-anchor="middle" fill="#1f6feb">上の階ほど大きい</text>
+<line x1="320" y1="262" x2="320" y2="52" stroke="#222" stroke-width="1.5"/>
+<rect x="320" y="228" width="130" height="28" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<rect x="320" y="188" width="121.3" height="28" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<rect x="320" y="148" width="106.1" height="28" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<rect x="320" y="108" width="84" height="28" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<rect x="320" y="68" width="53.6" height="28" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="392" y="36" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Q<tspan baseline-shift="sub" font-size="12">i</tspan>＝C<tspan baseline-shift="sub" font-size="12">i</tspan>Σw<tspan baseline-shift="sub" font-size="12">i</tspan></text>
+<text x="392" y="302" font-size="15" text-anchor="middle" fill="#bc4c00">下の階ほど大きい</text>
+</svg>

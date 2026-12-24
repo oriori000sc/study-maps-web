@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>給水方式の比較（直結直圧・直結増圧・高置水槽・ポンプ直送）</title>
+<defs>
+<marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker>
+</defs>
+<line x1="240" y1="8" x2="240" y2="352" stroke="#222" stroke-width="1.5" stroke-dasharray="3 5"/>
+<line x1="8" y1="180" x2="472" y2="180" stroke="#222" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text x="12" y="24" font-size="16" font-weight="bold" fill="#222">水道直結直圧方式</text>
+<text x="12" y="46" font-size="15" fill="#222">本管の水圧だけ</text>
+<rect x="130" y="70" width="90" height="76" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="130" y1="96" x2="220" y2="96" stroke="#222" stroke-width="1.5"/>
+<line x1="130" y1="121" x2="220" y2="121" stroke="#222" stroke-width="1.5"/>
+<line x1="8" y1="146" x2="232" y2="146" stroke="#222" stroke-width="2"/>
+<circle cx="24" cy="160" r="7" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="36" y="166" font-size="15" fill="#222">本管</text>
+<polyline points="24,153 24,136 175,136 175,80" fill="none" stroke="#1f6feb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="175" y1="90" x2="195" y2="90" stroke="#1f6feb" stroke-width="2"/>
+<line x1="175" y1="115" x2="195" y2="115" stroke="#1f6feb" stroke-width="2"/>
+<text x="252" y="24" font-size="16" font-weight="bold" fill="#222">水道直結増圧方式</text>
+<text x="252" y="46" font-size="15" fill="#222">増圧ポンプで加圧</text>
+<rect x="370" y="70" width="90" height="76" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="370" y1="96" x2="460" y2="96" stroke="#222" stroke-width="1.5"/>
+<line x1="370" y1="121" x2="460" y2="121" stroke="#222" stroke-width="1.5"/>
+<line x1="248" y1="146" x2="472" y2="146" stroke="#222" stroke-width="2"/>
+<circle cx="264" cy="160" r="7" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="276" y="166" font-size="15" fill="#222">本管</text>
+<polyline points="264,153 264,136 415,136 415,80" fill="none" stroke="#1f6feb" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="322" cy="136" r="10" fill="#fff" stroke="#1f6feb" stroke-width="2"/>
+<text x="322" y="141" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f6feb">P</text>
+<line x1="415" y1="90" x2="435" y2="90" stroke="#1f6feb" stroke-width="2"/>
+<line x1="415" y1="115" x2="435" y2="115" stroke="#1f6feb" stroke-width="2"/>
+<text x="12" y="204" font-size="16" font-weight="bold" fill="#222">高置水槽方式</text>
+<text x="12" y="226" font-size="15" fill="#222">重力で給水</text>
+<rect x="130" y="250" width="90" height="76" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="130" y1="276" x2="220" y2="276" stroke="#222" stroke-width="1.5"/>
+<line x1="130" y1="301" x2="220" y2="301" stroke="#222" stroke-width="1.5"/>
+<line x1="8" y1="326" x2="232" y2="326" stroke="#222" stroke-width="2"/>
+<circle cx="24" cy="340" r="7" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="36" y="346" font-size="15" fill="#222">本管</text>
+<polyline points="24,333 24,304 40,304" fill="none" stroke="#1f6feb" stroke-width="2" stroke-linejoin="round"/>
+<rect x="40" y="292" width="52" height="34" fill="#ddf4ff" stroke="#222" stroke-width="2"/>
+<text x="66" y="315" font-size="15" text-anchor="middle" fill="#222">受水槽</text>
+<line x1="92" y1="318" x2="99" y2="318" stroke="#1f6feb" stroke-width="2"/>
+<circle cx="108" cy="318" r="9" fill="#fff" stroke="#1f6feb" stroke-width="2"/>
+<text x="108" y="323" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f6feb">P</text>
+<polyline points="117,318 122,318 122,238 150,238" fill="none" stroke="#1f6feb" stroke-width="2" stroke-linejoin="round"/>
+<rect x="150" y="228" width="46" height="22" fill="#ddf4ff" stroke="#222" stroke-width="2"/>
+<text x="173" y="222" font-size="15" text-anchor="middle" fill="#222">高置水槽</text>
+<line x1="175" y1="250" x2="175" y2="320" stroke="#1f6feb" stroke-width="2"/>
+<line x1="175" y1="280" x2="175" y2="312" stroke="#1f6feb" stroke-width="2" marker-end="url(#ahb)"/>
+<line x1="175" y1="270" x2="195" y2="270" stroke="#1f6feb" stroke-width="2"/>
+<line x1="175" y1="295" x2="195" y2="295" stroke="#1f6feb" stroke-width="2"/>
+<line x1="175" y1="320" x2="195" y2="320" stroke="#1f6feb" stroke-width="2"/>
+<text x="252" y="204" font-size="16" font-weight="bold" fill="#222">ポンプ直送方式</text>
+<text x="252" y="226" font-size="15" fill="#222">ポンプで直接送る</text>
+<rect x="370" y="250" width="90" height="76" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="370" y1="276" x2="460" y2="276" stroke="#222" stroke-width="1.5"/>
+<line x1="370" y1="301" x2="460" y2="301" stroke="#222" stroke-width="1.5"/>
+<line x1="248" y1="326" x2="472" y2="326" stroke="#222" stroke-width="2"/>
+<circle cx="264" cy="340" r="7" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="276" y="346" font-size="15" fill="#222">本管</text>
+<polyline points="264,333 264,304 280,304" fill="none" stroke="#1f6feb" stroke-width="2" stroke-linejoin="round"/>
+<rect x="280" y="292" width="52" height="34" fill="#ddf4ff" stroke="#222" stroke-width="2"/>
+<text x="306" y="315" font-size="15" text-anchor="middle" fill="#222">受水槽</text>
+<line x1="332" y1="318" x2="339" y2="318" stroke="#1f6feb" stroke-width="2"/>
+<circle cx="348" cy="318" r="9" fill="#fff" stroke="#1f6feb" stroke-width="2"/>
+<text x="348" y="323" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f6feb">P</text>
+<polyline points="357,318 415,318 415,260" fill="none" stroke="#1f6feb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="415" y1="270" x2="435" y2="270" stroke="#1f6feb" stroke-width="2"/>
+<line x1="415" y1="295" x2="435" y2="295" stroke="#1f6feb" stroke-width="2"/>
+</svg>

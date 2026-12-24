@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>建築物の高さと構造計算の方法</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<line x1="70" y1="276" x2="70" y2="24" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<text x="62" y="30" font-size="16" text-anchor="end" fill="#222">高さ</text>
+<rect x="80" y="30" width="388" height="64" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<rect x="80" y="94" width="388" height="80" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+<rect x="80" y="174" width="388" height="102" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<line x1="62" y1="94" x2="80" y2="94" stroke="#222" stroke-width="2"/>
+<line x1="62" y1="174" x2="80" y2="174" stroke="#222" stroke-width="2"/>
+<text x="58" y="99" font-size="16" text-anchor="end" fill="#222">60m</text>
+<text x="58" y="179" font-size="16" text-anchor="end" fill="#222">31m</text>
+<text x="274" y="58" font-size="17" font-weight="bold" text-anchor="middle" fill="#cf222e">時刻歴応答解析</text>
+<text x="274" y="82" font-size="15" text-anchor="middle" fill="#222">（国土交通大臣の認定が必要）</text>
+<text x="274" y="126" font-size="16" text-anchor="middle" fill="#222">保有水平耐力計算（ルート3）</text>
+<text x="274" y="152" font-size="16" text-anchor="middle" fill="#222">限界耐力計算　など</text>
+<text x="274" y="204" font-size="16" text-anchor="middle" fill="#222">許容応力度計算（ルート1）</text>
+<text x="274" y="230" font-size="16" text-anchor="middle" fill="#222">許容応力度等計算（ルート2）など</text>
+<text x="274" y="260" font-size="15" text-anchor="middle" fill="#1a7f37">木造（高さ16m超・地上4階以上）はルート2以上</text>
+</svg>

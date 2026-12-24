@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>延焼のおそれのある部分：隣地境界線・道路中心線から1階3m以下、2階以上5m以下</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect x="150" y="15" width="16" height="16" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<text x="172" y="29" font-size="15" fill="#222">延焼のおそれのある部分</text>
+<text x="4" y="29" font-size="15" fill="#222">隣地境界線</text>
+<text x="400" y="29" font-size="15" text-anchor="middle" fill="#222">道路中心線</text>
+<rect x="340" y="250" width="130" height="12" fill="#f6f8fa"/>
+<rect x="60" y="200" width="18" height="50" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<rect x="60" y="100" width="50" height="100" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<rect x="320" y="100" width="16" height="100" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<rect x="60" y="100" width="276" height="150" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="60" y1="200" x2="336" y2="200" stroke="#222" stroke-width="1.5"/>
+<line x1="60" y1="150" x2="336" y2="150" stroke="#222" stroke-width="1.5"/>
+<text x="200" y="232" font-size="16" text-anchor="middle" fill="#222">1階</text>
+<text x="200" y="182" font-size="16" text-anchor="middle" fill="#222">2階</text>
+<text x="200" y="132" font-size="16" text-anchor="middle" fill="#222">3階</text>
+<line x1="0" y1="250" x2="480" y2="250" stroke="#222" stroke-width="2"/>
+<line x1="30" y1="40" x2="30" y2="262" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="400" y1="40" x2="400" y2="262" stroke="#222" stroke-width="1.5" stroke-dasharray="12 4 3 4"/>
+<polyline points="78,250 78,200 110,200 110,40" fill="none" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polyline points="352,250 352,200 320,200 320,40" fill="none" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="32" y1="62" x2="108" y2="62" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="70" y="56" font-size="16" text-anchor="middle" fill="#222">5m</text>
+<line x1="322" y1="62" x2="398" y2="62" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="360" y="56" font-size="16" text-anchor="middle" fill="#222">5m</text>
+<line x1="32" y1="272" x2="76" y2="272" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="54" y="292" font-size="16" text-anchor="middle" fill="#222">3m</text>
+<line x1="354" y1="272" x2="398" y2="272" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="376" y="292" font-size="16" text-anchor="middle" fill="#222">3m</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 292" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>排煙上の無窓居室：天井から下方80cm以内の開放できる部分で判定</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect x="100" y="50" width="340" height="59" fill="#dafbe1"/>
+<line x1="100" y1="50" x2="460" y2="50" stroke="#222" stroke-width="2.5"/>
+<line x1="100" y1="240" x2="460" y2="240" stroke="#222" stroke-width="2.5"/>
+<line x1="100" y1="109" x2="440" y2="109" stroke="#1a7f37" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="250" y="86" font-size="16" text-anchor="middle" fill="#1a7f37">天井から下方80cm以内</text>
+<line x1="424" y1="52" x2="424" y2="107" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<rect x="97.5" y="30" width="5" height="40" fill="#222"/>
+<rect x="97.5" y="200" width="5" height="50" fill="#222"/>
+<rect x="94" y="70" width="12" height="39" fill="#1a7f37" stroke="#222" stroke-width="1.5"/>
+<rect x="94" y="109" width="12" height="91" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="92" y="44" font-size="15" text-anchor="end" fill="#222">開放できる窓</text>
+<text x="88" y="95" font-size="16" text-anchor="end" font-weight="bold" fill="#1a7f37">算入</text>
+<text x="88" y="160" font-size="15" text-anchor="end" fill="#222">算入しない</text>
+<text x="270" y="170" font-size="17" text-anchor="middle" fill="#222">居室（床面積 <tspan font-style="italic">A</tspan>）</text>
+<text x="240" y="276" font-size="16" text-anchor="middle" fill="#222">算入する部分の合計 ＜ <tspan font-style="italic">A</tspan>/50 → 排煙上の無窓居室</text>
+</svg>

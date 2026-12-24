@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>V形開先の各部の名称</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+</defs>
+<polygon points="30,100 175,100 230,194 230,220 30,220" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<polygon points="305,100 450,100 450,220 250,220 250,194" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="230" y1="194" x2="230" y2="220" stroke="#cf222e" stroke-width="2.5"/>
+<line x1="250" y1="194" x2="250" y2="220" stroke="#cf222e" stroke-width="2.5"/>
+<line x1="175" y1="100" x2="164.2" y2="81.6" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="305" y1="100" x2="315.8" y2="81.6" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M169.3,90.3 A140,140 0 0 1 310.7,90.3" fill="none" stroke="#1f6feb" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="240" y="60" font-size="18" font-weight="bold" fill="#1f6feb" text-anchor="middle">開先角度</text>
+<line x1="230" y1="194" x2="230" y2="108" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M230,134 A60,60 0 0 0 199.7,142.2" fill="none" stroke="#1a7f37" stroke-width="2.5"/>
+<line x1="176" y1="147" x2="211" y2="139" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="172" y="153" font-size="17" font-weight="bold" fill="#1a7f37" text-anchor="end">ベベル角度</text>
+<line x1="318" y1="207" x2="254" y2="207" stroke="#cf222e" stroke-width="1.5"/>
+<text x="322" y="213" font-size="17" font-weight="bold" fill="#cf222e">ルート面</text>
+<line x1="230" y1="223" x2="230" y2="250" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="223" x2="250" y2="250" stroke="#222" stroke-width="1.5"/>
+<line x1="196" y1="242" x2="229" y2="242" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="284" y1="242" x2="251" y2="242" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="190" y="248" font-size="17" font-weight="bold" fill="#222" text-anchor="end">ルート間隔</text>
+<text x="40" y="126" font-size="16" fill="#222">母材</text>
+<text x="440" y="126" font-size="16" fill="#222" text-anchor="end">母材</text>
+</svg>

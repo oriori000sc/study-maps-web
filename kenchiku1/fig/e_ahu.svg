@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>空調機の構成と給気温度・湿度の制御</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+</defs>
+<rect x="340" y="10" width="130" height="80" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<text x="405" y="56" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">室</text>
+<line x1="340" y1="46" x2="22" y2="46" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="24" y="36" font-size="15" fill="#222">排気</text>
+<text x="300" y="36" font-size="15" fill="#222">還気</text>
+<line x1="70" y1="46" x2="70" y2="186" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="14" y1="190" x2="78" y2="190" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="14" y="180" font-size="15" fill="#222">外気</text>
+<rect x="80" y="150" width="330" height="82" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<polyline points="115,158 127,164 115,170 127,176 115,182 127,188 115,194 127,200" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<rect x="190" y="158" width="28" height="40" fill="#ddf4ff" stroke="#222" stroke-width="2"/>
+<line x1="190" y1="166" x2="218" y2="166" stroke="#222" stroke-width="1.5"/>
+<line x1="190" y1="174" x2="218" y2="174" stroke="#222" stroke-width="1.5"/>
+<line x1="190" y1="182" x2="218" y2="182" stroke="#222" stroke-width="1.5"/>
+<line x1="190" y1="190" x2="218" y2="190" stroke="#222" stroke-width="1.5"/>
+<line x1="286" y1="158" x2="286" y2="172" stroke="#222" stroke-width="2"/>
+<circle cx="278" cy="182" r="2.5" fill="#1f6feb"/>
+<circle cx="286" cy="186" r="2.5" fill="#1f6feb"/>
+<circle cx="294" cy="182" r="2.5" fill="#1f6feb"/>
+<circle cx="282" cy="194" r="2.5" fill="#1f6feb"/>
+<circle cx="290" cy="194" r="2.5" fill="#1f6feb"/>
+<circle cx="369" cy="178" r="18" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="369" y1="178" x2="381.1" y2="185" stroke="#222" stroke-width="2"/>
+<line x1="369" y1="178" x2="356.9" y2="185" stroke="#222" stroke-width="2"/>
+<line x1="369" y1="178" x2="369" y2="164" stroke="#222" stroke-width="2"/>
+<text x="121" y="222" font-size="15" text-anchor="middle" fill="#222">フィルター</text>
+<text x="204" y="222" font-size="15" text-anchor="middle" fill="#222">コイル</text>
+<text x="286" y="222" font-size="15" text-anchor="middle" fill="#222">加湿器</text>
+<text x="369" y="222" font-size="15" text-anchor="middle" fill="#222">送風機</text>
+<line x1="130" y1="190" x2="150" y2="190" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="312" y1="190" x2="336" y2="190" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<polyline points="410,190 450,190 450,94" fill="none" stroke="#222" stroke-width="2.5" marker-end="url(#ah)" stroke-linejoin="round"/>
+<text x="442" y="122" font-size="15" text-anchor="end" fill="#222">給気</text>
+<circle cx="450" cy="160" r="10" fill="#fff" stroke="#cf222e" stroke-width="2"/>
+<text x="450" y="165" font-size="15" text-anchor="middle" font-weight="bold" fill="#cf222e">T</text>
+<polyline points="460,160 472,160 472,256 204,256 204,236" fill="none" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ahr)" stroke-linejoin="round"/>
+<text x="330" y="280" font-size="15" text-anchor="middle" fill="#cf222e">給気温度 → コイルの弁で流量を調節</text>
+<circle cx="286" cy="46" r="10" fill="#fff" stroke="#1f6feb" stroke-width="2"/>
+<text x="286" y="51" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f6feb">H</text>
+<line x1="286" y1="56" x2="286" y2="148" stroke="#1f6feb" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ahb)"/>
+<text x="296" y="104" font-size="15" fill="#1f6feb">還気の湿度</text>
+<text x="296" y="122" font-size="15" fill="#1f6feb">→ 加湿器を調節</text>
+</svg>

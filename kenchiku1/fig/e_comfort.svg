@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>PMVとPPDの関係</title>
+<defs>
+<marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+</defs>
+<rect x="228.3" y="40" width="63.3" height="210" fill="#dafbe1"/>
+<line x1="70.1" y1="250" x2="455.9" y2="250" stroke="#222" stroke-width="1.5"/>
+<line x1="70.1" y1="250" x2="70.1" y2="34" stroke="#222" stroke-width="1.5"/>
+<line x1="70.1" y1="250" x2="70.1" y2="256" stroke="#222" stroke-width="1.5"/>
+<text x="70.1" y="272" font-size="15" text-anchor="middle" fill="#222">−3</text>
+<line x1="133.4" y1="250" x2="133.4" y2="256" stroke="#222" stroke-width="1.5"/>
+<text x="133.4" y="272" font-size="15" text-anchor="middle" fill="#222">−2</text>
+<line x1="196.7" y1="250" x2="196.7" y2="256" stroke="#222" stroke-width="1.5"/>
+<text x="196.7" y="272" font-size="15" text-anchor="middle" fill="#222">−1</text>
+<line x1="260" y1="250" x2="260" y2="256" stroke="#222" stroke-width="1.5"/>
+<text x="260" y="272" font-size="15" text-anchor="middle" fill="#222">0</text>
+<line x1="323.3" y1="250" x2="323.3" y2="256" stroke="#222" stroke-width="1.5"/>
+<text x="323.3" y="272" font-size="15" text-anchor="middle" fill="#222">+1</text>
+<line x1="386.6" y1="250" x2="386.6" y2="256" stroke="#222" stroke-width="1.5"/>
+<text x="386.6" y="272" font-size="15" text-anchor="middle" fill="#222">+2</text>
+<line x1="449.9" y1="250" x2="449.9" y2="256" stroke="#222" stroke-width="1.5"/>
+<text x="449.9" y="272" font-size="15" text-anchor="middle" fill="#222">+3</text>
+<line x1="64.1" y1="229" x2="70.1" y2="229" stroke="#222" stroke-width="1.5"/>
+<text x="61.1" y="234" font-size="15" text-anchor="end" fill="#222">10</text>
+<line x1="64.1" y1="145" x2="70.1" y2="145" stroke="#222" stroke-width="1.5"/>
+<text x="61.1" y="150" font-size="15" text-anchor="end" fill="#222">50</text>
+<line x1="64.1" y1="40" x2="70.1" y2="40" stroke="#222" stroke-width="1.5"/>
+<text x="61.1" y="45" font-size="15" text-anchor="end" fill="#222">100</text>
+<line x1="70.1" y1="229" x2="449.9" y2="229" stroke="#222" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="10" y="30" font-size="15" fill="#222">PPD（%）</text>
+<text x="70.1" y="294" font-size="15" text-anchor="middle" fill="#222">寒い</text>
+<text x="449.9" y="294" font-size="15" text-anchor="middle" fill="#222">暑い</text>
+<text x="260" y="294" font-size="15" text-anchor="middle" fill="#222">PMV</text>
+<polyline points="70.1,41.9 73.3,42.4 76.4,43 79.6,43.7 82.8,44.6 85.9,45.6 89.1,46.9 92.3,48.3 95.4,49.9 98.6,51.7 101.8,53.8 104.9,56.1 108.1,58.7 111.2,61.5 114.4,64.7 117.6,68 120.7,71.7 123.9,75.6 127.1,79.8 130.2,84.2 133.4,88.8 136.6,93.6 139.7,98.7 142.9,103.9 146.1,109.3 149.2,114.7 152.4,120.3 155.6,126 158.7,131.7 161.9,137.4 165.1,143.1 168.2,148.8 171.4,154.4 174.5,160 177.7,165.4 180.9,170.8 184,176 187.2,181 190.4,185.9 193.5,190.6 196.7,195.1 199.9,199.5 203,203.6 206.2,207.5 209.4,211.2 212.5,214.6 215.7,217.9 218.9,220.9 222,223.6 225.2,226.2 228.3,228.5 231.5,230.6 234.7,232.5 237.8,234.1 241,235.6 244.2,236.8 247.3,237.8 250.5,238.5 253.7,239.1 256.8,239.4 260,239.5 263.2,239.4 266.3,239.1 269.5,238.5 272.7,237.8 275.8,236.8 279,235.6 282.2,234.1 285.3,232.5 288.5,230.6 291.6,228.5 294.8,226.2 298,223.6 301.1,220.9 304.3,217.9 307.5,214.6 310.6,211.2 313.8,207.5 317,203.6 320.1,199.5 323.3,195.1 326.5,190.6 329.6,185.9 332.8,181 336,176 339.1,170.8 342.3,165.4 345.5,160 348.6,154.4 351.8,148.8 354.9,143.1 358.1,137.4 361.3,131.7 364.4,126 367.6,120.3 370.8,114.7 373.9,109.3 377.1,103.9 380.3,98.7 383.4,93.6 386.6,88.8 389.8,84.2 392.9,79.8 396.1,75.6 399.3,71.7 402.4,68 405.6,64.7 408.8,61.5 411.9,58.7 415.1,56.1 418.2,53.8 421.4,51.7 424.6,49.9 427.7,48.3 430.9,46.9 434.1,45.6 437.2,44.6 440.4,43.7 443.6,43 446.7,42.4 449.9,41.9" fill="none" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="260" cy="239.5" r="4" fill="#cf222e"/>
+<text x="260" y="60" font-size="16" text-anchor="middle" font-weight="bold" fill="#1a7f37">推奨範囲 −0.5＜PMV＜＋0.5</text>
+<text x="260" y="80" font-size="15" text-anchor="middle" fill="#1a7f37">（PPD＜10%）</text>
+<text x="260" y="140" font-size="15" text-anchor="middle" fill="#cf222e">PMV＝0でも</text>
+<text x="260" y="160" font-size="15" text-anchor="middle" font-weight="bold" fill="#cf222e">PPDは約5%</text>
+<line x1="260" y1="168" x2="260" y2="231.5" stroke="#cf222e" stroke-width="1.5" marker-end="url(#ahr)"/>
+</svg>

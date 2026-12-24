@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>構造計算の方法と適用される仕様規定の範囲</title>
+<rect x="10" y="10" width="460" height="280" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<text x="24" y="36" font-size="17" font-weight="bold" fill="#222">仕様規定</text>
+<text x="24" y="62" font-size="15" fill="#222">保有水平耐力計算で外れる：RC造の柱の主筋の</text>
+<text x="24" y="82" font-size="15" fill="#222">断面積の和0.8%以上、主筋と帯筋の緊結　など</text>
+<rect x="24" y="96" width="432" height="180" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="38" y="122" font-size="17" font-weight="bold" fill="#bc4c00">保有水平耐力計算でも適用</text>
+<text x="38" y="148" font-size="15" fill="#222">限界耐力計算で外れる：特定天井、</text>
+<text x="38" y="168" font-size="15" fill="#222">ボルト等の相互間の中心距離（径の2.5倍以上）</text>
+<rect x="38" y="182" width="404" height="80" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="52" y="208" font-size="17" font-weight="bold" fill="#1a7f37">耐久性等関係規定（どの計算でも適用）</text>
+<text x="52" y="232" font-size="15" fill="#222">コンクリートの強度、かぶり厚さ、</text>
+<text x="52" y="252" font-size="15" fill="#222">木材の品質、構造部材の耐久、防腐措置　など</text>
+</svg>

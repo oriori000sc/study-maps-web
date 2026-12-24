@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>RC梁の断面と許容曲げモーメント（圧縮側コンクリートと引張鉄筋の偶力）</title>
+<defs><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<rect x="50" y="50" width="100" height="200" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<rect x="60" y="60" width="80" height="180" fill="none" stroke="#1f6feb" stroke-width="1.5" rx="4"/>
+<circle cx="72" cy="225" r="7" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="100" cy="225" r="7" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="128" cy="225" r="7" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="72" cy="75" r="5.5" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="128" cy="75" r="5.5" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="158" y="81" font-size="15" fill="#222">圧縮鉄筋</text>
+<text x="158" y="231" font-size="15" fill="#222">引張鉄筋a<tspan baseline-shift="sub" font-size="12">t</tspan></text>
+<line x1="50" y1="270" x2="150" y2="270" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="100" y="289" font-size="17" text-anchor="middle" fill="#222" font-style="italic">b</text>
+<line x1="30" y1="50" x2="30" y2="225" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<line x1="24" y1="225" x2="64" y2="225" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="24" y="142" font-size="17" text-anchor="end" fill="#222" font-style="italic">d</text>
+<line x1="44" y1="110" x2="300" y2="110" stroke="#222" stroke-width="1.5" stroke-dasharray="7 4"/>
+<text x="304" y="115" font-size="15" fill="#222">中立軸</text>
+<line x1="240" y1="50" x2="240" y2="250" stroke="#222" stroke-width="2"/>
+<polygon points="240,50 290,50 240,110" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<line x1="336" y1="72" x2="296" y2="72" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)"/>
+<text x="342" y="78" font-size="17" fill="#1f6feb" font-weight="bold">C</text>
+<line x1="244" y1="225" x2="300" y2="225" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="306" y="231" font-size="16" fill="#cf222e" font-weight="bold">T＝a<tspan baseline-shift="sub" font-size="12">t</tspan>f<tspan baseline-shift="sub" font-size="12">t</tspan></text>
+<line x1="360" y1="72" x2="430" y2="72" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="378" y1="225" x2="430" y2="225" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="424" y1="72" x2="424" y2="225" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="418" y="152" font-size="16" text-anchor="end" fill="#222">j＝7d/8</text>
+<text x="250" y="168" font-size="15" fill="#222">引張側の</text>
+<text x="250" y="188" font-size="15" fill="#222">コンクリートは無視</text>
+<text x="300" y="290" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">M＝a<tspan baseline-shift="sub" font-size="12">t</tspan>f<tspan baseline-shift="sub" font-size="12">t</tspan>j</text>
+<text x="240" y="28" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">引張鉄筋比が釣合い鉄筋比以下の梁</text>
+</svg>

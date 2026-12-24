@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>ガス圧接部のふくらみ・ずれ・偏心量</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+</defs>
+<path d="M30,72 L206,72 C214,72 216,58 226,58 L254,58 C264,58 266,72 274,72 L450,72 L450,108 L274,108 C266,108 264,122 254,122 L226,122 C216,122 214,108 206,108 L30,108 Z" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="240" y1="52" x2="240" y2="128" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="206" y1="68" x2="206" y2="34" stroke="#222" stroke-width="1.5"/>
+<line x1="274" y1="68" x2="274" y2="34" stroke="#222" stroke-width="1.5"/>
+<line x1="208" y1="40" x2="272" y2="40" stroke="#1f6feb" stroke-width="1.8" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="240" y="26" font-size="17" font-weight="bold" fill="#1f6feb" text-anchor="middle">長さ 1.1d以上</text>
+<line x1="258" y1="58" x2="320" y2="58" stroke="#222" stroke-width="1.5"/>
+<line x1="258" y1="122" x2="320" y2="122" stroke="#222" stroke-width="1.5"/>
+<line x1="312" y1="60" x2="312" y2="120" stroke="#1f6feb" stroke-width="1.8" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="320" y="96" font-size="17" font-weight="bold" fill="#1f6feb">直径 1.4d以上</text>
+<line x1="70" y1="74" x2="70" y2="106" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="78" y="96" font-size="17" font-style="italic" fill="#222">d</text>
+<text x="240" y="152" font-size="16" fill="#1a7f37" text-anchor="middle">不足 → 再加熱・加圧して修正</text>
+<line x1="10" y1="170" x2="470" y2="170" stroke="#222" stroke-width="1.5" stroke-dasharray="2 4"/>
+<text x="120" y="198" font-size="17" font-weight="bold" fill="#cf222e" text-anchor="middle">圧接面のずれ d/4以下</text>
+<path d="M15,232 L97,232 C103,232 105,222 112,222 L132,222 C139,222 141,232 147,232 L225,232 L225,260 L147,260 C141,260 139,270 132,270 L112,270 C105,270 103,260 97,260 L15,260 Z" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="122" y1="212" x2="122" y2="280" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="140" y1="212" x2="140" y2="280" stroke="#cf222e" stroke-width="2.5"/>
+<line x1="122" y1="286" x2="140" y2="286" stroke="#cf222e" stroke-width="2"/>
+<text x="116" y="292" font-size="15" fill="#cf222e" text-anchor="end">ずれ</text>
+<text x="146" y="294" font-size="15" fill="#cf222e">圧接面</text>
+<text x="116" y="216" font-size="15" fill="#222" text-anchor="end">頂部</text>
+<text x="360" y="198" font-size="17" font-weight="bold" fill="#cf222e" text-anchor="middle">偏心量 d/5以下</text>
+<path d="M255,226 L345,226 C349,226 350,218 356,218 L364,218 C370,218 371,236 375,236 L465,236 L465,264 L375,264 C371,264 370,272 364,272 L356,272 C350,272 349,254 345,254 L255,254 Z" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="250" y1="240" x2="342" y2="240" stroke="#1f6feb" stroke-width="1.5" stroke-dasharray="8 3 2 3"/>
+<line x1="378" y1="250" x2="470" y2="250" stroke="#1f6feb" stroke-width="1.5" stroke-dasharray="8 3 2 3"/>
+<line x1="378" y1="240" x2="452" y2="240" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="440" y1="222" x2="440" y2="239" stroke="#cf222e" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="440" y1="268" x2="440" y2="251" stroke="#cf222e" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="440" y="292" font-size="15" fill="#cf222e" text-anchor="middle">偏心量</text>
+<text x="300" y="292" font-size="15" fill="#1f6feb" text-anchor="middle">中心軸</text>
+<text x="240" y="332" font-size="16" fill="#bc4c00" text-anchor="middle">超えたもの → 切り取って再圧接</text>
+</svg>

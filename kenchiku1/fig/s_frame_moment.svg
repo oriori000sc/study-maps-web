@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>水平力を受ける柱脚固定の門形ラーメンのM図と柱・梁のせん断力</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<polygon points="110,250 70,250 110,192.2" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2" fill-opacity="0.85"/>
+<polygon points="110,192.2 160,120 110,120" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2" fill-opacity="0.85"/>
+<polygon points="110,120 110,170 240,120" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2" fill-opacity="0.85"/>
+<polygon points="240,120 370,70 370,120" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2" fill-opacity="0.85"/>
+<polygon points="370,120 420,120 370,192.2" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2" fill-opacity="0.85"/>
+<polygon points="370,192.2 330,250 370,250" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2" fill-opacity="0.85"/>
+<polyline points="110,250 110,120 370,120 370,250" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="92" y1="250" x2="128" y2="250" stroke="#222" stroke-width="2"/>
+<line x1="95" y1="250" x2="90.1" y2="257" stroke="#222" stroke-width="1.5"/>
+<line x1="103" y1="250" x2="98.1" y2="257" stroke="#222" stroke-width="1.5"/>
+<line x1="111" y1="250" x2="106.1" y2="257" stroke="#222" stroke-width="1.5"/>
+<line x1="119" y1="250" x2="114.1" y2="257" stroke="#222" stroke-width="1.5"/>
+<line x1="127" y1="250" x2="122.1" y2="257" stroke="#222" stroke-width="1.5"/>
+<line x1="352" y1="250" x2="388" y2="250" stroke="#222" stroke-width="2"/>
+<line x1="355" y1="250" x2="350.1" y2="257" stroke="#222" stroke-width="1.5"/>
+<line x1="363" y1="250" x2="358.1" y2="257" stroke="#222" stroke-width="1.5"/>
+<line x1="371" y1="250" x2="366.1" y2="257" stroke="#222" stroke-width="1.5"/>
+<line x1="379" y1="250" x2="374.1" y2="257" stroke="#222" stroke-width="1.5"/>
+<line x1="387" y1="250" x2="382.1" y2="257" stroke="#222" stroke-width="1.5"/>
+<line x1="34" y1="120" x2="104" y2="120" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="22" y="110" font-size="16" fill="#222" font-weight="bold">P＝180kN</text>
+<text x="170" y="168" font-size="17" fill="#1f6feb" font-weight="bold">200</text>
+<text x="66" y="244" font-size="17" text-anchor="end" fill="#1f6feb" font-weight="bold">160</text>
+<text x="396" y="102" font-size="17" fill="#1f6feb" font-weight="bold">200</text>
+<text x="324" y="244" font-size="17" text-anchor="end" fill="#1f6feb" font-weight="bold">160</text>
+<text x="380" y="216" font-size="16" fill="#222">h＝4m</text>
+<text x="240" y="236" font-size="16" text-anchor="middle" fill="#222">l＝8m</text>
+<line x1="128" y1="272" x2="90" y2="272" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="84" y="278" font-size="16" text-anchor="end" fill="#cf222e">Q＝90</text>
+<line x1="110" y1="282" x2="110" y2="312" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="118" y="306" font-size="16" fill="#cf222e">N＝50（引張）</text>
+<line x1="388" y1="272" x2="350" y2="272" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="344" y="278" font-size="16" text-anchor="end" fill="#cf222e">Q＝90</text>
+<line x1="370" y1="314" x2="370" y2="284" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="362" y="306" font-size="16" text-anchor="end" fill="#cf222e">N＝50（圧縮）</text>
+<text x="240" y="24" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">M図（kN·m）は引張側に描く</text>
+<text x="240" y="52" font-size="15" text-anchor="middle" fill="#222">柱のQ＝(200＋160)/4＝90　梁のQ＝(200＋200)/8＝50</text>
+</svg>

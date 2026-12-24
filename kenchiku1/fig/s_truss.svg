@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 352" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>平行弦トラスの切断法（斜材・上弦材・下弦材の軸力）</title>
+<defs><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<line x1="128" y1="130" x2="352" y2="130" stroke="#222" stroke-width="2"/>
+<line x1="184" y1="74" x2="296" y2="74" stroke="#222" stroke-width="2"/>
+<line x1="128" y1="130" x2="184" y2="74" stroke="#222" stroke-width="2"/>
+<line x1="296" y1="74" x2="352" y2="130" stroke="#222" stroke-width="2"/>
+<line x1="184" y1="74" x2="184" y2="130" stroke="#222" stroke-width="2"/>
+<line x1="240" y1="74" x2="240" y2="130" stroke="#222" stroke-width="2"/>
+<line x1="296" y1="74" x2="296" y2="130" stroke="#222" stroke-width="2"/>
+<line x1="184" y1="74" x2="240" y2="130" stroke="#222" stroke-width="2"/>
+<line x1="296" y1="74" x2="240" y2="130" stroke="#222" stroke-width="2"/>
+<circle cx="128" cy="130" r="3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="184" cy="130" r="3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="240" cy="130" r="3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="296" cy="130" r="3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="352" cy="130" r="3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="184" cy="74" r="3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="240" cy="74" r="3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="296" cy="74" r="3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<polygon points="128,130 119.6,142 136.4,142" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="116" y1="142" x2="140" y2="142" stroke="#222" stroke-width="2"/>
+<line x1="119" y1="142" x2="114.1" y2="149" stroke="#222" stroke-width="1.5"/>
+<line x1="127" y1="142" x2="122.1" y2="149" stroke="#222" stroke-width="1.5"/>
+<line x1="135" y1="142" x2="130.1" y2="149" stroke="#222" stroke-width="1.5"/>
+<polygon points="352,130 343.6,142 360.4,142" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="347.2" cy="146" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="356.8" cy="146" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<line x1="340" y1="150" x2="364" y2="150" stroke="#222" stroke-width="2"/>
+<line x1="343" y1="150" x2="338.1" y2="157" stroke="#222" stroke-width="1.5"/>
+<line x1="351" y1="150" x2="346.1" y2="157" stroke="#222" stroke-width="1.5"/>
+<line x1="359" y1="150" x2="354.1" y2="157" stroke="#222" stroke-width="1.5"/>
+<line x1="240" y1="28" x2="240" y2="70" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="248" y="46" font-size="16" fill="#222">2P</text>
+<line x1="128" y1="190" x2="128" y2="163" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)"/>
+<text x="136" y="186" font-size="16" fill="#cf222e">P</text>
+<line x1="352" y1="190" x2="352" y2="163" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)"/>
+<text x="360" y="186" font-size="16" fill="#cf222e">P</text>
+<line x1="212" y1="60" x2="212" y2="146" stroke="#cf222e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="212" y="166" font-size="16" text-anchor="middle" fill="#cf222e">切断</text>
+<text x="16" y="226" font-size="16" fill="#222">左側を取り出す</text>
+<line x1="70" y1="292" x2="150" y2="292" stroke="#222" stroke-width="2.5"/>
+<line x1="150" y1="292" x2="190" y2="292" stroke="#222" stroke-width="2.5"/>
+<line x1="70" y1="292" x2="150" y2="212" stroke="#222" stroke-width="2.5"/>
+<line x1="150" y1="212" x2="150" y2="292" stroke="#222" stroke-width="2.5"/>
+<line x1="150" y1="212" x2="190" y2="212" stroke="#222" stroke-width="2.5"/>
+<line x1="150" y1="212" x2="190" y2="252" stroke="#222" stroke-width="2.5"/>
+<circle cx="70" cy="292" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="150" cy="292" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="150" cy="212" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<line x1="190" y1="200" x2="190" y2="306" stroke="#cf222e" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M150,236 A24,24 0 0 0 167,229" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="156" y="262" font-size="15" fill="#222">45°</text>
+<line x1="240" y1="212" x2="194" y2="212" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)"/>
+<text x="248" y="218" font-size="16" fill="#1f6feb" font-weight="bold">U＝2P（圧縮）</text>
+<line x1="193" y1="255" x2="222" y2="284" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="232" y="272" font-size="16" fill="#cf222e" font-weight="bold">D＝√2P（引張）</text>
+<line x1="193" y1="292" x2="240" y2="292" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="248" y="298" font-size="16" fill="#cf222e" font-weight="bold">L＝P（引張）</text>
+<line x1="70" y1="340" x2="70" y2="298" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="78" y="334" font-size="16" fill="#cf222e">P（反力）</text>
+<text x="470" y="336" font-size="16" text-anchor="end" fill="#222">Dの鉛直成分＝P</text>
+</svg>

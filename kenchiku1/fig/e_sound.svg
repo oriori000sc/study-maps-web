@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>点音源・線音源・面音源の距離による減衰</title>
+<line x1="70" y1="40" x2="70" y2="228" stroke="#222" stroke-width="1.5"/>
+<line x1="70" y1="228" x2="336" y2="228" stroke="#222" stroke-width="1.5"/>
+<line x1="64" y1="60" x2="70" y2="60" stroke="#222" stroke-width="1.5"/>
+<text x="60" y="65" font-size="15" text-anchor="end" fill="#222">0</text>
+<line x1="64" y1="114" x2="70" y2="114" stroke="#222" stroke-width="1.5"/>
+<text x="60" y="119" font-size="15" text-anchor="end" fill="#222">−6</text>
+<line x1="70" y1="114" x2="330" y2="114" stroke="#222" stroke-width="1.5" stroke-dasharray="2 5" stroke-opacity="0.35"/>
+<line x1="64" y1="168" x2="70" y2="168" stroke="#222" stroke-width="1.5"/>
+<text x="60" y="173" font-size="15" text-anchor="end" fill="#222">−12</text>
+<line x1="70" y1="168" x2="330" y2="168" stroke="#222" stroke-width="1.5" stroke-dasharray="2 5" stroke-opacity="0.35"/>
+<line x1="64" y1="222" x2="70" y2="222" stroke="#222" stroke-width="1.5"/>
+<text x="60" y="227" font-size="15" text-anchor="end" fill="#222">−18</text>
+<line x1="70" y1="222" x2="330" y2="222" stroke="#222" stroke-width="1.5" stroke-dasharray="2 5" stroke-opacity="0.35"/>
+<line x1="70" y1="228" x2="70" y2="234" stroke="#222" stroke-width="1.5"/>
+<text x="70" y="252" font-size="16" text-anchor="middle" fill="#222">r</text>
+<line x1="157" y1="228" x2="157" y2="234" stroke="#222" stroke-width="1.5"/>
+<text x="157" y="252" font-size="16" text-anchor="middle" fill="#222">2r</text>
+<line x1="243" y1="228" x2="243" y2="234" stroke="#222" stroke-width="1.5"/>
+<text x="243" y="252" font-size="16" text-anchor="middle" fill="#222">4r</text>
+<line x1="330" y1="228" x2="330" y2="234" stroke="#222" stroke-width="1.5"/>
+<text x="330" y="252" font-size="16" text-anchor="middle" fill="#222">8r</text>
+<text x="8" y="28" font-size="15" fill="#222">レベル（dB）</text>
+<text x="200" y="276" font-size="15" text-anchor="middle" fill="#222">音源からの距離</text>
+<polyline points="70,60 157,60 243,60 330,60" fill="none" stroke="#bc4c00" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="70" cy="60" r="3.5" fill="#bc4c00"/>
+<circle cx="157" cy="60" r="3.5" fill="#bc4c00"/>
+<circle cx="243" cy="60" r="3.5" fill="#bc4c00"/>
+<circle cx="330" cy="60" r="3.5" fill="#bc4c00"/>
+<text x="342" y="58" font-size="16" font-weight="bold" fill="#bc4c00">無限に広い面音源</text>
+<text x="342" y="77" font-size="15" fill="#222">減衰なし</text>
+<polyline points="70,60 157,87 243,114 330,141" fill="none" stroke="#1a7f37" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="70" cy="60" r="3.5" fill="#1a7f37"/>
+<circle cx="157" cy="87" r="3.5" fill="#1a7f37"/>
+<circle cx="243" cy="114" r="3.5" fill="#1a7f37"/>
+<circle cx="330" cy="141" r="3.5" fill="#1a7f37"/>
+<text x="342" y="139" font-size="16" font-weight="bold" fill="#1a7f37">線音源</text>
+<text x="342" y="158" font-size="15" fill="#222">2倍ごとに−3dB</text>
+<polyline points="70,60 157,114 243,168 330,222" fill="none" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="70" cy="60" r="3.5" fill="#1f6feb"/>
+<circle cx="157" cy="114" r="3.5" fill="#1f6feb"/>
+<circle cx="243" cy="168" r="3.5" fill="#1f6feb"/>
+<circle cx="330" cy="222" r="3.5" fill="#1f6feb"/>
+<text x="342" y="220" font-size="16" font-weight="bold" fill="#1f6feb">点音源</text>
+<text x="342" y="239" font-size="15" fill="#222">2倍ごとに−6dB</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>屋内の避難階段と特別避難階段（付室・バルコニー）の構成</title>
+<defs>
+<marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker>
+</defs>
+<text x="85" y="22" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">屋内の</text>
+<text x="85" y="42" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">避難階段</text>
+<text x="240" y="22" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">特別避難階段</text>
+<text x="240" y="42" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">（付室）</text>
+<text x="395" y="22" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">特別避難階段</text>
+<text x="395" y="42" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">（バルコニー）</text>
+<rect x="25" y="56" width="120" height="80" fill="#ddf4ff" stroke="#222" stroke-width="2.5"/>
+<text x="72" y="84" font-size="16" text-anchor="middle" fill="#222">階段室</text>
+<rect x="25" y="136" width="120" height="100" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<rect x="111" y="133.5" width="28" height="5" fill="#bc4c00"/>
+<text x="72" y="162" font-size="15" text-anchor="middle" fill="#bc4c00">防火設備</text>
+<text x="72" y="222" font-size="16" text-anchor="middle" fill="#222">屋内</text>
+<polyline points="125,226 125,104" fill="none" stroke="#1a7f37" stroke-width="2.5" marker-end="url(#ahg)"/>
+<rect x="180" y="56" width="120" height="80" fill="#ddf4ff" stroke="#222" stroke-width="2.5"/>
+<text x="227" y="84" font-size="16" text-anchor="middle" fill="#222">階段室</text>
+<rect x="180" y="136" width="120" height="50" fill="#fff1e5" stroke="#222" stroke-width="2.5"/>
+<text x="220" y="167" font-size="16" text-anchor="middle" fill="#222">付室</text>
+<rect x="180" y="186" width="120" height="50" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="220" y="222" font-size="16" text-anchor="middle" fill="#222">屋内</text>
+<rect x="266" y="133.5" width="28" height="5" fill="#bc4c00"/>
+<rect x="266" y="183.5" width="28" height="5" fill="#bc4c00"/>
+<polyline points="280,226 280,104" fill="none" stroke="#1a7f37" stroke-width="2.5" marker-end="url(#ahg)"/>
+<rect x="335" y="56" width="120" height="80" fill="#ddf4ff" stroke="#222" stroke-width="2.5"/>
+<text x="382" y="84" font-size="16" text-anchor="middle" fill="#222">階段室</text>
+<polyline points="335,136 335,186" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polyline points="455,136 455,186" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="381" y="167" font-size="15" text-anchor="middle" fill="#222">バルコニー</text>
+<rect x="335" y="186" width="120" height="50" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="377" y="222" font-size="16" text-anchor="middle" fill="#222">屋内</text>
+<rect x="421" y="133.5" width="28" height="5" fill="#bc4c00"/>
+<rect x="421" y="183.5" width="28" height="5" fill="#bc4c00"/>
+<polyline points="435,226 435,104" fill="none" stroke="#1a7f37" stroke-width="2.5" marker-end="url(#ahg)"/>
+<text x="240" y="266" font-size="15" text-anchor="middle" fill="#222">5階以上・地下2階以下 → 避難階段又は特別避難階段</text>
+<text x="240" y="290" font-size="15" text-anchor="middle" fill="#222">15階以上・地下3階以下 → 特別避難階段</text>
+</svg>

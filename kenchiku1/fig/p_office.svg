@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 334" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>事務所ビルのコアの配置形式4種と主な特徴</title>
+<text x="120" y="24" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">センターコア</text>
+<rect x="40" y="38" width="160" height="72" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="94" y="56" width="52" height="36" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="120" y="79" font-size="15" text-anchor="middle" fill="#1f6feb">コア</text>
+<text x="120" y="134" font-size="15" text-anchor="middle" fill="#222">レンタブル比を高めやすい</text>
+<text x="120" y="154" font-size="15" text-anchor="middle" fill="#cf222e">二方向避難は難しい</text>
+<text x="360" y="24" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">両端コア（ダブルコア）</text>
+<rect x="280" y="38" width="160" height="72" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="280" y="38" width="34" height="72" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<rect x="406" y="38" width="34" height="72" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="297" y="79" font-size="15" text-anchor="middle" fill="#1f6feb">コア</text>
+<text x="423" y="79" font-size="15" text-anchor="middle" fill="#1f6feb">コア</text>
+<text x="360" y="134" font-size="15" text-anchor="middle" fill="#1a7f37">二方向避難が明快</text>
+<text x="360" y="154" font-size="15" text-anchor="middle" fill="#222">レンタブル比は下がりやすい</text>
+<text x="120" y="194" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">外コア（分離コア）</text>
+<rect x="34" y="208" width="132" height="72" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="166" y1="232" x2="178" y2="232" stroke="#222" stroke-width="2"/>
+<line x1="166" y1="256" x2="178" y2="256" stroke="#222" stroke-width="2"/>
+<rect x="178" y="222" width="34" height="44" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="195" y="249" font-size="15" text-anchor="middle" fill="#1f6feb">コア</text>
+<text x="120" y="304" font-size="15" text-anchor="middle" fill="#1a7f37">整形な執務空間</text>
+<text x="120" y="324" font-size="15" text-anchor="middle" fill="#222">接続部の検討が要る</text>
+<text x="360" y="194" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">片コア（偏心コア）</text>
+<rect x="280" y="208" width="160" height="72" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="280" y="208" width="34" height="72" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="297" y="249" font-size="15" text-anchor="middle" fill="#1f6feb">コア</text>
+<text x="360" y="304" font-size="15" text-anchor="middle" fill="#cf222e">偏心が大きい</text>
+<text x="360" y="324" font-size="15" text-anchor="middle" fill="#222">中小規模向き・高層に不向き</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>階段室型住棟と、エレベーター・共用廊下を増築する改修</title><defs><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker></defs>
+<text x="16" y="24" font-size="17" font-weight="bold" fill="#222">階段室型</text>
+<text x="104" y="24" font-size="15" fill="#1f6feb">各住戸が2面に開口できる</text>
+<rect x="36" y="50" width="80" height="60" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="76" y="86.0" font-size="16" text-anchor="middle" fill="#222">住戸</text>
+<line x1="76" y1="52" x2="76" y2="36" stroke="#1f6feb" stroke-width="2" marker-end="url(#ahb)"/>
+<line x1="76" y1="108" x2="76" y2="124" stroke="#1f6feb" stroke-width="2" marker-end="url(#ahb)"/>
+<rect x="116" y="50" width="40" height="60" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="116" y1="60.0" x2="156" y2="60.0" stroke="#222" stroke-width="1.5"/>
+<line x1="116" y1="70.0" x2="156" y2="70.0" stroke="#222" stroke-width="1.5"/>
+<line x1="116" y1="80.0" x2="156" y2="80.0" stroke="#222" stroke-width="1.5"/>
+<line x1="116" y1="90.0" x2="156" y2="90.0" stroke="#222" stroke-width="1.5"/>
+<line x1="116" y1="100.0" x2="156" y2="100.0" stroke="#222" stroke-width="1.5"/>
+<rect x="156" y="50" width="80" height="60" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="196" y="86.0" font-size="16" text-anchor="middle" fill="#222">住戸</text>
+<line x1="196" y1="52" x2="196" y2="36" stroke="#1f6feb" stroke-width="2" marker-end="url(#ahb)"/>
+<line x1="196" y1="108" x2="196" y2="124" stroke="#1f6feb" stroke-width="2" marker-end="url(#ahb)"/>
+<rect x="236" y="50" width="80" height="60" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="276" y="86.0" font-size="16" text-anchor="middle" fill="#222">住戸</text>
+<line x1="276" y1="52" x2="276" y2="36" stroke="#1f6feb" stroke-width="2" marker-end="url(#ahb)"/>
+<line x1="276" y1="108" x2="276" y2="124" stroke="#1f6feb" stroke-width="2" marker-end="url(#ahb)"/>
+<rect x="316" y="50" width="40" height="60" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="316" y1="60.0" x2="356" y2="60.0" stroke="#222" stroke-width="1.5"/>
+<line x1="316" y1="70.0" x2="356" y2="70.0" stroke="#222" stroke-width="1.5"/>
+<line x1="316" y1="80.0" x2="356" y2="80.0" stroke="#222" stroke-width="1.5"/>
+<line x1="316" y1="90.0" x2="356" y2="90.0" stroke="#222" stroke-width="1.5"/>
+<line x1="316" y1="100.0" x2="356" y2="100.0" stroke="#222" stroke-width="1.5"/>
+<rect x="356" y="50" width="80" height="60" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="396" y="86.0" font-size="16" text-anchor="middle" fill="#222">住戸</text>
+<line x1="396" y1="52" x2="396" y2="36" stroke="#1f6feb" stroke-width="2" marker-end="url(#ahb)"/>
+<line x1="396" y1="108" x2="396" y2="124" stroke="#1f6feb" stroke-width="2" marker-end="url(#ahb)"/>
+<text x="136" y="148" font-size="15" text-anchor="middle" fill="#222">階段室</text>
+<text x="336" y="148" font-size="15" text-anchor="middle" fill="#222">階段室</text>
+<text x="16" y="182" font-size="17" font-weight="bold" fill="#222">改修</text>
+<text x="60" y="182" font-size="15" fill="#bc4c00">EVを設けにくいので、EVと共用廊下を増築</text>
+<rect x="36" y="196" width="400" height="26" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="236" y="215" font-size="15" text-anchor="middle" fill="#bc4c00" font-weight="bold">共用廊下（増築）</text>
+<rect x="436" y="190" width="36" height="38" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="454" y="215" font-size="15" text-anchor="middle" fill="#bc4c00" font-weight="bold">EV</text>
+<rect x="36" y="222" width="80" height="60" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="76" y="258.0" font-size="16" text-anchor="middle" fill="#222">住戸</text>
+<rect x="116" y="222" width="40" height="60" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="116" y1="232.0" x2="156" y2="232.0" stroke="#222" stroke-width="1.5"/>
+<line x1="116" y1="242.0" x2="156" y2="242.0" stroke="#222" stroke-width="1.5"/>
+<line x1="116" y1="252.0" x2="156" y2="252.0" stroke="#222" stroke-width="1.5"/>
+<line x1="116" y1="262.0" x2="156" y2="262.0" stroke="#222" stroke-width="1.5"/>
+<line x1="116" y1="272.0" x2="156" y2="272.0" stroke="#222" stroke-width="1.5"/>
+<rect x="156" y="222" width="80" height="60" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="196" y="258.0" font-size="16" text-anchor="middle" fill="#222">住戸</text>
+<rect x="236" y="222" width="80" height="60" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="276" y="258.0" font-size="16" text-anchor="middle" fill="#222">住戸</text>
+<rect x="316" y="222" width="40" height="60" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="316" y1="232.0" x2="356" y2="232.0" stroke="#222" stroke-width="1.5"/>
+<line x1="316" y1="242.0" x2="356" y2="242.0" stroke="#222" stroke-width="1.5"/>
+<line x1="316" y1="252.0" x2="356" y2="252.0" stroke="#222" stroke-width="1.5"/>
+<line x1="316" y1="262.0" x2="356" y2="262.0" stroke="#222" stroke-width="1.5"/>
+<line x1="316" y1="272.0" x2="356" y2="272.0" stroke="#222" stroke-width="1.5"/>
+<rect x="356" y="222" width="80" height="60" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="396" y="258.0" font-size="16" text-anchor="middle" fill="#222">住戸</text>
+</svg>

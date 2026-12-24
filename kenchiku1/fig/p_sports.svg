@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 284" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>屋外競技場の長軸は南北、野球場は本塁→投手板→二塁を東北東に</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker></defs>
+<rect x="40" y="40" width="96" height="190" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<line x1="40" y1="135" x2="136" y2="135" stroke="#1a7f37" stroke-width="1.5"/>
+<circle cx="88" cy="135" r="18" fill="none" stroke="#1a7f37" stroke-width="1.5"/>
+<rect x="62" y="40" width="52" height="28" fill="none" stroke="#1a7f37" stroke-width="1.5"/>
+<rect x="62" y="202" width="52" height="28" fill="none" stroke="#1a7f37" stroke-width="1.5"/>
+<line x1="152" y1="46" x2="152" y2="224" stroke="#222" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="88" y="254" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">サッカー場など</text>
+<text x="88" y="276" font-size="15" text-anchor="middle" fill="#222">長軸を南北に</text>
+<line x1="222" y1="104" x2="222" y2="44" stroke="#222" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="196" y1="74" x2="248" y2="74" stroke="#222" stroke-width="1.5"/>
+<text x="222" y="38" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">北</text>
+<text x="222" y="124" font-size="15" text-anchor="middle" fill="#222">南</text>
+<text x="254" y="80" font-size="15" fill="#222">東</text>
+<text x="190" y="80" font-size="15" text-anchor="end" fill="#222">西</text>
+<path d="M300,188 L438.6,245.4 A150,150 0 0 0 357.4,49.4 Z" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<polygon points="300,188 385.0,223.2 420.2,138.2 335.2,103.0" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<line x1="300" y1="188" x2="453.5" y2="124.4" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)"/>
+<rect x="381.0" y="219.2" width="8" height="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="416.2" y="134.2" width="8" height="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="331.2" y="99.0" width="8" height="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="357.1" cy="164.3" r="5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="300" cy="188" r="5" fill="#222"/>
+<text x="290" y="210" font-size="15" text-anchor="middle" fill="#222">本塁</text>
+<text x="445.5" y="110.4" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f6feb">東北東</text>
+<text x="416.2" y="164.2" font-size="15" text-anchor="middle" fill="#222">二塁</text>
+<text x="359.1" y="188.3" font-size="15" text-anchor="middle" fill="#222">投手板</text>
+<text x="226" y="252" font-size="16" font-weight="bold" fill="#222">野球場</text>
+<text x="226" y="276" font-size="15" fill="#222">本塁→投手板→二塁を東北東に</text>
+</svg>

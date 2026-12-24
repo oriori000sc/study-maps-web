@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>RC梁のせん断補強筋（あばら筋）の間隔と、あばら筋比の求め方</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect x="20" y="70" width="280" height="100" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="24" y1="84" x2="296" y2="84" stroke="#222" stroke-width="2.5"/>
+<line x1="24" y1="156" x2="296" y2="156" stroke="#222" stroke-width="2.5"/>
+<line x1="45" y1="78" x2="45" y2="162" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="80" y1="78" x2="80" y2="162" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="115" y1="78" x2="115" y2="162" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="150" y1="78" x2="150" y2="162" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="185" y1="78" x2="185" y2="162" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="220" y1="78" x2="220" y2="162" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="255" y1="78" x2="255" y2="162" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="290" y1="78" x2="290" y2="162" stroke="#1f6feb" stroke-width="2.5"/>
+<polygon points="40,170 31.6,182 48.4,182" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="28" y1="182" x2="52" y2="182" stroke="#222" stroke-width="2"/>
+<line x1="31" y1="182" x2="26.1" y2="189" stroke="#222" stroke-width="1.5"/>
+<line x1="39" y1="182" x2="34.1" y2="189" stroke="#222" stroke-width="1.5"/>
+<line x1="47" y1="182" x2="42.1" y2="189" stroke="#222" stroke-width="1.5"/>
+<line x1="268" y1="24" x2="268" y2="66" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="276" y="40" font-size="15" fill="#222">荷重</text>
+<polyline points="68,166 84,150 92,146 112,126 122,121 142,104 156,98 176,80 186,74" fill="none" stroke="#cf222e" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="100" y="58" font-size="15" text-anchor="middle" fill="#cf222e">せん断ひび割れ</text>
+<line x1="220" y1="186" x2="255" y2="186" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="237.5" y="205" font-size="17" text-anchor="middle" fill="#222" font-style="italic">x</text>
+<line x1="220" y1="166" x2="220" y2="190" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="255" y1="166" x2="255" y2="190" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="130" y="196" font-size="15" text-anchor="middle" fill="#1f6feb">あばら筋</text>
+<line x1="130" y1="180" x2="117" y2="164" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="304" y="89" font-size="15" fill="#222">主筋</text>
+<rect x="370" y="70" width="80" height="100" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<rect x="379" y="79" width="62" height="82" fill="none" stroke="#1f6feb" stroke-width="2.5" rx="3"/>
+<line x1="385" y1="79" x2="395" y2="92" stroke="#1f6feb" stroke-width="2.5"/>
+<line x1="379" y1="85" x2="392" y2="98" stroke="#1f6feb" stroke-width="2.5"/>
+<circle cx="388" cy="88" r="5.5" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="388" cy="152" r="5.5" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="432" cy="88" r="5.5" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="432" cy="152" r="5.5" fill="#222" stroke="#222" stroke-width="1.5"/>
+<line x1="370" y1="190" x2="450" y2="190" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="410" y="209" font-size="17" text-anchor="middle" fill="#222" font-style="italic">b</text>
+<text x="472" y="232" font-size="15" text-anchor="end" fill="#1f6feb">a<tspan baseline-shift="sub" font-size="12">w</tspan>：1組（2本）の断面積</text>
+<text x="410" y="52" font-size="15" text-anchor="middle" fill="#222">断面</text>
+<text x="170" y="266" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">p<tspan baseline-shift="sub" font-size="12">w</tspan>＝a<tspan baseline-shift="sub" font-size="12">w</tspan>/(b·x)≧0.2%</text>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>型枠支保工（パイプサポート）の継ぎ方と水平つなぎ</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#222"/></marker>
+</defs>
+<g transform="translate(0,-28)">
+<rect x="70" y="40" width="260" height="22" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<rect x="70" y="62" width="260" height="6" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<rect x="80" y="68" width="10" height="10" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<rect x="115" y="68" width="10" height="10" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<rect x="150" y="68" width="10" height="10" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<rect x="185" y="68" width="10" height="10" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<rect x="220" y="68" width="10" height="10" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<rect x="255" y="68" width="10" height="10" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<rect x="290" y="68" width="10" height="10" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<rect x="70" y="78" width="260" height="14" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<rect x="91" y="92" width="28" height="4" fill="#222"/>
+<rect x="102" y="96" width="6" height="90" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<rect x="94" y="186" width="22" height="5" fill="#222"/>
+<rect x="94" y="193" width="22" height="5" fill="#222"/>
+<rect x="100" y="198" width="10" height="108" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<rect x="91" y="306" width="28" height="4" fill="#222"/>
+<rect x="186" y="92" width="28" height="4" fill="#222"/>
+<rect x="197" y="96" width="6" height="90" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<rect x="189" y="186" width="22" height="5" fill="#222"/>
+<rect x="189" y="193" width="22" height="5" fill="#222"/>
+<rect x="195" y="198" width="10" height="108" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<rect x="186" y="306" width="28" height="4" fill="#222"/>
+<rect x="281" y="92" width="28" height="4" fill="#222"/>
+<rect x="292" y="96" width="6" height="90" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<rect x="284" y="186" width="22" height="5" fill="#222"/>
+<rect x="284" y="193" width="22" height="5" fill="#222"/>
+<rect x="290" y="198" width="10" height="108" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<rect x="281" y="306" width="28" height="4" fill="#222"/>
+<line x1="60" y1="310" x2="340" y2="310" stroke="#222" stroke-width="2"/>
+<line x1="66" y1="310" x2="58" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="80" y1="310" x2="72" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="94" y1="310" x2="86" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="108" y1="310" x2="100" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="122" y1="310" x2="114" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="136" y1="310" x2="128" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="150" y1="310" x2="142" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="164" y1="310" x2="156" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="178" y1="310" x2="170" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="192" y1="310" x2="184" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="206" y1="310" x2="198" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="220" y1="310" x2="212" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="234" y1="310" x2="226" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="248" y1="310" x2="240" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="262" y1="310" x2="254" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="276" y1="310" x2="268" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="290" y1="310" x2="282" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="304" y1="310" x2="296" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="318" y1="310" x2="310" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="332" y1="310" x2="324" y2="320" stroke="#222" stroke-width="1.5"/>
+<line x1="84" y1="150" x2="318" y2="150" stroke="#1a7f37" stroke-width="2.5"/>
+<line x1="84" y1="230" x2="318" y2="230" stroke="#1a7f37" stroke-width="2.5"/>
+<line x1="50" y1="150" x2="82" y2="150" stroke="#222" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="50" y1="230" x2="82" y2="230" stroke="#222" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="50" y1="310" x2="82" y2="310" stroke="#222" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="58" y1="232" x2="58" y2="308" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<line x1="58" y1="152" x2="58" y2="228" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="52" y="276" font-size="16" font-weight="bold" fill="#1a7f37" text-anchor="end">2m</text>
+<text x="52" y="294" font-size="15" fill="#1a7f37" text-anchor="end">以内</text>
+<text x="52" y="196" font-size="16" font-weight="bold" fill="#1a7f37" text-anchor="end">2m</text>
+<text x="52" y="214" font-size="15" fill="#1a7f37" text-anchor="end">以内</text>
+<line x1="331" y1="51" x2="344" y2="49" stroke="#222" stroke-width="1.5"/>
+<text x="348" y="54" font-size="15" fill="#222">スラブ</text>
+<line x1="331" y1="65" x2="344" y2="69" stroke="#222" stroke-width="1.5"/>
+<text x="348" y="74" font-size="15" fill="#222">せき板</text>
+<line x1="321" y1="74" x2="344" y2="89" stroke="#222" stroke-width="1.5"/>
+<text x="348" y="94" font-size="15" fill="#222">根太</text>
+<line x1="331" y1="86" x2="344" y2="109" stroke="#222" stroke-width="1.5"/>
+<text x="348" y="114" font-size="15" fill="#222">大引</text>
+<line x1="319" y1="150" x2="344" y2="150" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="348" y="155" font-size="15" font-weight="bold" fill="#1a7f37">水平つなぎ</text>
+<text x="348" y="174" font-size="15" fill="#1a7f37">高さ3.5m超の支柱</text>
+<text x="348" y="193" font-size="15" fill="#1a7f37">は2方向に設ける</text>
+<line x1="307" y1="192" x2="344" y2="218" stroke="#cf222e" stroke-width="1.5"/>
+<text x="348" y="223" font-size="15" font-weight="bold" fill="#cf222e">継ぐのは2本まで</text>
+<text x="348" y="242" font-size="15" fill="#cf222e">ボルト4本以上</text>
+<text x="348" y="261" font-size="15" fill="#cf222e">か専用の金具</text>
+<line x1="301" y1="288" x2="344" y2="292" stroke="#222" stroke-width="1.5"/>
+<text x="348" y="297" font-size="15" fill="#222">パイプサポート</text>
+</g>
+</svg>

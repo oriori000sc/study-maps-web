@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 296" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>車椅子使用者などに配慮した窓口・スイッチ・コンセントの高さ</title>
+<line x1="128" y1="112" x2="296" y2="112" stroke="#1f6feb" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="24" y="112" width="104" height="160" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="76" y="102" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">ハイカウンター</text>
+<text x="76" y="196" font-size="15" text-anchor="middle" fill="#222">1,000mm程度</text>
+<rect x="128" y="160" width="124" height="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<rect x="242" y="170" width="10" height="102" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="192" y="134" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">ローカウンター</text>
+<text x="192" y="154" font-size="15" text-anchor="middle" fill="#222">700mm程度</text>
+<text x="185" y="216" font-size="15" text-anchor="middle" fill="#1a7f37">膝が入る</text>
+<text x="185" y="236" font-size="15" text-anchor="middle" fill="#1a7f37">空間</text>
+<rect x="282" y="28" width="184" height="244" fill="#f6f8fa"/>
+<rect x="298" y="40" width="16" height="16" fill="none" stroke="#cf222e" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="324" y="54" font-size="15" fill="#cf222e">1.4mは高すぎ</text>
+<rect x="298" y="104" width="16" height="16" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="306" cy="112" r="4" fill="#1f6feb"/>
+<text x="324" y="108" font-size="16" font-weight="bold" fill="#222">押しボタン</text>
+<text x="324" y="128" font-size="15" fill="#222">1m程度</text>
+<rect x="298" y="198" width="16" height="20" rx="2" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="303" y1="203" x2="303" y2="209" stroke="#222" stroke-width="1.5"/>
+<line x1="309" y1="203" x2="309" y2="209" stroke="#222" stroke-width="1.5"/>
+<text x="324" y="204" font-size="16" font-weight="bold" fill="#222">コンセント</text>
+<text x="324" y="224" font-size="15" fill="#222">40cm程度</text>
+<rect x="298" y="234" width="16" height="16" fill="none" stroke="#cf222e" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="324" y="248" font-size="15" fill="#cf222e">20cmは低すぎ</text>
+<line x1="14" y1="272" x2="470" y2="272" stroke="#222" stroke-width="2.5"/>
+<text x="20" y="288" font-size="15" fill="#222">床</text>
+</svg>

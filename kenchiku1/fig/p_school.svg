@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 318" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>学校の運営方式：総合教室型・特別教室型・教科教室型</title><defs><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker></defs>
+<text x="14" y="60" font-size="17" font-weight="bold" fill="#1f6feb">総合教室型</text>
+<rect x="130" y="22" width="190" height="64" rx="6" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="225" y="49" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">クラスの教室</text>
+<text x="225" y="73" font-size="15" text-anchor="middle" fill="#222">ほぼすべての教科</text>
+<text x="334" y="60" font-size="15" fill="#222">教室を移らない</text>
+<text x="14" y="164" font-size="17" font-weight="bold" fill="#1a7f37">特別教室型</text>
+<rect x="130" y="126" width="128" height="64" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="194" y="153" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">普通教室</text>
+<text x="194" y="177" font-size="15" text-anchor="middle" fill="#222">普通教科</text>
+<line x1="262" y1="158" x2="320" y2="158" stroke="#1a7f37" stroke-width="2.5" marker-end="url(#ahg)"/>
+<text x="290" y="148" font-size="15" text-anchor="middle" fill="#1a7f37">移動</text>
+<rect x="324" y="126" width="128" height="64" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="388" y="153" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">特別教室</text>
+<text x="388" y="177" font-size="15" text-anchor="middle" fill="#222">特別教科</text>
+<text x="14" y="258" font-size="17" font-weight="bold" fill="#bc4c00">教科教室型</text>
+<rect x="130" y="230" width="64" height="44" rx="6" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="162" y="258" font-size="16" text-anchor="middle" fill="#222">国語</text>
+<line x1="196" y1="252" x2="214" y2="252" stroke="#bc4c00" stroke-width="2" marker-end="url(#aho)"/>
+<rect x="216" y="230" width="64" height="44" rx="6" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="248" y="258" font-size="16" text-anchor="middle" fill="#222">数学</text>
+<line x1="282" y1="252" x2="300" y2="252" stroke="#bc4c00" stroke-width="2" marker-end="url(#aho)"/>
+<rect x="302" y="230" width="64" height="44" rx="6" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="334" y="258" font-size="16" text-anchor="middle" fill="#222">理科</text>
+<line x1="368" y1="252" x2="386" y2="252" stroke="#bc4c00" stroke-width="2" marker-end="url(#aho)"/>
+<rect x="388" y="230" width="64" height="44" rx="6" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="420" y="258" font-size="16" text-anchor="middle" fill="#222">音楽</text>
+<text x="130" y="302" font-size="15" fill="#222">全教科を教科教室で行い、時間割に従って移動</text>
+</svg>

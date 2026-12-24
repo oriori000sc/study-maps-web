@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 272" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>防火区画に接する外壁：幅90cm以上を準耐火構造、又は50cm以上突出したひさし等</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<text x="120" y="22" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">外壁を準耐火構造に</text>
+<text x="360" y="22" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">突出したひさし等で遮る</text>
+<rect x="20" y="145" width="100" height="10" fill="#222"/>
+<text x="66" y="136" font-size="15" text-anchor="middle" fill="#222">防火区画</text>
+<text x="60" y="80" font-size="16" text-anchor="middle" fill="#222">屋内</text>
+<text x="180" y="80" font-size="16" text-anchor="middle" fill="#222">屋外</text>
+<polyline points="120,40 120,60" fill="none" stroke="#222" stroke-width="2.5"/>
+<rect x="116" y="60" width="8" height="45" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<rect x="114" y="105" width="12" height="90" fill="#bc4c00"/>
+<rect x="116" y="195" width="8" height="45" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<polyline points="120,240 120,262" fill="none" stroke="#222" stroke-width="2.5"/>
+<line x1="140" y1="107" x2="140" y2="193" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<line x1="126" y1="105" x2="146" y2="105" stroke="#222" stroke-width="1.5"/>
+<line x1="126" y1="195" x2="146" y2="195" stroke="#222" stroke-width="1.5"/>
+<text x="150" y="146" font-size="16" fill="#222">90cm以上</text>
+<text x="150" y="168" font-size="15" fill="#bc4c00">準耐火構造</text>
+<text x="130" y="232" font-size="15" fill="#222">開口部</text>
+<rect x="260" y="145" width="80" height="10" fill="#222"/>
+<text x="300" y="136" font-size="15" text-anchor="middle" fill="#222">防火区画</text>
+<text x="300" y="80" font-size="16" text-anchor="middle" fill="#222">屋内</text>
+<text x="420" y="80" font-size="16" text-anchor="middle" fill="#222">屋外</text>
+<polyline points="340,40 340,60" fill="none" stroke="#222" stroke-width="2.5"/>
+<rect x="336" y="60" width="8" height="85" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<rect x="336" y="155" width="8" height="85" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<polyline points="340,240 340,262" fill="none" stroke="#222" stroke-width="2.5"/>
+<rect x="340" y="145" width="50" height="10" fill="#bc4c00"/>
+<line x1="342" y1="128" x2="388" y2="128" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<line x1="390" y1="122" x2="390" y2="142" stroke="#222" stroke-width="1.5"/>
+<text x="398" y="134" font-size="16" fill="#222">50cm以上</text>
+<text x="352" y="180" font-size="15" fill="#bc4c00">ひさし・床・袖壁</text>
+<text x="352" y="200" font-size="15" fill="#bc4c00">（準耐火構造）</text>
+<text x="350" y="232" font-size="15" fill="#222">開口部</text>
+</svg>

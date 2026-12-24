@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>階段の蹴上げ・踏面、2段手すりの高さと端部の延長、点状ブロックの位置</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<path d="M150,272 V246.4 H198 V220.8 H246 V195.2 H294 V169.6 H466 V272 Z" fill="#f6f8fa"/>
+<path d="M20,272 H150 V246.4 H198 V220.8 H246 V195.2 H294 V169.6 H466" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="366,53.6 366,41.6 294,41.6 150,118.4 102,144 78,144 78,156" fill="none" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="366,81.6 366,69.6 294,69.6 150,146.4 102,172 78,172 78,184" fill="none" stroke="#1a7f37" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="294" y1="169.6" x2="294" y2="22" stroke="#222" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="366" y1="41.6" x2="366" y2="22" stroke="#222" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="294" y1="28" x2="366" y2="28" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="372" y="33" font-size="15" fill="#222">45cm以上</text>
+<line x1="314" y1="169.6" x2="314" y2="69.6" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<line x1="328" y1="169.6" x2="328" y2="41.6" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="374" y="61.6" font-size="15" fill="#1f6feb">上段75〜85cm</text>
+<text x="374" y="89.6" font-size="15" fill="#1a7f37">下段60〜65cm</text>
+<line x1="150" y1="246.4" x2="150" y2="208" stroke="#222" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="78" y1="184" x2="78" y2="208" stroke="#222" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="78" y1="202" x2="150" y2="202" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="72" y="207" font-size="15" text-anchor="end" fill="#222">45cm以上</text>
+<line x1="286" y1="195.2" x2="286" y2="169.6" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="280" y="189.2" font-size="15" text-anchor="end" fill="#222">蹴上げ16cm以下</text>
+<line x1="150" y1="236.4" x2="198" y2="236.4" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="204" y="241.4" font-size="15" fill="#222">踏面30cm以上</text>
+<rect x="92" y="267" width="20" height="5" fill="#bc4c00"/>
+<rect x="332" y="164.6" width="20" height="5" fill="#bc4c00"/>
+<rect x="20" y="284" width="20" height="5" fill="#bc4c00"/>
+<text x="48" y="292" font-size="15" fill="#bc4c00">点状ブロック（段鼻から30cm程度）</text>
+</svg>

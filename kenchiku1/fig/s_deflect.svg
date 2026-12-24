@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>片持ち梁・単純梁・両端固定梁・張出し梁の最大たわみの公式</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<polyline points="34,60 39.7,60 45.3,60.1 51,60.2 56.7,60.4 62.3,60.6 68,60.9 73.7,61.2 79.3,61.6 85,61.9 90.7,62.4 96.3,62.8 102,63.3 107.7,63.9 113.3,64.4 119,65 124.7,65.6 130.3,66.3 136,66.9 141.7,67.6 147.3,68.3 153,69 158.7,69.8 164.3,70.5 170,71.3 175.7,72 181.3,72.8 187,73.6 192.7,74.4 198.3,75.2 204,76" fill="none" stroke="#1f6feb" stroke-width="2" stroke-dasharray="6 3"/>
+<line x1="34" y1="60" x2="204" y2="60" stroke="#222" stroke-width="2.5"/>
+<line x1="34" y1="42" x2="34" y2="78" stroke="#222" stroke-width="2"/>
+<line x1="34" y1="45" x2="27" y2="49.9" stroke="#222" stroke-width="1.5"/>
+<line x1="34" y1="53" x2="27" y2="57.9" stroke="#222" stroke-width="1.5"/>
+<line x1="34" y1="61" x2="27" y2="65.9" stroke="#222" stroke-width="1.5"/>
+<line x1="34" y1="69" x2="27" y2="73.9" stroke="#222" stroke-width="1.5"/>
+<line x1="34" y1="77" x2="27" y2="81.9" stroke="#222" stroke-width="1.5"/>
+<line x1="204" y1="24" x2="204" y2="55" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="211" y="38" font-size="16" fill="#222">P</text>
+<text x="119" y="110" font-size="17" text-anchor="middle" fill="#1f6feb" font-weight="bold">δ＝Pl<tspan baseline-shift="super" font-size="12">3</tspan>/(3EI)</text>
+<polyline points="276,60 281.7,60 287.3,60.1 293,60.3 298.7,60.5 304.3,60.8 310,61.1 315.7,61.5 321.3,61.9 327,62.3 332.7,62.8 338.3,63.3 344,63.9 349.7,64.5 355.3,65.1 361,65.7 366.7,66.3 372.3,66.9 378,67.6 383.7,68.3 389.3,69 395,69.6 400.7,70.3 406.3,71 412,71.7 417.7,72.4 423.3,73.2 429,73.9 434.7,74.6 440.3,75.3 446,76" fill="none" stroke="#1f6feb" stroke-width="2" stroke-dasharray="6 3"/>
+<line x1="276" y1="60" x2="446" y2="60" stroke="#222" stroke-width="2.5"/>
+<line x1="276" y1="42" x2="276" y2="78" stroke="#222" stroke-width="2"/>
+<line x1="276" y1="45" x2="269" y2="49.9" stroke="#222" stroke-width="1.5"/>
+<line x1="276" y1="53" x2="269" y2="57.9" stroke="#222" stroke-width="1.5"/>
+<line x1="276" y1="61" x2="269" y2="65.9" stroke="#222" stroke-width="1.5"/>
+<line x1="276" y1="69" x2="269" y2="73.9" stroke="#222" stroke-width="1.5"/>
+<line x1="276" y1="77" x2="269" y2="81.9" stroke="#222" stroke-width="1.5"/>
+<line x1="276" y1="38" x2="446" y2="38" stroke="#222" stroke-width="1.5"/>
+<line x1="276" y1="38" x2="276" y2="55" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="300.3" y1="38" x2="300.3" y2="55" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="324.6" y1="38" x2="324.6" y2="55" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="348.9" y1="38" x2="348.9" y2="55" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="373.1" y1="38" x2="373.1" y2="55" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="397.4" y1="38" x2="397.4" y2="55" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="421.7" y1="38" x2="421.7" y2="55" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="446" y1="38" x2="446" y2="55" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="361" y="32" font-size="16" text-anchor="middle" fill="#222">w</text>
+<text x="361" y="110" font-size="17" text-anchor="middle" fill="#1f6feb" font-weight="bold">δ＝wl<tspan baseline-shift="super" font-size="12">4</tspan>/(8EI)</text>
+<polyline points="34,166 39.7,167.6 45.3,169.2 51,170.7 56.7,172.2 62.3,173.7 68,175.1 73.7,176.4 79.3,177.6 85,178.7 90.7,179.6 96.3,180.4 102,181.1 107.7,181.6 113.3,181.9 119,182 124.7,181.9 130.3,181.6 136,181.1 141.7,180.4 147.3,179.6 153,178.7 158.7,177.6 164.3,176.4 170,175.1 175.7,173.7 181.3,172.2 187,170.7 192.7,169.2 198.3,167.6 204,166" fill="none" stroke="#1f6feb" stroke-width="2" stroke-dasharray="6 3"/>
+<line x1="34" y1="166" x2="204" y2="166" stroke="#222" stroke-width="2.5"/>
+<polygon points="34,166 25.6,178 42.4,178" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="22" y1="178" x2="46" y2="178" stroke="#222" stroke-width="2"/>
+<line x1="25" y1="178" x2="20.1" y2="185" stroke="#222" stroke-width="1.5"/>
+<line x1="33" y1="178" x2="28.1" y2="185" stroke="#222" stroke-width="1.5"/>
+<line x1="41" y1="178" x2="36.1" y2="185" stroke="#222" stroke-width="1.5"/>
+<polygon points="204,166 195.6,178 212.4,178" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="199.2" cy="182" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="208.8" cy="182" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<line x1="192" y1="186" x2="216" y2="186" stroke="#222" stroke-width="2"/>
+<line x1="195" y1="186" x2="190.1" y2="193" stroke="#222" stroke-width="1.5"/>
+<line x1="203" y1="186" x2="198.1" y2="193" stroke="#222" stroke-width="1.5"/>
+<line x1="211" y1="186" x2="206.1" y2="193" stroke="#222" stroke-width="1.5"/>
+<line x1="119" y1="130" x2="119" y2="161" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="126" y="144" font-size="16" fill="#222">P</text>
+<text x="119" y="222" font-size="17" text-anchor="middle" fill="#1f6feb" font-weight="bold">δ＝Pl<tspan baseline-shift="super" font-size="12">3</tspan>/(48EI)</text>
+<polyline points="276,166 281.7,167.7 287.3,169.4 293,171 298.7,172.6 304.3,174.1 310,175.5 315.7,176.8 321.3,178 327,179 332.7,179.9 338.3,180.7 344,181.2 349.7,181.7 355.3,181.9 361,182 366.7,181.9 372.3,181.7 378,181.2 383.7,180.7 389.3,179.9 395,179 400.7,178 406.3,176.8 412,175.5 417.7,174.1 423.3,172.6 429,171 434.7,169.4 440.3,167.7 446,166" fill="none" stroke="#1f6feb" stroke-width="2" stroke-dasharray="6 3"/>
+<line x1="276" y1="166" x2="446" y2="166" stroke="#222" stroke-width="2.5"/>
+<polygon points="276,166 267.6,178 284.4,178" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="264" y1="178" x2="288" y2="178" stroke="#222" stroke-width="2"/>
+<line x1="267" y1="178" x2="262.1" y2="185" stroke="#222" stroke-width="1.5"/>
+<line x1="275" y1="178" x2="270.1" y2="185" stroke="#222" stroke-width="1.5"/>
+<line x1="283" y1="178" x2="278.1" y2="185" stroke="#222" stroke-width="1.5"/>
+<polygon points="446,166 437.6,178 454.4,178" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="441.2" cy="182" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="450.8" cy="182" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<line x1="434" y1="186" x2="458" y2="186" stroke="#222" stroke-width="2"/>
+<line x1="437" y1="186" x2="432.1" y2="193" stroke="#222" stroke-width="1.5"/>
+<line x1="445" y1="186" x2="440.1" y2="193" stroke="#222" stroke-width="1.5"/>
+<line x1="453" y1="186" x2="448.1" y2="193" stroke="#222" stroke-width="1.5"/>
+<line x1="276" y1="144" x2="446" y2="144" stroke="#222" stroke-width="1.5"/>
+<line x1="276" y1="144" x2="276" y2="161" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="300.3" y1="144" x2="300.3" y2="161" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="324.6" y1="144" x2="324.6" y2="161" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="348.9" y1="144" x2="348.9" y2="161" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="373.1" y1="144" x2="373.1" y2="161" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="397.4" y1="144" x2="397.4" y2="161" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="421.7" y1="144" x2="421.7" y2="161" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="446" y1="144" x2="446" y2="161" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="361" y="138" font-size="16" text-anchor="middle" fill="#222">w</text>
+<text x="361" y="222" font-size="17" text-anchor="middle" fill="#1f6feb" font-weight="bold">δ＝5wl<tspan baseline-shift="super" font-size="12">4</tspan>/(384EI)</text>
+<polyline points="34,272 39.7,272.2 45.3,272.8 51,273.7 56.7,274.8 62.3,276.1 68,277.6 73.7,279.2 79.3,280.8 85,282.4 90.7,283.9 96.3,285.2 102,286.3 107.7,287.2 113.3,287.8 119,288 124.7,287.8 130.3,287.2 136,286.3 141.7,285.2 147.3,283.9 153,282.4 158.7,280.8 164.3,279.2 170,277.6 175.7,276.1 181.3,274.8 187,273.7 192.7,272.8 198.3,272.2 204,272" fill="none" stroke="#1f6feb" stroke-width="2" stroke-dasharray="6 3"/>
+<line x1="34" y1="272" x2="204" y2="272" stroke="#222" stroke-width="2.5"/>
+<line x1="34" y1="254" x2="34" y2="290" stroke="#222" stroke-width="2"/>
+<line x1="34" y1="257" x2="27" y2="261.9" stroke="#222" stroke-width="1.5"/>
+<line x1="34" y1="265" x2="27" y2="269.9" stroke="#222" stroke-width="1.5"/>
+<line x1="34" y1="273" x2="27" y2="277.9" stroke="#222" stroke-width="1.5"/>
+<line x1="34" y1="281" x2="27" y2="285.9" stroke="#222" stroke-width="1.5"/>
+<line x1="34" y1="289" x2="27" y2="293.9" stroke="#222" stroke-width="1.5"/>
+<line x1="204" y1="254" x2="204" y2="290" stroke="#222" stroke-width="2"/>
+<line x1="204" y1="257" x2="211" y2="261.9" stroke="#222" stroke-width="1.5"/>
+<line x1="204" y1="265" x2="211" y2="269.9" stroke="#222" stroke-width="1.5"/>
+<line x1="204" y1="273" x2="211" y2="277.9" stroke="#222" stroke-width="1.5"/>
+<line x1="204" y1="281" x2="211" y2="285.9" stroke="#222" stroke-width="1.5"/>
+<line x1="204" y1="289" x2="211" y2="293.9" stroke="#222" stroke-width="1.5"/>
+<line x1="119" y1="236" x2="119" y2="267" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="126" y="250" font-size="16" fill="#222">P</text>
+<text x="119" y="322" font-size="17" text-anchor="middle" fill="#1f6feb" font-weight="bold">δ＝Pl<tspan baseline-shift="super" font-size="12">3</tspan>/(192EI)</text>
+<polyline points="276,272 281.7,271.7 287.3,271.3 293,271 298.7,270.8 304.3,270.5 310,270.3 315.7,270.2 321.3,270.1 327,270.1 332.7,270.1 338.3,270.3 344,270.6 349.7,270.9 355.3,271.4 361,272 366.7,272.7 372.3,273.6 378,274.6 383.7,275.6 389.3,276.8 395,278.1 400.7,279.4 406.3,280.8 412,282.3 417.7,283.9 423.3,285.4 429,287 434.7,288.7 440.3,290.3 446,292" fill="none" stroke="#1f6feb" stroke-width="2" stroke-dasharray="6 3"/>
+<line x1="276" y1="272" x2="446" y2="272" stroke="#222" stroke-width="2.5"/>
+<polygon points="276,272 267.6,284 284.4,284" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="264" y1="284" x2="288" y2="284" stroke="#222" stroke-width="2"/>
+<line x1="267" y1="284" x2="262.1" y2="291" stroke="#222" stroke-width="1.5"/>
+<line x1="275" y1="284" x2="270.1" y2="291" stroke="#222" stroke-width="1.5"/>
+<line x1="283" y1="284" x2="278.1" y2="291" stroke="#222" stroke-width="1.5"/>
+<polygon points="361,272 352.6,284 369.4,284" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="356.2" cy="288" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="365.8" cy="288" r="3.5" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<line x1="349" y1="292" x2="373" y2="292" stroke="#222" stroke-width="2"/>
+<line x1="352" y1="292" x2="347.1" y2="299" stroke="#222" stroke-width="1.5"/>
+<line x1="360" y1="292" x2="355.1" y2="299" stroke="#222" stroke-width="1.5"/>
+<line x1="368" y1="292" x2="363.1" y2="299" stroke="#222" stroke-width="1.5"/>
+<line x1="446" y1="236" x2="446" y2="267" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="453" y="250" font-size="16" fill="#222">P</text>
+<text x="318.5" y="264" font-size="16" text-anchor="middle" fill="#222">l</text>
+<text x="403.5" y="264" font-size="16" text-anchor="middle" fill="#222">l</text>
+<text x="361" y="328" font-size="17" text-anchor="middle" fill="#1f6feb" font-weight="bold">δ＝2Pl<tspan baseline-shift="super" font-size="12">3</tspan>/(3EI)</text>
+<line x1="240" y1="20" x2="240" y2="330" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="2 4"/>
+</svg>

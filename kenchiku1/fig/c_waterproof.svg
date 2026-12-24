@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>防水下地の入隅・出隅の形状（アスファルト防水とシート防水）</title>
+<text x="180" y="28" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">アスファルト防水</text>
+<text x="380" y="28" font-size="17" font-weight="bold" fill="#222" text-anchor="middle">シート防水</text>
+<text x="40" y="105" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">入隅</text>
+<text x="40" y="250" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">出隅</text>
+<line x1="10" y1="184" x2="470" y2="184" stroke="#222" stroke-width="1.5" stroke-dasharray="2 4"/>
+<polygon points="100,125 189,125 215,99 215,50 260,50 260,145 100,145" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<path d="M100,122 L187.8,122 L212,97.8 L212,50" fill="none" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="180" y="170" font-size="16" font-weight="bold" fill="#cf222e" text-anchor="middle">三角形の面取り</text>
+<polygon points="300,125 415,125 415,50 460,50 460,145 300,145" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<path d="M300,122 L412,122 L412,50" fill="none" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="380" y="170" font-size="16" font-weight="bold" fill="#cf222e" text-anchor="middle">直角</text>
+<polygon points="135,225 155,205 260,205 260,280 135,280" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<path d="M260,202 L153.8,202 L132,223.8 L132,280" fill="none" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="180" y="308" font-size="16" fill="#222" text-anchor="middle">面取り</text>
+<polygon points="335,225 355,205 460,205 460,280 335,280" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<path d="M460,202 L353.8,202 L332,223.8 L332,280" fill="none" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="380" y="308" font-size="16" fill="#222" text-anchor="middle">45°程度の面取り</text>
+<line x1="300" y1="80" x2="330" y2="80" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="336" y="86" font-size="15" fill="#1f6feb">防水層</text>
+</svg>

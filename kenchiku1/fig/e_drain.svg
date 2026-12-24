@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>排水トラップの封水深（ウェアとディップの間）</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+</defs>
+<path d="M140,170 L140,220 A70,70 0 0 0 280,220 L280,170 L240,170 L240,220 A30,30 0 0 1 180,220 L180,170 Z" fill="#ddf4ff" stroke-linejoin="round"/>
+<path d="M140,40 L140,220 A70,70 0 0 0 280,220 L280,170 L420,170" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M180,40 L180,220 A30,30 0 0 0 240,220 L240,130 L420,130" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="160" y1="56" x2="160" y2="120" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="320" y1="150" x2="400" y2="150" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="160" y="30" font-size="15" text-anchor="middle" fill="#222">器具から</text>
+<text x="420" y="120" font-size="15" text-anchor="end" fill="#222">排水管へ</text>
+<text x="210" y="280" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f6feb">封水</text>
+<line x1="280" y1="170" x2="400" y2="170" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="212" y1="250" x2="400" y2="250" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="280" cy="170" r="4" fill="#cf222e"/>
+<circle cx="210" cy="250" r="4" fill="#cf222e"/>
+<line x1="380" y1="173" x2="380" y2="247" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)" marker-start="url(#ahr)"/>
+<text x="390" y="206" font-size="16" font-weight="bold" fill="#cf222e">封水深</text>
+<text x="390" y="226" font-size="15" fill="#cf222e">50〜100mm</text>
+<text x="292" y="192" font-size="15" fill="#222">ウェア</text>
+<text x="292" y="272" font-size="15" fill="#222">ディップ</text>
+<text x="240" y="314" font-size="15" text-anchor="middle" fill="#222">封水で下水管のガスや虫の侵入を防ぐ</text>
+</svg>

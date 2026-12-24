@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif"><title>病院の部門構成：外来と病棟の間に中央診療部門を置く</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect x="10" y="108" width="98" height="74" rx="6" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="59" y="140" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f6feb">外来</text>
+<text x="59" y="164" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f6feb">部門</text>
+<rect x="372" y="108" width="98" height="74" rx="6" fill="#fbefff" stroke="#8250df" stroke-width="2"/>
+<text x="421" y="140" font-size="17" font-weight="bold" text-anchor="middle" fill="#8250df">病棟</text>
+<text x="421" y="164" font-size="17" font-weight="bold" text-anchor="middle" fill="#8250df">部門</text>
+<line x1="110" y1="145" x2="136" y2="145" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="370" y1="145" x2="344" y2="145" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="138" y="32" width="204" height="216" rx="6" fill="#fff" stroke="#1a7f37" stroke-width="2.5"/>
+<text x="240" y="56" font-size="17" font-weight="bold" text-anchor="middle" fill="#1a7f37">中央診療部門</text>
+<rect x="150" y="70" width="98" height="44" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="199" y="98" font-size="16" text-anchor="middle" fill="#222">手術部</text>
+<rect x="252" y="70" width="78" height="44" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="291" y="98" font-size="16" text-anchor="middle" fill="#222">ICU</text>
+<line x1="199" y1="116" x2="199" y2="138" stroke="#222" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="212" y="133" font-size="15" fill="#222">専用の搬送で直結</text>
+<rect x="150" y="140" width="116" height="44" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="208" y="167" font-size="15" text-anchor="middle" fill="#222">中央材料部門</text>
+<rect x="150" y="194" width="180" height="42" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="240" y="221" font-size="16" text-anchor="middle" fill="#222">検査・放射線など</text>
+<rect x="138" y="258" width="204" height="34" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="240" y="281" font-size="15" text-anchor="middle" fill="#222">増築用の空地</text>
+</svg>

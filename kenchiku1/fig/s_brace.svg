@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>細長比の大きい筋かい（スリップ型）とラーメン構面（紡錘形）の履歴</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<line x1="18" y1="136" x2="226" y2="136" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="122" y1="218" x2="122" y2="52" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="226" y="158" font-size="15" text-anchor="end" fill="#222">変形</text>
+<text x="128" y="64" font-size="15" fill="#222">荷重</text>
+<polyline points="122,136 136.5,84 168.4,84 153.9,136 122,136 107.5,188 75.6,188 90.1,136 153.9,136 168.4,84 203.2,84 188.7,136 90.1,136 75.6,188 40.8,188 55.3,136" fill="none" stroke="#1f6feb" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="22" y="84" font-size="15" fill="#222">荷重≒0で</text>
+<text x="22" y="104" font-size="15" fill="#222">変形が進む</text>
+<line x1="82" y1="112" x2="100" y2="130" stroke="#cf222e" stroke-width="1.8" marker-end="url(#ahr)"/>
+<text x="122" y="28" font-size="17" text-anchor="middle" fill="#1f6feb" font-weight="bold">スリップ型</text>
+<text x="122" y="250" font-size="15" text-anchor="middle" fill="#222">細長比の大きい筋かい</text>
+<line x1="256" y1="136" x2="464" y2="136" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="360" y1="218" x2="360" y2="52" stroke="#222" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="464" y="158" font-size="15" text-anchor="end" fill="#222">変形</text>
+<text x="366" y="64" font-size="15" fill="#222">荷重</text>
+<path d="M278.8,193.2 C302,99.6 377.4,79.8 441.2,78.8 C418,172.4 342.6,192.2 278.8,193.2 Z" fill="#dafbe1" stroke="#1a7f37" stroke-width="2.5" fill-opacity="0.6"/>
+<text x="360" y="28" font-size="17" text-anchor="middle" fill="#1a7f37" font-weight="bold">紡錘形</text>
+<text x="360" y="250" font-size="15" text-anchor="middle" fill="#222">ラーメン構面</text>
+<line x1="240" y1="20" x2="240" y2="240" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="2 4"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>根切り底の破壊：ボイリング・ヒービング・盤ぶくれ</title>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+</defs>
+<g>
+<text x="80" y="26" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">ボイリング</text>
+<polygon points="6,60 54,60 54,130 154,130 154,230 6,230" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<rect x="50" y="46" width="8" height="154" fill="#222"/>
+<line x1="8" y1="80" x2="48" y2="80" stroke="#1f6feb" stroke-width="2"/>
+<polygon points="22,72 34,72 28,80" fill="#1f6feb"/>
+<path d="M28,92 L28,186 Q28,220 54,220 Q86,220 88,188 L88,146" fill="none" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ab)"/>
+<path d="M98,130 q6,-12 12,0 q6,-12 12,0 q6,-12 12,0" fill="none" stroke="#bc4c00" stroke-width="2"/>
+<line x1="116" y1="170" x2="116" y2="140" stroke="#1f6feb" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="138" y1="170" x2="138" y2="140" stroke="#1f6feb" stroke-width="2" marker-end="url(#ab)"/>
+<text x="80" y="256" font-size="16" font-weight="bold" fill="#bc4c00" text-anchor="middle">砂質地盤</text>
+<text x="80" y="280" font-size="15" fill="#1a7f37" text-anchor="middle">対策：根入れを長く</text>
+<text x="80" y="300" font-size="15" fill="#1a7f37" text-anchor="middle">して動水勾配を小さく</text>
+</g>
+<g transform="translate(160,0)">
+<text x="80" y="26" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">ヒービング</text>
+<path d="M6,60 L54,60 L54,130 Q100,102 154,124 L154,230 L6,230 Z" fill="#fbefff" stroke="#222" stroke-width="1.5"/>
+<line x1="58" y1="130" x2="154" y2="130" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="50" y="46" width="8" height="154" fill="#222"/>
+<path d="M28,66 L28,180 Q28,222 60,222 Q104,222 106,150 L106,124" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="80" y="256" font-size="16" font-weight="bold" fill="#8250df" text-anchor="middle">軟弱な粘性土</text>
+<text x="80" y="280" font-size="15" fill="#1a7f37" text-anchor="middle">対策：良質地盤まで</text>
+<text x="80" y="300" font-size="15" fill="#1a7f37" text-anchor="middle">剛性の高い壁を根入れ</text>
+</g>
+<g transform="translate(320,0)">
+<text x="80" y="26" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">盤ぶくれ</text>
+<polygon points="6,60 54,60 54,140 6,140" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<path d="M6,140 L54,140 Q104,116 154,136 L154,185 L6,185 Z" fill="#fbefff" stroke="#222" stroke-width="1.5"/>
+<line x1="58" y1="140" x2="154" y2="140" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="6" y="185" width="148" height="45" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<rect x="50" y="46" width="8" height="114" fill="#222"/>
+<line x1="102" y1="226" x2="102" y2="168" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="126" y1="226" x2="126" y2="164" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="148" y1="226" x2="148" y2="170" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="10" y="179" font-size="15" fill="#8250df">難透水層</text>
+<text x="10" y="214" font-size="15" fill="#1f6feb">被圧帯水層</text>
+<text x="80" y="256" font-size="16" font-weight="bold" fill="#1f6feb" text-anchor="middle">被圧地下水</text>
+<text x="80" y="280" font-size="15" fill="#1a7f37" text-anchor="middle">対策：ディープウェル</text>
+<text x="80" y="300" font-size="15" fill="#1a7f37" text-anchor="middle">で被圧水頭を下げる</text>
+</g>
+</svg>

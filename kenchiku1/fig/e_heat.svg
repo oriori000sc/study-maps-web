@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>内断熱と外断熱の壁体内の温度分布（冬期・定常）</title>
+<text x="120" y="26" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">内断熱</text>
+<text x="12" y="54" font-size="15" fill="#222">室内</text>
+<text x="228" y="54" font-size="15" text-anchor="end" fill="#222">屋外</text>
+<rect x="45" y="64" width="50" height="180" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<text x="70" y="264" font-size="15" text-anchor="middle" fill="#222">断熱材</text>
+<rect x="95" y="64" width="100" height="180" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="145" y="264" font-size="15" text-anchor="middle" fill="#222">コンクリート</text>
+<polyline points="10,88 32,88 45,95.7 95,226.7 195,233.2 208,236 230,236" fill="none" stroke="#cf222e" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="120" y="292" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f6feb">躯体は外気温に近い</text>
+<text x="360" y="26" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">外断熱</text>
+<text x="252" y="54" font-size="15" fill="#222">室内</text>
+<text x="468" y="54" font-size="15" text-anchor="end" fill="#222">屋外</text>
+<rect x="285" y="64" width="100" height="180" fill="#f6f8fa" stroke="#222" stroke-width="1.5"/>
+<text x="335" y="264" font-size="15" text-anchor="middle" fill="#222">コンクリート</text>
+<rect x="385" y="64" width="50" height="180" fill="#fff1e5" stroke="#222" stroke-width="1.5"/>
+<text x="410" y="264" font-size="15" text-anchor="middle" fill="#222">断熱材</text>
+<polyline points="250,88 272,88 285,95.7 385,102.2 435,233.2 448,236 470,236" fill="none" stroke="#cf222e" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="360" y="292" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f6feb">躯体は室温に近い</text>
+<text x="240" y="322" font-size="16" text-anchor="middle" fill="#222">層の順序を変えても熱貫流率Uは同じ</text>
+<text x="70" y="210" font-size="15" text-anchor="middle" fill="#cf222e">急</text>
+<text x="410" y="210" font-size="15" text-anchor="middle" fill="#cf222e">急</text>
+</svg>

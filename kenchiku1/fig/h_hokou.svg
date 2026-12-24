@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 344" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>歩行距離：居室から直通階段まで、避難階では階段から出口まで・居室から出口まで</title>
+<defs>
+<marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+</defs>
+<text x="10" y="22" font-size="17" font-weight="bold" fill="#222">避難階以外の階</text>
+<text x="470" y="22" font-size="15" text-anchor="end" fill="#222"><tspan font-style="italic">L</tspan>：令120条の数値</text>
+<rect x="10" y="32" width="460" height="120" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="300,32 300,112" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="300,142 300,152" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="390" y="40" width="70" height="66" fill="#ddf4ff" stroke="#222" stroke-width="2"/>
+<text x="425" y="79" font-size="15" text-anchor="middle" fill="#222">直通階段</text>
+<text x="200" y="62" font-size="17" fill="#222">居室</text>
+<circle cx="24" cy="46" r="5" fill="#bc4c00"/>
+<polyline points="24,46 290,127 425,127 425,112" fill="none" stroke="#bc4c00" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#aho)"/>
+<text x="40" y="136" font-size="17" fill="#bc4c00">歩行距離 ≦ <tspan font-style="italic">L</tspan></text>
+<text x="10" y="182" font-size="17" font-weight="bold" fill="#222">避難階</text>
+<path d="M396,312 H10 V192 H470 V312 H456" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="300,192 300,272" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="300,302 300,312" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="390" y="200" width="70" height="56" fill="#ddf4ff" stroke="#222" stroke-width="2"/>
+<text x="425" y="234" font-size="15" text-anchor="middle" fill="#222">直通階段</text>
+<text x="200" y="222" font-size="17" fill="#222">居室</text>
+<text x="426" y="334" font-size="15" text-anchor="middle" fill="#222">屋外への出口</text>
+<circle cx="24" cy="206" r="5" fill="#cf222e"/>
+<polyline points="24,206 290,286 408,286 408,318" fill="none" stroke="#cf222e" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#ahr)"/>
+<polyline points="444,256 444,318" fill="none" stroke="#1f6feb" stroke-width="2.5" marker-end="url(#ahb)"/>
+<text x="40" y="296" font-size="17" fill="#cf222e">歩行距離 ≦ 2<tspan font-style="italic">L</tspan></text>
+<text x="436" y="282" font-size="17" text-anchor="end" fill="#1f6feb">≦ <tspan font-style="italic">L</tspan></text>
+</svg>

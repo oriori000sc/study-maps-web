@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 252" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>偏心荷重を受ける柱の断面の応力度（N/Aと M/Zの重ね合わせ）</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect x="20" y="70" width="60" height="120" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="50" y1="18" x2="50" y2="200" stroke="#222" stroke-width="1.5" stroke-dasharray="6 3"/>
+<line x1="70" y1="18" x2="70" y2="28" stroke="#222" stroke-width="1.5"/>
+<line x1="70" y1="32" x2="70" y2="68" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="77" y="56" font-size="17" fill="#222" font-weight="bold">P</text>
+<line x1="50" y1="22" x2="70" y2="22" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="44" y="27" font-size="17" text-anchor="end" fill="#222" font-style="italic">e</text>
+<text x="50" y="216" font-size="16" text-anchor="middle" fill="#222">N＝P</text>
+<text x="50" y="238" font-size="16" text-anchor="middle" fill="#222">M＝Pe</text>
+<rect x="120" y="132" width="60" height="24" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<line x1="116" y1="132" x2="184" y2="132" stroke="#222" stroke-width="2"/>
+<text x="150" y="178" font-size="17" text-anchor="middle" fill="#1f6feb" font-weight="bold">10</text>
+<text x="150" y="40" font-size="16" text-anchor="middle" fill="#222">一様</text>
+<text x="150" y="62" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">N/A</text>
+<text x="207" y="138" font-size="22" text-anchor="middle" fill="#222" font-weight="bold">＋</text>
+<polygon points="235,132 235,84 265,132" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<polygon points="265,132 295,132 295,180" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<line x1="231" y1="132" x2="299" y2="132" stroke="#222" stroke-width="2"/>
+<text x="229" y="96" font-size="17" text-anchor="end" fill="#cf222e" font-weight="bold">20</text>
+<text x="301" y="178" font-size="17" fill="#1f6feb" font-weight="bold">20</text>
+<text x="265" y="40" font-size="16" text-anchor="middle" fill="#222">曲げ</text>
+<text x="265" y="62" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">M/Z</text>
+<text x="327" y="138" font-size="22" text-anchor="middle" fill="#222" font-weight="bold">＝</text>
+<polygon points="360,132 360,108 375,132" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<polygon points="375,132 420,132 420,204" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<line x1="356" y1="132" x2="424" y2="132" stroke="#222" stroke-width="2"/>
+<text x="356" y="102" font-size="16" text-anchor="middle" fill="#cf222e" font-weight="bold">引張10</text>
+<text x="410" y="204" font-size="16" text-anchor="end" fill="#1f6feb" font-weight="bold">圧縮30</text>
+<text x="390" y="40" font-size="16" text-anchor="middle" fill="#222">合成</text>
+<text x="390" y="62" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">N/A±M/Z</text>
+<text x="470" y="246" font-size="15" text-anchor="end" fill="#222">単位：N/mm<tspan baseline-shift="super" font-size="12">2</tspan></text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 326" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>隣地高さ制限と北側高さ制限の立ち上がりと勾配</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<text x="120" y="24" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">隣地高さ制限</text>
+<text x="370" y="24" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">北側高さ制限</text>
+<line x1="10" y1="280" x2="230" y2="280" stroke="#222" stroke-width="2"/>
+<line x1="250" y1="280" x2="470" y2="280" stroke="#222" stroke-width="2"/>
+<line x1="60" y1="60" x2="60" y2="288" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="60" y="52" font-size="15" text-anchor="middle" fill="#222">隣地境界線</text>
+<line x1="60" y1="180" x2="148" y2="70" stroke="#cf222e" stroke-width="2.5"/>
+<circle cx="60" cy="180" r="4" fill="#cf222e"/>
+<text x="54" y="185" font-size="16" text-anchor="end" fill="#cf222e">20m</text>
+<text x="152" y="76" font-size="16" fill="#cf222e">住居系</text>
+<text x="152" y="98" font-size="15" fill="#cf222e">（低層・田園</text>
+<text x="152" y="118" font-size="15" fill="#cf222e">住居を除く）</text>
+<text x="110" y="152" font-size="15" fill="#222">勾配1.25</text>
+<text x="10" y="318" font-size="15" fill="#222">その他の地域：31m・勾配2.5</text>
+<line x1="290" y1="60" x2="290" y2="288" stroke="#222" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="290" y="52" font-size="15" text-anchor="middle" fill="#222">北側の隣地境界線</text>
+<line x1="290" y1="230" x2="418" y2="70" stroke="#1a7f37" stroke-width="2.5"/>
+<line x1="290" y1="255" x2="438" y2="70" stroke="#1f6feb" stroke-width="2.5"/>
+<circle cx="290" cy="230" r="4" fill="#1a7f37"/>
+<circle cx="290" cy="255" r="4" fill="#1f6feb"/>
+<text x="284" y="235" font-size="16" text-anchor="end" fill="#1a7f37">10m</text>
+<text x="284" y="261" font-size="16" text-anchor="end" fill="#1f6feb">5m</text>
+<text x="296" y="122" font-size="15" fill="#1a7f37">中高層</text>
+<text x="296" y="142" font-size="15" fill="#1a7f37">住居専用</text>
+<text x="334" y="228" font-size="15" fill="#1f6feb">低層住居専用</text>
+<text x="334" y="248" font-size="15" fill="#1f6feb">田園住居</text>
+<text x="408" y="152" font-size="15" fill="#222">勾配1.25</text>
+<line x1="290" y1="294" x2="440" y2="294" stroke="#222" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="365" y="316" font-size="15" text-anchor="middle" fill="#222">真北方向の距離</text>
+</svg>

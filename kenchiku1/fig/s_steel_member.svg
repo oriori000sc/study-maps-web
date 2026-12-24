@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>H形鋼の幅厚比（フランジb/t_f、ウェブd/t_w）と局部座屈</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<polygon points="40,76 190,76 190,90 120,90 120,238 190,238 190,252 40,252 40,238 110,238 110,90 40,90" fill="#f6f8fa" stroke="#222" stroke-width="2"/>
+<line x1="115" y1="58" x2="115" y2="76" stroke="#6e7781" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="115" y1="64" x2="190" y2="64" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="152.5" y="58" font-size="17" text-anchor="middle" fill="#222" font-style="italic">b</text>
+<line x1="190" y1="76" x2="208" y2="76" stroke="#6e7781" stroke-width="1.5"/>
+<line x1="190" y1="90" x2="208" y2="90" stroke="#6e7781" stroke-width="1.5"/>
+<text x="198" y="110" font-size="16" fill="#222" font-style="italic">t<tspan baseline-shift="sub" font-size="12">f</tspan></text>
+<line x1="89" y1="90" x2="89" y2="238" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="83" y="170" font-size="17" text-anchor="end" fill="#222" font-style="italic">d</text>
+<line x1="120" y1="176" x2="141" y2="176" stroke="#6e7781" stroke-width="1.5"/>
+<text x="145" y="182" font-size="16" fill="#222" font-style="italic">t<tspan baseline-shift="sub" font-size="12">w</tspan></text>
+<text x="115" y="24" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">フランジ：b/t<tspan baseline-shift="sub" font-size="12">f</tspan></text>
+<text x="115" y="282" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">ウェブ：d/t<tspan baseline-shift="sub" font-size="12">w</tspan></text>
+<line x1="250" y1="58" x2="250" y2="158" stroke="#222" stroke-width="2"/>
+<line x1="250" y1="61" x2="243" y2="65.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="69" x2="243" y2="73.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="77" x2="243" y2="81.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="85" x2="243" y2="89.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="93" x2="243" y2="97.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="101" x2="243" y2="105.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="109" x2="243" y2="113.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="117" x2="243" y2="121.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="125" x2="243" y2="129.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="133" x2="243" y2="137.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="141" x2="243" y2="145.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="149" x2="243" y2="153.9" stroke="#222" stroke-width="1.5"/>
+<line x1="250" y1="157" x2="243" y2="161.9" stroke="#222" stroke-width="1.5"/>
+<rect x="250" y="80" width="210" height="56" fill="#f6f8fa"/>
+<line x1="250" y1="80" x2="460" y2="80" stroke="#222" stroke-width="2.5"/>
+<polyline points="250,136 252,137.7 254,139.1 256,140.2 258,141 260,141.3 262,141.1 264,140.6 266,139.7 268,138.6 270,137.3 272,136 274,134.8 276,133.7 278,132.9 280,132.4 282,132.2 284,132.3 286,132.7 288,133.4 290,134.2 292,135.1 294,136 296,136.8 298,137.5 300,138 302,138.3 304,138.4 306,138.2 308,137.9 310,137.5 312,137 314,136.5 316,136 318,135.6 320,135.3 322,135.1 324,135 326,135.1 328,135.2 330,135.4 332,135.6 334,135.8 336,135.9 338,136 340,136 460,136" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="454" y1="40" x2="454" y2="76" stroke="#222" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="306" y="172" font-size="15" text-anchor="middle" fill="#cf222e">圧縮フランジが</text>
+<text x="306" y="192" font-size="15" text-anchor="middle" fill="#cf222e">波打つ（局部座屈）</text>
+<text x="352" y="24" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">局部座屈を防ぐ幅厚比の制限</text>
+<text x="250" y="228" font-size="15" fill="#222">上限値は√(235/F)に比例</text>
+<text x="250" y="250" font-size="15" fill="#222">→ Fが大きいほど厳しい</text>
+<text x="250" y="276" font-size="15" fill="#222">上限値はウェブのほうが大きい</text>
+</svg>

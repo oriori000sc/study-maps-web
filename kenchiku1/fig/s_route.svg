@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>重心と剛心のずれ（偏心）と、剛心を重心に近づける耐力壁の配置</title>
+<defs><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker></defs>
+<rect x="60" y="66" width="340" height="160" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<rect x="56.5" y="66" width="7" height="66" fill="#222"/>
+<rect x="56.5" y="160" width="7" height="66" fill="#222"/>
+<rect x="116.5" y="106" width="7" height="80" fill="#222"/>
+<rect x="396.5" y="124" width="7" height="44" fill="#222"/>
+<rect x="60" y="62.5" width="66" height="7" fill="#222"/>
+<rect x="334" y="62.5" width="66" height="7" fill="#222"/>
+<rect x="60" y="222.5" width="66" height="7" fill="#222"/>
+<rect x="334" y="222.5" width="66" height="7" fill="#222"/>
+<rect x="336.5" y="106" width="7" height="10" fill="#1a7f37"/>
+<rect x="336.5" y="121" width="7" height="10" fill="#1a7f37"/>
+<rect x="336.5" y="136" width="7" height="10" fill="#1a7f37"/>
+<rect x="336.5" y="151" width="7" height="10" fill="#1a7f37"/>
+<rect x="336.5" y="166" width="7" height="10" fill="#1a7f37"/>
+<rect x="336.5" y="181" width="7" height="7" fill="#1a7f37"/>
+<text x="340" y="98" font-size="15" text-anchor="middle" fill="#1a7f37" font-weight="bold">壁を増やす</text>
+<line x1="250" y1="214" x2="250" y2="80" stroke="#cf222e" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="244" y="92" font-size="15" text-anchor="end" fill="#cf222e">地震力（Y方向）</text>
+<circle cx="250" cy="146" r="9" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M250,137 A9,9 0 0 1 259,146 L250,146 Z" fill="#222" stroke="#222" stroke-width="1.5"/>
+<path d="M250,155 A9,9 0 0 1 241,146 L250,146 Z" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="262" y="172" font-size="16" fill="#222" font-weight="bold">重心G</text>
+<polygon points="165,137 174,146 165,155 156,146" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/>
+<text x="165" y="114" font-size="16" text-anchor="middle" fill="#1f6feb" font-weight="bold">剛心S</text>
+<path d="M155.0,167.8 A24,24 0 1 0 147.3,129.8" fill="none" stroke="#1f6feb" stroke-width="2" marker-end="url(#ahb)"/>
+<text x="185" y="188" font-size="15" fill="#1f6feb">ねじれ</text>
+<line x1="177" y1="148" x2="238" y2="148" stroke="#222" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="207.5" y="140" font-size="17" text-anchor="middle" fill="#222" font-style="italic">e</text>
+<line x1="169" y1="208" x2="234" y2="208" stroke="#1a7f37" stroke-width="2.5" marker-end="url(#ahg)"/>
+<text x="201.5" y="246" font-size="15" text-anchor="middle" fill="#1a7f37">剛心が重心に近づく</text>
+<text x="40" y="152" font-size="16" text-anchor="middle" fill="#222">西</text>
+<text x="424" y="152" font-size="16" text-anchor="middle" fill="#222">東</text>
+<text x="240" y="30" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Y方向の耐力壁が西に偏った階の平面</text>
+<text x="240" y="284" font-size="16" text-anchor="middle" fill="#222">偏心率R<tspan baseline-shift="sub" font-size="12">e</tspan>＝e/r<tspan baseline-shift="sub" font-size="12">e</tspan>（ルート2では0.15以下）</text>
+</svg>

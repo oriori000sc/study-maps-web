@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 296" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>採光関係比率 d/h の測り方</title>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+</defs>
+<rect x="40" y="72" width="160" height="188" fill="#f6f8fa"/>
+<rect x="30" y="62" width="206" height="10" fill="#222"/>
+<polyline points="40,72 40,260" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="200,72 200,150" fill="none" stroke="#222" stroke-width="2.5"/>
+<polyline points="200,210 200,260" fill="none" stroke="#222" stroke-width="2.5"/>
+<rect x="195" y="150" width="10" height="60" fill="#ddf4ff" stroke="#222" stroke-width="1.5"/>
+<line x1="0" y1="260" x2="480" y2="260" stroke="#222" stroke-width="2"/>
+<circle cx="236" cy="72" r="5" fill="#cf222e"/>
+<circle cx="200" cy="180" r="5" fill="#1f6feb"/>
+<text x="4" y="52" font-size="15" fill="#cf222e">開口部の直上の部分（軒先など）</text>
+<text x="190" y="185" font-size="15" text-anchor="end" fill="#1f6feb">開口部の中心</text>
+<line x1="440" y1="30" x2="440" y2="270" stroke="#222" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="440" y="24" font-size="15" text-anchor="middle" fill="#222">隣地境界線</text>
+<line x1="236" y1="34" x2="236" y2="66" stroke="#222" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="238" y1="42" x2="438" y2="42" stroke="#cf222e" stroke-width="2" marker-start="url(#ahr)" marker-end="url(#ahr)"/>
+<text x="338" y="36" font-size="18" font-style="italic" text-anchor="middle" fill="#cf222e">d</text>
+<line x1="205" y1="180" x2="244" y2="180" stroke="#1f6feb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="236" y1="80" x2="236" y2="178" stroke="#1f6feb" stroke-width="2" marker-start="url(#ahb)" marker-end="url(#ahb)"/>
+<text x="246" y="134" font-size="18" font-style="italic" fill="#1f6feb">h</text>
+<text x="290" y="140" font-size="17" fill="#222">採光関係比率</text>
+<text x="290" y="166" font-size="17" fill="#222">＝ <tspan font-style="italic">d</tspan>/<tspan font-style="italic">h</tspan></text>
+<text x="290" y="192" font-size="15" fill="#222">（最小のもの）</text>
+<text x="240" y="288" font-size="15" text-anchor="middle" fill="#222">道に面するときは道の反対側の境界線まで</text>
+</svg>

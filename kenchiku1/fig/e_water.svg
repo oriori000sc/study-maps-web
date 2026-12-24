@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>吐水口空間：吐水口からあふれ縁までの高さ</title>
+<defs>
+<marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+</defs>
+<text x="240" y="26" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">逆サイホン作用による逆流を防ぐ</text>
+<rect x="30" y="54" width="176" height="12" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="194" y="66" width="12" height="56" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="186" y1="54" x2="186" y2="44" stroke="#222" stroke-width="2"/>
+<line x1="176" y1="44" x2="196" y2="44" stroke="#222" stroke-width="2.5"/>
+<text x="36" y="90" font-size="15" fill="#222">給水管</text>
+<text x="222" y="64" font-size="15" fill="#222">給水栓</text>
+<text x="214" y="114" font-size="15" fill="#222">吐水口</text>
+<line x1="198" y1="124" x2="198" y2="212" stroke="#1f6feb" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="202" y1="124" x2="202" y2="212" stroke="#1f6feb" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="122" y="212" width="196" height="36" fill="#ddf4ff"/>
+<path d="M120,170 L120,250 L320,250 L320,170" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="112" y1="170" x2="128" y2="170" stroke="#222" stroke-width="2.5"/>
+<line x1="312" y1="170" x2="328" y2="170" stroke="#222" stroke-width="2.5"/>
+<text x="264" y="200" font-size="15" text-anchor="middle" fill="#222">水受け容器</text>
+<line x1="206" y1="122" x2="380" y2="122" stroke="#222" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="328" y1="170" x2="380" y2="170" stroke="#222" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="370" y1="125" x2="370" y2="167" stroke="#cf222e" stroke-width="2" marker-end="url(#ahr)" marker-start="url(#ahr)"/>
+<text x="380" y="151" font-size="16" font-weight="bold" fill="#cf222e">吐水口空間</text>
+<text x="338" y="192" font-size="15" fill="#222">あふれ縁</text>
+<line x1="336" y1="186" x2="324" y2="174" stroke="#222" stroke-width="1.5"/>
+</svg>
